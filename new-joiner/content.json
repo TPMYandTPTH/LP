@@ -1,0 +1,1763 @@
+{
+  "meta": {
+    "title": "TP New Joiner Guide",
+    "version": "1.0 (team review)",
+    "lastChecked": "2026-12-03",
+    "intranetUrl": "",
+    "ga4Id": "",
+    "signoff": "TP Talent Acquisition",
+    "sections": [
+      {
+        "id": "move",
+        "title": "Moving from abroad, step by step",
+        "expat": true,
+        "color": "#8042CF",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "arrive",
+        "title": "Before you arrive",
+        "color": "#3047B0",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "embassy",
+        "title": "Your embassy",
+        "expat": true,
+        "color": "#4D3293",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "live",
+        "title": "Where to live",
+        "color": "#00AF9B",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "commute",
+        "title": "Getting to the office",
+        "color": "#FF5C00",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "money",
+        "title": "Money and phone",
+        "color": "#0087FF",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "pay",
+        "title": "Pay, tax and benefits",
+        "color": "#780096",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "holidays",
+        "title": "Public holidays 2027",
+        "color": "#F5D200",
+        "onColor": "#3E2666"
+      },
+      {
+        "id": "daily",
+        "title": "Daily life",
+        "color": "#E04C5C",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "day1",
+        "title": "Your Day 1",
+        "color": "#6648CC",
+        "onColor": "#ffffff"
+      },
+      {
+        "id": "faq",
+        "title": "Questions",
+        "color": "#4B4C6A",
+        "onColor": "#ffffff"
+      }
+    ],
+    "journey": [
+      {
+        "id": "offer",
+        "name": "Offer",
+        "when": "Week 0",
+        "where": "guide",
+        "body": "Read your offer carefully and estimate your take-home pay below. Ask your recruiter about anything that isn't clear - start date, location, pay or work pass. No question is too small at this stage.",
+        "go": [
+          "pay",
+          "faq"
+        ]
+      },
+      {
+        "id": "pre",
+        "name": "Preboarding",
+        "when": "2-8 weeks before",
+        "where": "guide",
+        "body": "Send the documents your recruiter asks for, ideally all in one go. Moving from abroad? TP applies for your work pass - don't book a one-way flight until your recruiter confirms approval and entry instructions.",
+        "go": [
+          "arrive",
+          "embassy"
+        ]
+      },
+      {
+        "id": "arrive",
+        "name": "Arrival",
+        "when": "1-2 weeks before",
+        "where": "guide",
+        "body": "Land a few days early if you can. Get a local SIM, stay somewhere short-term while you view places, and do a test run of your commute.",
+        "go": [
+          "live",
+          "commute",
+          "money"
+        ]
+      },
+      {
+        "id": "day1",
+        "name": "Day 1",
+        "when": "Start date",
+        "where": "guide",
+        "body": "A welcome session, your system access and an introduction to your trainer. Your Day-1 email confirms the time and where to report.",
+        "go": [
+          "day1",
+          "daily"
+        ]
+      },
+      {
+        "id": "training",
+        "name": "Training",
+        "when": "First weeks",
+        "where": "intranet",
+        "body": "Learn your account, tools and TP policies with your trainer. From here on, policies, HR contacts and how-to guides live on the TP intranet."
+      },
+      {
+        "id": "pay",
+        "name": "First pay",
+        "when": "First payday",
+        "where": "intranet",
+        "body": "Your first payslip. Questions about pay, deductions or bank details go to HR and Payroll - the intranet explains who handles what."
+      },
+      {
+        "id": "d90",
+        "name": "First 90 days",
+        "when": "Months 1-3",
+        "where": "intranet",
+        "body": "Working on live tasks, regular check-ins with your team lead, and your first milestones at TP."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who do I contact before Day 1?",
+        "a": "Your recruiter. Their name and contact details are in your offer email."
+      },
+      {
+        "q": "My start date, address or documents have changed.",
+        "a": "Tell your recruiter as soon as you know. Late changes are the most common reason Day 1 doesn't go smoothly."
+      },
+      {
+        "q": "Can my family come with me?",
+        "a": "It depends on your pass or visa. Ask your recruiter before you make plans or book flights.",
+        "expat": true
+      },
+      {
+        "q": "Do I need a local bank account before Day 1?",
+        "a": "Usually not. Most people open one after they arrive, once their pass or work permit is in place. See Money and phone for what to bring."
+      },
+      {
+        "q": "What happens after Day 1?",
+        "a": "Policies, payroll, leave and HR contacts are on the TP intranet. You'll get your login in your first days."
+      },
+      {
+        "q": "Is this guide official advice?",
+        "a": "It's a practical guide from TP Talent Acquisition. Visa, bank and rental rules change, so always check the official links. Spotted something out of date? Tell your recruiter."
+      }
+    ],
+    "global": [
+      {
+        "t": "LinkedIn",
+        "u": "https://www.linkedin.com/company/wearetpgroup"
+      },
+      {
+        "t": "YouTube",
+        "u": "https://www.youtube.com/@wearetpgroup"
+      },
+      {
+        "t": "TikTok (global)",
+        "u": "https://www.tiktok.com/@wearetpgroup"
+      }
+    ],
+    "nationalities": [
+      "Argentina",
+      "Australia",
+      "Bangladesh",
+      "Belgium",
+      "Brazil",
+      "Cambodia",
+      "Canada",
+      "China",
+      "Colombia",
+      "Denmark",
+      "Egypt",
+      "Finland",
+      "France",
+      "Germany",
+      "Hong Kong",
+      "India",
+      "Indonesia",
+      "Iran",
+      "Ireland",
+      "Italy",
+      "Japan",
+      "Jordan",
+      "Kenya",
+      "Laos",
+      "Malaysia",
+      "Mexico",
+      "Morocco",
+      "Myanmar",
+      "Nepal",
+      "Netherlands",
+      "New Zealand",
+      "Nigeria",
+      "Norway",
+      "Pakistan",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Russia",
+      "Saudi Arabia",
+      "Singapore",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Sri Lanka",
+      "Sweden",
+      "Taiwan",
+      "Thailand",
+      "Turkey",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "Vietnam"
+    ]
+  },
+  "countries": {
+    "MY": {
+      "name": "Malaysia",
+      "people": "Malaysian",
+      "emergency": [
+        {
+          "n": "999",
+          "l": "Police, ambulance and fire"
+        },
+        {
+          "n": "112",
+          "l": "Emergency from any mobile"
+        }
+      ],
+      "facts": [
+        {
+          "k": "Currency",
+          "v": "Malaysian ringgit (RM)"
+        },
+        {
+          "k": "Time zone",
+          "v": "UTC+8"
+        },
+        {
+          "k": "Plugs",
+          "v": "3-pin square (UK-style), 240V"
+        },
+        {
+          "k": "Weather",
+          "v": "Hot and humid all year, with afternoon rain"
+        },
+        {
+          "k": "Language",
+          "v": "Malay is official; English is widely used at work and in cities"
+        }
+      ],
+      "embassy": {
+        "city": "Kuala Lumpur",
+        "note": "Most embassies and high commissions are in Kuala Lumpur, several close to Jalan Ampang and Jalan Tun Razak. Some countries also have consulates in Penang or Johor Bahru.",
+        "directory": {
+          "t": "Foreign embassies in Malaysia (Ministry of Foreign Affairs)",
+          "u": "https://www.kln.gov.my/web/guest/foreign-embassy-malaysia"
+        },
+        "special": {
+          "Taiwan": "Taipei Economic and Cultural Office in Malaysia",
+          "Hong Kong": "Embassy of China",
+          "United Kingdom": "British High Commission",
+          "India": "High Commission of India",
+          "Australia": "Australian High Commission",
+          "Pakistan": "High Commission of Pakistan",
+          "Bangladesh": "Bangladesh High Commission",
+          "Sri Lanka": "Sri Lanka High Commission",
+          "Singapore": "Singapore High Commission",
+          "New Zealand": "New Zealand High Commission",
+          "Canada": "High Commission of Canada",
+          "Nigeria": "Nigeria High Commission",
+          "Kenya": "Kenya High Commission",
+          "South Africa": "South African High Commission"
+        }
+      },
+      "social": [
+        {
+          "t": "Facebook",
+          "u": "https://www.facebook.com/wearetpinmalaysia"
+        },
+        {
+          "t": "Instagram",
+          "u": "https://www.instagram.com/wearetpinmalaysia"
+        },
+        {
+          "t": "TikTok",
+          "u": "https://www.tiktok.com/@wearetpinmalaysia"
+        },
+        {
+          "t": "LINE",
+          "u": "https://line.me/R/ti/p/@286nmdsd"
+        }
+      ],
+      "sites": [
+        {
+          "id": "kl-gtower",
+          "name": "G Tower, Kuala Lumpur",
+          "short": "G Tower",
+          "address": "G Tower, 199 Jalan Tun Razak, Kuala Lumpur",
+          "region": "Kuala Lumpur",
+          "transit": [
+            "Ampang Park LRT (Kelana Jaya Line) and MRT (Putrajaya Line) - about 4-5 minutes' walk",
+            "Persiaran KLCC MRT (Putrajaya Line) - about 5 minutes' walk"
+          ],
+          "fromAirport": "From KLIA, take the KLIA Ekspres to KL Sentral, then the Kelana Jaya Line straight to Ampang Park - no more changes.",
+          "driving": "At the junction of Jalan Tun Razak and Jalan Ampang. Peak-hour traffic is heavy, so the train is usually faster.",
+          "areas": [
+            "Kelana Jaya Line, north-east: Dato' Keramat, Setiawangsa and Wangsa Maju",
+            "Kelana Jaya Line, south-west: KL Sentral and Bangsar",
+            "Putrajaya Line: Kampung Baru, Titiwangsa and Sentul",
+            "KLCC and Jalan Ampang if you'd rather walk to work (higher rents)"
+          ],
+          "nearby": [
+            "Avenue K - about 850 m",
+            "Suria KLCC and KLCC Park - about 1 km"
+          ],
+          "hospitals": [
+            "Gleneagles Hospital Kuala Lumpur",
+            "Prince Court Medical Centre"
+          ],
+          "state": "KL"
+        },
+        {
+          "id": "pj-kelana",
+          "name": "Kelana Centre Point, Petaling Jaya",
+          "short": "Kelana Centre Point",
+          "address": "Kelana Centre Point, 3 Jalan SS 7/19, Kelana Jaya, 47301 Petaling Jaya, Selangor",
+          "region": "Petaling Jaya",
+          "transit": [
+            "Glenmarie LRT (Kelana Jaya Line) - about 550 m"
+          ],
+          "fromAirport": "Grab or a taxi from KLIA is simplest. By train: KLIA Ekspres to KL Sentral, then the Kelana Jaya Line to Glenmarie.",
+          "driving": "Easy access to the LDP and NKVE highways, with parking at the building.",
+          "areas": [
+            "Kelana Jaya and SS7, around Paradigm Mall",
+            "Ara Damansara and Subang Jaya",
+            "Glenmarie and Taman Bahagia, along the Kelana Jaya Line"
+          ],
+          "nearby": [
+            "Paradigm Mall - a short drive"
+          ],
+          "hospitals": [],
+          "state": "SGR"
+        },
+        {
+          "id": "pg-oneprecinct",
+          "name": "One Precinct, Bayan Baru (Penang)",
+          "short": "One Precinct",
+          "address": "One Precinct, Lengkok Mayang Pasir 1, Bandar Bayan Baru, 11900 Bayan Lepas, Penang",
+          "region": "Bayan Baru, Penang",
+          "transit": [
+            "Rapid Penang bus stops at Sunshine Square, Jalan Mayang Pasir (about 400 m) and on Jalan Mahsuri (about 600 m)",
+            "Bayan Baru bus hub - about 700 m"
+          ],
+          "fromAirport": "Penang International Airport is about 10 minutes away by car or Grab.",
+          "driving": "About 10 minutes from the Penang Bridge and the airport.",
+          "areas": [
+            "Bayan Baru and Bukit Jambul - walking distance or a short ride",
+            "Bayan Lepas, Sungai Ara and Relau",
+            "Sungai Nibong and Gelugor, towards George Town"
+          ],
+          "nearby": [
+            "Sunshine Square",
+            "D'Piazza Mall",
+            "Queensbay Mall - a short drive"
+          ],
+          "hospitals": [
+            "Pantai Hospital Penang"
+          ],
+          "state": "PNG"
+        },
+        {
+          "id": "pg-mahsuri",
+          "name": "GBS@Mahsuri, Bayan Baru (Penang)",
+          "short": "GBS@Mahsuri",
+          "address": "GBS@Mahsuri, No. 1A Persiaran Mahsuri, Bayan Baru, 11900 Bayan Lepas, Penang",
+          "region": "Bayan Baru, Penang",
+          "transit": [
+            "Several Rapid Penang bus routes run along nearby Jalan Mahsuri - check live routes in Google Maps"
+          ],
+          "fromAirport": "Penang International Airport is a short drive away by car or Grab.",
+          "driving": "In central Bayan Baru, a short drive from the airport and both Penang bridges.",
+          "areas": [
+            "Bayan Baru and Bukit Jambul - walking distance or a short ride",
+            "Bayan Lepas, Sungai Ara and Relau",
+            "Sungai Nibong and Gelugor, towards George Town"
+          ],
+          "nearby": [
+            "SPICE Arena",
+            "Sunshine Square",
+            "Queensbay Mall - a short drive"
+          ],
+          "hospitals": [
+            "Pantai Hospital Penang"
+          ],
+          "state": "PNG"
+        },
+        {
+          "id": "pg-livingston",
+          "name": "Livingston Tower, George Town (Penang)",
+          "short": "Livingston Tower",
+          "address": "Livingston Tower, 170 Jalan Argyll, 10050 George Town, Penang",
+          "region": "George Town, Penang",
+          "transit": [
+            "No buses run on Jalan Argyll - the nearest stops are on Transfer Road, about 10 minutes' walk",
+            "Most people use Grab or drive"
+          ],
+          "fromAirport": "Grab or a taxi from Penang International Airport.",
+          "driving": "A 5-10 minute drive from the George Town city centre, with covered parking in the building.",
+          "areas": [
+            "George Town and the heritage area",
+            "Pulau Tikus, Gurney and Tanjung Tokong",
+            "Jelutong and Air Itam"
+          ],
+          "nearby": [],
+          "hospitals": [
+            "Gleneagles Hospital Penang",
+            "Island Hospital",
+            "Penang General Hospital (public)"
+          ],
+          "state": "PNG"
+        },
+        {
+          "id": "jb-medini",
+          "name": "Menara IIB, Iskandar Puteri (Johor)",
+          "short": "Menara IIB",
+          "address": "Menara IIB, Persiaran Medini Sentral 1, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor",
+          "region": "Iskandar Puteri, Johor",
+          "transit": [
+            "Public transport is limited here - most people drive or use Grab"
+          ],
+          "fromAirport": "Senai International Airport is the nearest airport in Malaysia. If you fly into Singapore and cross by land, check the entry rules for both countries.",
+          "driving": "Close to the Second Link to Singapore, the Iskandar Coastal Highway and the North-South Expressway.",
+          "areas": [
+            "Medini and Puteri Harbour",
+            "Bukit Indah and Nusa Bestari",
+            "Horizon Hills and Skudai"
+          ],
+          "nearby": [
+            "Mall of Medini",
+            "LEGOLAND Malaysia"
+          ],
+          "hospitals": [
+            "Gleneagles Hospital Medini Johor"
+          ],
+          "state": "JHR"
+        },
+        {
+          "id": "my-cloud",
+          "name": "Cloud Campus (work from home)",
+          "short": "Cloud Campus",
+          "cloud": true,
+          "region": "Malaysia",
+          "areasNote": "Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move.",
+          "wfh": [
+            {
+              "h": "Your equipment",
+              "p": "Your recruiter will confirm how and when you get your work device. Aim to have it set up and tested before Day 1, not on the day."
+            },
+            {
+              "h": "Your workspace",
+              "list": [
+                "A quiet, private space where calls can't be overheard",
+                "A stable internet connection - your recruiter will share the minimum speed",
+                "A backup for power or internet cuts, such as mobile data"
+              ]
+            },
+            {
+              "h": "Where you can live",
+              "p": "Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move."
+            }
+          ],
+          "state": null
+        }
+      ],
+      "sections": {
+        "arrive": {
+          "owner": "Talent Acquisition",
+          "intro": "What to sort out before you travel or start.",
+          "blocks": [
+            {
+              "h": "Documents to have ready",
+              "p": "Your recruiter gives you the exact list. People are usually asked for:",
+              "list": [
+                "Passport, or MyKad if you're Malaysian",
+                "Education certificates and previous employment letters",
+                "Recent passport-style photos",
+                "Bank details, once you have a local account"
+              ]
+            },
+            {
+              "h": "What to pack",
+              "p": "Light, breathable clothes, an umbrella, and a light jacket for air-conditioned offices and malls. Bring a UK-style 3-pin adapter if your devices use a different plug."
+            }
+          ]
+        },
+        "embassy": {
+          "owner": "Talent Acquisition",
+          "intro": "Know where your embassy is before you need it. Keep copies of your passport and pass on your phone."
+        },
+        "live": {
+          "owner": "Talent Acquisition",
+          "intro": "Most people rent a room or a studio in a condo. Start with a short stay, then view places in person.",
+          "blocks": [
+            {
+              "h": "What you pay upfront",
+              "p": "Plan for about 3.5 months' rent before you get the keys: a 2-month security deposit, 1 month's rent in advance and a utility deposit of about half a month, plus stamp duty on the tenancy agreement. These amounts aren't set by law - they're whatever your agreement says.",
+              "tip": "Example: rent of RM1,500 a month means about RM5,250 upfront, plus stamp duty."
+            },
+            {
+              "h": "Where to search",
+              "p": "Whole units and rooms are listed on these sites. A room in a shared condo is a common, cheaper way to start.",
+              "links": [
+                {
+                  "t": "PropertyGuru",
+                  "u": "https://www.propertyguru.com.my"
+                },
+                {
+                  "t": "iProperty",
+                  "u": "https://www.iproperty.com.my"
+                },
+                {
+                  "t": "Mudah.my",
+                  "u": "https://www.mudah.my"
+                },
+                {
+                  "t": "Speedhome",
+                  "u": "https://speedhome.com"
+                }
+              ]
+            },
+            {
+              "h": "Stay safe while you search",
+              "list": [
+                "Book a hotel or serviced apartment for your first 2-4 weeks",
+                "Never pay a deposit before you've seen the unit and read the agreement",
+                "Check the owner's name matches the agreement, and get a receipt for every payment",
+                "Take dated photos of the unit on move-in day"
+              ]
+            }
+          ]
+        },
+        "commute": {
+          "owner": "Facilities",
+          "intro": "Do a test run before Day 1, at the time you'll actually travel."
+        },
+        "money": {
+          "owner": "HR and Payroll",
+          "intro": "Get a local number first - banks and apps ask for one.",
+          "blocks": [
+            {
+              "h": "Opening a bank account",
+              "expat": true,
+              "p": "Most major banks open accounts for Employment Pass holders, in person at a branch. Each bank sets its own rules, and some ask for proof of a minimum income unless your employer pays salaries through them, so ask TP which bank to start with.",
+              "list": [
+                "Passport and your pass, or the approval letter",
+                "An employment letter from TP",
+                "Your Malaysian address and phone number"
+              ],
+              "tip": "Bring a card that works abroad to cover your first weeks."
+            },
+            {
+              "h": "Your phone number",
+              "expat": true,
+              "p": "CelcomDigi, Maxis (Hotlink) and U Mobile sell prepaid SIMs at the airport, in malls and in their stores. Registering one now needs your original passport, a photo taken at the counter and a local address. Tourist SIMs expire after 3 months, so switch to a regular plan once your pass is approved."
+            },
+            {
+              "h": "Paying day to day",
+              "p": "Cards and QR payments are accepted almost everywhere. Touch 'n Go eWallet and DuitNow QR are the most common. Keep some cash for hawker stalls and small shops. A Touch 'n Go card also pays for trains, buses and tolls."
+            }
+          ]
+        },
+        "daily": {
+          "owner": "Talent Acquisition",
+          "intro": "The practical bits of everyday life.",
+          "blocks": [
+            {
+              "h": "Eating out",
+              "p": "Food is cheap, varied and open late. Hawker centres, food courts and 24-hour mamak restaurants are where most people eat. Halal food is everywhere, and Indian and Chinese vegetarian restaurants make meat-free eating easy.",
+              "list": [
+                "Try nasi lemak, roti canai, char kuey teow, banana leaf rice and laksa - Penang's assam laksa is famous"
+              ]
+            },
+            {
+              "h": "Delivery and groceries",
+              "p": "GrabFood and ShopeeFood deliver almost anywhere. For groceries, try AEON, Lotus's or Jaya Grocer, or a 99 Speedmart or 7-Eleven for the basics."
+            },
+            {
+              "h": "Getting around",
+              "p": "Grab is the main ride-hailing app, and Google Maps plans public transport routes well. Rapid KL trains in the Klang Valley take a Touch 'n Go card or a token at the gates. Bank cards work at station counters but not at the gates yet."
+            },
+            {
+              "h": "Healthcare",
+              "p": "Public hospitals treat everyone in an emergency, but foreigners pay higher fees. Private hospitals usually ask for a deposit or your insurance details first, so keep your insurance card with you."
+            }
+          ]
+        },
+        "day1": {
+          "owner": "Training",
+          "intro": "Your Day-1 email has the final details. Here's what to expect.",
+          "blocks": [
+            {
+              "h": "Before you leave home",
+              "list": [
+                "Check your Day-1 email for the time, the building and who to ask for",
+                "Bring your passport or MyKad - building security may need it",
+                "Bring any documents on your onboarding checklist",
+                "Wear smart casual unless your recruiter says otherwise"
+              ],
+              "only": "office"
+            },
+            {
+              "h": "Before you log in",
+              "list": [
+                "Check your Day-1 email for the time and your joining link",
+                "Have your device set up, charged and connected before the session",
+                "Keep your ID and onboarding documents nearby",
+                "Find a quiet space with your camera and headset ready"
+              ],
+              "only": "cloud"
+            },
+            {
+              "h": "What happens",
+              "p": "Expect a welcome session, system access and an introduction to your trainer and training plan. Some set-up steps can take a few days - that's normal."
+            },
+            {
+              "h": "Arrive early",
+              "p": "Aim to arrive 15-20 minutes early so you have time to get through building security.",
+              "only": "office"
+            }
+          ]
+        },
+        "faq": {
+          "owner": "Talent Acquisition"
+        },
+        "pay": {
+          "owner": "HR and Payroll",
+          "intro": "Estimate what lands in your bank account each month, and know what the law guarantees you.",
+          "blocks": [
+            {
+              "h": "Tax basics",
+              "p": "Tax is deducted from your salary every month (PCB), and you file a return once a year on MyTax.",
+              "links": [
+                {
+                  "t": "Inland Revenue Board (LHDN)",
+                  "u": "https://www.hasil.gov.my"
+                }
+              ]
+            },
+            {
+              "h": "Tax residence for foreign employees",
+              "expat": true,
+              "list": [
+                "You're a Malaysian tax resident if you spend 182 days or more in Malaysia in a calendar year",
+                "If you arrive late in the year you may be taxed as a non-resident at first - ask Payroll how this works for you"
+              ]
+            },
+            {
+              "h": "Health cover",
+              "p": "Your offer letter and benefits pack explain the medical cover for your role.",
+              "list": [
+                "SOCSO covers injuries at work, and since 1 June 2026 its LINDUNG 24 JAM scheme also covers accidents outside working hours",
+                "Public hospitals charge foreigners higher fees, and private hospitals usually ask for a deposit or insurance details first",
+                "Travel insurance is worth having until your cover starts"
+              ]
+            },
+            {
+              "h": "Your leave, by law",
+              "p": "Minimums under the Employment Act. Your contract can give you more.",
+              "list": [
+                "Annual leave: 8 days a year (less than 2 years' service), 12 days (2-5 years), 16 days (over 5 years)",
+                "Sick leave: 14, 18 or 22 days a year by length of service, plus up to 60 days if you're hospitalised",
+                "Maternity leave: 98 consecutive days",
+                "Paternity leave: 7 consecutive days for married male employees"
+              ]
+            },
+            {
+              "h": "Your TP benefits",
+              "p": "Your offer letter and benefits pack list the benefits for your role. Ask your recruiter if anything isn't clear.",
+              "list": []
+            }
+          ]
+        },
+        "holidays": {
+          "owner": "HR",
+          "intro": "Holidays depend on the state you work in. Your HR team confirms TP's holiday calendar each year.",
+          "note": "Dates marked 'may change' depend on moon sighting or final announcements. Replacement days follow the official rule for holidays that fall on a Sunday. Source: the 2027 federal and state holiday schedule from the Prime Minister's Department.",
+          "link": {
+            "t": "Official public holiday list (Prime Minister's Department)",
+            "u": "https://www.kabinet.gov.my/hari-kelepasan-am/"
+          },
+          "count": "{n} holidays, including replacement days for those that fall on a Sunday."
+        },
+        "move": {
+          "owner": "Talent Acquisition",
+          "intro": "Coming from overseas means a few extra steps before Day 1. Here's the order they happen in. Your recruiter guides you through each one.",
+          "steps": [
+            {
+              "h": "Accept your offer and send your documents",
+              "when": "Week 0",
+              "p": "TP needs a few documents to apply for your permission to work. Send clear scans of everything on your recruiter's list in one go - missing or blurry documents are the most common cause of delays.",
+              "list": [
+                "Passport, valid well beyond your start date - your recruiter confirms the minimum",
+                "Education certificates and previous employment letters",
+                "A recent passport-style photo on a white background"
+              ]
+            },
+            {
+              "h": "TP applies for your Employment Pass",
+              "when": "After you accept",
+              "p": "TP submits your application to the Immigration Department's Expatriate Services Division (ESD). When it's approved, you get an approval letter and, if your nationality needs one, a Visa with Reference (VDR) letter.",
+              "tip": "Wait for your recruiter's go-ahead before you book flights or give notice at your current job.",
+              "links": [
+                {
+                  "t": "Expatriate Services Division (official)",
+                  "u": "https://esd.imi.gov.my/portal/"
+                }
+              ]
+            },
+            {
+              "h": "Get your single-entry visa, if you need one",
+              "when": "Once your pass is approved",
+              "p": "Many nationalities enter Malaysia on a single-entry visa linked to the approved pass. You apply with your approval letter, VDR letter and passport at a Malaysian embassy or consulate, or online where the eVisa for expatriates is available. Some nationalities only need to show the approval letter when they land - your recruiter tells you which applies to you.",
+              "list": [
+                "The visa lets you enter once and stay up to 30 days, while your pass is put into your passport"
+              ],
+              "tip": "Arriving without the right entry visa can mean being refused entry, so check with your recruiter before you fly."
+            },
+            {
+              "h": "Book your flight and fill in the MDAC",
+              "when": "The week you fly",
+              "p": "Book once your recruiter confirms your arrival date. Submit the Malaysia Digital Arrival Card online in the 3 days before you land.",
+              "list": [
+                "Carry in your hand luggage: passport, single-entry visa (if you need one), printed approval letter, offer letter and your first address in Malaysia"
+              ],
+              "links": [
+                {
+                  "t": "Submit the MDAC (official site)",
+                  "u": "https://imigresen-online.imi.gov.my/mdac/main"
+                }
+              ],
+              "tip": "Use only the official site. Look-alike sites charge fees."
+            },
+            {
+              "h": "Land and settle into your first nights",
+              "when": "Arrival",
+              "p": "Your recruiter confirms where you'll stay when you land and for how long. Use this time to view places to rent, get a local SIM and do a test run of your commute.",
+              "go": [
+                "live",
+                "money",
+                "commute"
+              ]
+            },
+            {
+              "h": "Hand over your passport for pass endorsement",
+              "when": "Within 30 days of arrival",
+              "p": "Your Employment Pass is put into your passport after you arrive, within the 30 days your entry allows. TP will ask for your passport and tell you how long it takes.",
+              "list": [
+                "Don't plan trips outside Malaysia until your pass is in your passport",
+                "Keep copies of your passport and approval letter on your phone while TP has the original"
+              ]
+            },
+            {
+              "h": "Open a bank account and switch to a regular SIM",
+              "when": "Once your pass is endorsed",
+              "p": "With your pass in your passport, you can open a bank account for your salary and move from a tourist SIM to a regular plan.",
+              "go": [
+                "money"
+              ]
+            }
+          ]
+        }
+      },
+      "pay": {
+        "type": "MY",
+        "currency": "RM",
+        "locale": "en-MY",
+        "example": 5000,
+        "residentLabel": "I'll be in Malaysia 182 days or more this year (tax resident)",
+        "years": [
+          {
+            "id": "2027",
+            "label": "2027 (Budget 2027 proposals)",
+            "relief": 12000,
+            "bands": [
+              [
+                5000,
+                0
+              ],
+              [
+                20000,
+                0.01
+              ],
+              [
+                35000,
+                0.03
+              ],
+              [
+                50000,
+                0.06
+              ],
+              [
+                70000,
+                0.11
+              ],
+              [
+                100000,
+                0.18
+              ],
+              [
+                150000,
+                0.24
+              ],
+              [
+                400000,
+                0.25
+              ],
+              [
+                600000,
+                0.26
+              ],
+              [
+                1000000,
+                0.28
+              ],
+              [
+                null,
+                0.3
+              ]
+            ]
+          },
+          {
+            "id": "2026",
+            "label": "2026",
+            "relief": 9000,
+            "bands": [
+              [
+                5000,
+                0
+              ],
+              [
+                20000,
+                0.01
+              ],
+              [
+                35000,
+                0.03
+              ],
+              [
+                50000,
+                0.06
+              ],
+              [
+                70000,
+                0.11
+              ],
+              [
+                100000,
+                0.19
+              ],
+              [
+                400000,
+                0.25
+              ],
+              [
+                600000,
+                0.26
+              ],
+              [
+                2000000,
+                0.28
+              ],
+              [
+                null,
+                0.3
+              ]
+            ]
+          }
+        ],
+        "epfRelief": 4000,
+        "socsoRelief": 350,
+        "rebate": {
+          "limit": 35000,
+          "amount": 400
+        },
+        "nonResidentRate": 0.3,
+        "citizen": {
+          "epf": 0.11,
+          "eis": 0.002
+        },
+        "foreign": {
+          "epf": 0.02,
+          "eis": 0
+        },
+        "socso": {
+          "invalidity": 0.005,
+          "lindung": 0.0075,
+          "ceiling": 6000
+        },
+        "notes": [
+          "Based on basic monthly salary only, for 12 months. Allowances, overtime, bonuses and any extra tax reliefs you claim change the result.",
+          "Employee contributions at 2026 rates: EPF 11% for Malaysians or 2% for foreign employees, SOCSO 0.5%, LINDUNG 24 JAM 0.75% and EIS 0.2% (EIS doesn't apply to foreign employees). SOCSO, LINDUNG and EIS stop at RM6,000 of monthly wages.",
+          "Malaysians and PRs are treated as tax residents. Tax residents get the personal relief, EPF relief (up to RM4,000) and SOCSO relief (up to RM350), plus the RM400 rebate if chargeable income is RM35,000 or less. Foreign employees who aren't tax residents yet pay a flat 30% with no reliefs.",
+          "The 2027 option uses the Budget 2027 proposals: a RM12,000 personal relief and lower 18% and 24% bands. They only apply once Parliament passes them.",
+          "Payroll uses official contribution tables and LHDN's monthly tax (PCB) formula, so your payslip can differ by a few ringgit."
+        ]
+      },
+      "holidayStates": {
+        "KL": "Kuala Lumpur",
+        "SGR": "Selangor",
+        "PNG": "Penang",
+        "JHR": "Johor"
+      },
+      "holidays": [
+        {
+          "d": "2027-01-01",
+          "n": "New Year's Day",
+          "s": [
+            "KL",
+            "SGR",
+            "PNG"
+          ]
+        },
+        {
+          "d": "2027-01-22",
+          "n": "Thaipusam",
+          "s": [
+            "KL",
+            "SGR",
+            "PNG",
+            "JHR"
+          ]
+        },
+        {
+          "d": "2027-02-01",
+          "n": "Federal Territory Day",
+          "s": [
+            "KL"
+          ]
+        },
+        {
+          "d": "2027-02-06",
+          "n": "Chinese New Year"
+        },
+        {
+          "d": "2027-02-07",
+          "n": "Chinese New Year (second day)"
+        },
+        {
+          "d": "2027-02-08",
+          "n": "Replacement holiday for Chinese New Year",
+          "s": [
+            "KL",
+            "SGR",
+            "PNG"
+          ],
+          "r": true
+        },
+        {
+          "d": "2027-02-08",
+          "n": "Awal Ramadan",
+          "s": [
+            "JHR"
+          ],
+          "t": true
+        },
+        {
+          "d": "2027-02-09",
+          "n": "Replacement holiday for Chinese New Year",
+          "s": [
+            "JHR"
+          ],
+          "r": true
+        },
+        {
+          "d": "2027-02-24",
+          "n": "Nuzul Al-Quran",
+          "s": [
+            "KL",
+            "SGR",
+            "PNG"
+          ]
+        },
+        {
+          "d": "2027-03-10",
+          "n": "Hari Raya Aidilfitri",
+          "t": true
+        },
+        {
+          "d": "2027-03-11",
+          "n": "Hari Raya Aidilfitri (second day)",
+          "t": true
+        },
+        {
+          "d": "2027-03-23",
+          "n": "Birthday of the Sultan of Johor",
+          "s": [
+            "JHR"
+          ]
+        },
+        {
+          "d": "2027-05-01",
+          "n": "Labour Day"
+        },
+        {
+          "d": "2027-05-17",
+          "n": "Hari Raya Haji",
+          "t": true
+        },
+        {
+          "d": "2027-05-20",
+          "n": "Wesak Day"
+        },
+        {
+          "d": "2027-06-06",
+          "n": "Awal Muharram"
+        },
+        {
+          "d": "2027-06-07",
+          "n": "Birthday of the Yang di-Pertuan Agong"
+        },
+        {
+          "d": "2027-06-08",
+          "n": "Replacement holiday for Awal Muharram",
+          "r": true
+        },
+        {
+          "d": "2027-07-07",
+          "n": "George Town World Heritage City Day",
+          "s": [
+            "PNG"
+          ]
+        },
+        {
+          "d": "2027-07-10",
+          "n": "Birthday of the Governor of Penang",
+          "s": [
+            "PNG"
+          ]
+        },
+        {
+          "d": "2027-07-11",
+          "n": "Hol of the late Sultan Iskandar",
+          "s": [
+            "JHR"
+          ]
+        },
+        {
+          "d": "2027-08-15",
+          "n": "Maulidur Rasul"
+        },
+        {
+          "d": "2027-08-16",
+          "n": "Replacement holiday for Maulidur Rasul",
+          "r": true
+        },
+        {
+          "d": "2027-08-31",
+          "n": "National Day"
+        },
+        {
+          "d": "2027-09-16",
+          "n": "Malaysia Day"
+        },
+        {
+          "d": "2027-10-28",
+          "n": "Deepavali",
+          "t": true
+        },
+        {
+          "d": "2027-12-11",
+          "n": "Birthday of the Sultan of Selangor",
+          "s": [
+            "SGR"
+          ]
+        },
+        {
+          "d": "2027-12-25",
+          "n": "Christmas Day"
+        }
+      ],
+      "journeyExpat": [
+        "offer",
+        {
+          "id": "pass",
+          "name": "Work pass",
+          "when": "After you accept",
+          "where": "guide",
+          "body": "TP applies for your Employment Pass. When it's approved you get an approval letter and, if your nationality needs one, a letter for your single-entry visa.",
+          "go": [
+            "move"
+          ]
+        },
+        {
+          "id": "visa",
+          "name": "Visa and flight",
+          "when": "Once approved",
+          "where": "guide",
+          "body": "Get your single-entry visa if you need one, book your flight once your recruiter confirms the date, and submit the MDAC in the 3 days before you land.",
+          "go": [
+            "move",
+            "arrive"
+          ]
+        },
+        {
+          "id": "landing",
+          "name": "Arrival",
+          "when": "Your first nights",
+          "where": "guide",
+          "body": "Settle into your first nights, get a local SIM and start viewing places to rent. Within 30 days, TP has your Employment Pass put into your passport.",
+          "go": [
+            "move",
+            "live",
+            "money"
+          ]
+        },
+        "day1",
+        "training",
+        "pay",
+        "d90"
+      ]
+    },
+    "TH": {
+      "name": "Thailand",
+      "people": "Thai",
+      "emergency": [
+        {
+          "n": "191",
+          "l": "Police and general emergencies"
+        },
+        {
+          "n": "1669",
+          "l": "Ambulance and medical emergencies"
+        },
+        {
+          "n": "199",
+          "l": "Fire"
+        },
+        {
+          "n": "1155",
+          "l": "Tourist Police (English spoken)"
+        }
+      ],
+      "facts": [
+        {
+          "k": "Currency",
+          "v": "Thai baht (THB)"
+        },
+        {
+          "k": "Time zone",
+          "v": "UTC+7"
+        },
+        {
+          "k": "Plugs",
+          "v": "Mostly 2-pin sockets, 220V"
+        },
+        {
+          "k": "Weather",
+          "v": "Hot all year; rainy season roughly June to October"
+        },
+        {
+          "k": "Language",
+          "v": "Thai; English is common in offices and central Bangkok"
+        }
+      ],
+      "embassy": {
+        "city": "Bangkok",
+        "note": "Embassies are in Bangkok. Some countries also have consulates in Chiang Mai, Phuket or other cities.",
+        "directory": {
+          "t": "Diplomatic and consular list (Ministry of Foreign Affairs)",
+          "u": "https://www.mfa.go.th/en/page/diplomatic-and-consular-list"
+        },
+        "special": {
+          "Taiwan": "Taipei Economic and Cultural Office in Thailand",
+          "Hong Kong": "Embassy of China",
+          "United Kingdom": "British Embassy",
+          "United States": "U.S. Embassy"
+        }
+      },
+      "social": [
+        {
+          "t": "Facebook",
+          "u": "https://www.facebook.com/wearetpinthailand"
+        },
+        {
+          "t": "Instagram",
+          "u": "https://www.instagram.com/wearetpinthailand"
+        },
+        {
+          "t": "TikTok",
+          "u": "https://www.tiktok.com/@wearetpinthailand"
+        },
+        {
+          "t": "LINE",
+          "u": "https://line.me/R/ti/p/@380twjmk"
+        }
+      ],
+      "sites": [
+        {
+          "id": "bkk-singha",
+          "name": "Singha Complex, Bangkok",
+          "short": "Singha Complex",
+          "address": "Singha Complex, 1788 New Petchaburi Road, Bang Kapi, Huai Khwang, Bangkok 10310",
+          "region": "Bangkok",
+          "transit": [
+            "MRT Phetchaburi (Blue Line) - the building connects directly to the station",
+            "Airport Rail Link Makkasan - linked to MRT Phetchaburi by a covered walkway",
+            "BTS Asok - one MRT stop away, at Sukhumvit"
+          ],
+          "fromAirport": "From Suvarnabhumi, take the Airport Rail Link to Makkasan, then follow the covered walkway to MRT Phetchaburi and the building.",
+          "driving": "At the Asok-Phetchaburi junction. Peak-hour traffic is heavy, so the MRT is usually faster.",
+          "areas": [
+            "MRT Blue Line: Phra Ram 9, Thailand Cultural Centre and Huai Khwang - often better value than Sukhumvit",
+            "Sukhumvit via BTS: Asok, Phrom Phong and Thong Lo (higher rents)",
+            "Airport Rail Link: Ratchaprarop and Ramkhamhaeng"
+          ],
+          "nearby": [
+            "Shops and restaurants inside Singha Complex",
+            "Terminal 21 at Asok",
+            "Central Rama 9"
+          ],
+          "hospitals": [
+            "Bangkok Hospital",
+            "Praram 9 Hospital",
+            "Bumrungrad International Hospital"
+          ],
+          "state": "TH"
+        },
+        {
+          "id": "th-cloud",
+          "name": "Cloud Campus (work from home)",
+          "short": "Cloud Campus",
+          "cloud": true,
+          "region": "Thailand",
+          "areasNote": "Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move.",
+          "wfh": [
+            {
+              "h": "Your equipment",
+              "p": "Your recruiter will confirm how and when you get your work device. Aim to have it set up and tested before Day 1, not on the day."
+            },
+            {
+              "h": "Your workspace",
+              "list": [
+                "A quiet, private space where calls can't be overheard",
+                "A stable internet connection - your recruiter will share the minimum speed",
+                "A backup for power or internet cuts, such as mobile data"
+              ]
+            },
+            {
+              "h": "Where you can live",
+              "p": "Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move."
+            }
+          ],
+          "state": "TH"
+        }
+      ],
+      "sections": {
+        "arrive": {
+          "owner": "Talent Acquisition",
+          "intro": "What to sort out before you travel or start.",
+          "blocks": [
+            {
+              "h": "Documents to have ready",
+              "p": "Your recruiter gives you the exact list. People are usually asked for:",
+              "list": [
+                "Passport, or Thai ID card if you're Thai",
+                "Education certificates and previous employment letters",
+                "Recent passport-style photos",
+                "Bank details, once you have a local account"
+              ]
+            },
+            {
+              "h": "What to pack",
+              "p": "Light clothes for the heat, an umbrella for the rainy season and a layer for cold offices. Most 2-pin plugs fit Thai sockets, but a universal adapter is safest."
+            }
+          ]
+        },
+        "embassy": {
+          "owner": "Talent Acquisition",
+          "intro": "Know where your embassy is before you need it. Keep copies of your passport and visa on your phone."
+        },
+        "live": {
+          "owner": "Talent Acquisition",
+          "intro": "Most people rent a condo unit on a 12-month lease. Start with a short stay, then view places in person.",
+          "blocks": [
+            {
+              "h": "What you pay upfront",
+              "p": "Most Bangkok condos ask for a 2-month security deposit plus the first month's rent when you sign, so about 3 months' rent upfront. Landlords usually ask to see your passport and proof of employment. Agency fees are normally paid by the landlord.",
+              "tip": "Example: rent of 15,000 THB a month means about 45,000 THB when you sign."
+            },
+            {
+              "h": "Where to search",
+              "links": [
+                {
+                  "t": "DDproperty",
+                  "u": "https://www.ddproperty.com"
+                },
+                {
+                  "t": "Hipflat",
+                  "u": "https://www.hipflat.co.th"
+                },
+                {
+                  "t": "FazWaz",
+                  "u": "https://www.fazwaz.com"
+                },
+                {
+                  "t": "Renthub",
+                  "u": "https://www.renthub.in.th"
+                }
+              ]
+            },
+            {
+              "h": "Stay safe while you search",
+              "list": [
+                "Book a hotel or serviced apartment for your first 2-4 weeks",
+                "Never pay a deposit before you've seen the unit and read the lease",
+                "Check the electricity and water rates - some buildings charge more than the standard rate",
+                "Agree in writing what happens if you leave before the lease ends"
+              ]
+            }
+          ]
+        },
+        "commute": {
+          "owner": "Facilities",
+          "intro": "Do a test run before Day 1, at the time you'll actually travel."
+        },
+        "money": {
+          "owner": "HR and Payroll",
+          "intro": "Get a Thai number first - banks and apps ask for one.",
+          "blocks": [
+            {
+              "h": "Opening a bank account",
+              "expat": true,
+              "p": "Thai banks open accounts in person at a branch. It's easiest once your work permit is issued - a Non-B visa with a work permit is the most widely accepted combination.",
+              "list": [
+                "Passport with your Non-B visa",
+                "Your work permit, or an employment letter from TP",
+                "A Thai phone number and your address"
+              ],
+              "tip": "Bring a card that works abroad to cover your first weeks."
+            },
+            {
+              "h": "Your phone number",
+              "expat": true,
+              "p": "AIS and True sell SIMs at the airport, in malls and in their stores. Registration is in person, with your original passport and a face scan. Foreign nationals can register up to 3 SIMs per provider."
+            },
+            {
+              "h": "Paying day to day",
+              "p": "Once you have a Thai bank account, PromptPay QR lets you pay almost anywhere, including street stalls. Until then, cards work in malls and chains - keep cash for markets and street food."
+            }
+          ]
+        },
+        "daily": {
+          "owner": "Talent Acquisition",
+          "intro": "The practical bits of everyday life.",
+          "blocks": [
+            {
+              "h": "Eating out",
+              "p": "Street food, mall food courts and small family restaurants are where most people eat, and it's cheap. Yellow flags with red Thai lettering mean vegetarian (jay) food. Look for the halal sign for halal food.",
+              "list": [
+                "Try pad kra pao, khao man gai, som tam, tom yum and khao soi"
+              ]
+            },
+            {
+              "h": "Delivery and groceries",
+              "p": "GrabFood and LINE MAN deliver across Bangkok. 7-Eleven is on almost every corner, and Lotus's, Big C and Tops cover the weekly shop."
+            },
+            {
+              "h": "Getting around",
+              "p": "The MRT takes contactless Visa, Mastercard and UnionPay cards at the gates. The BTS Skytrain doesn't take bank cards - get a Rabbit card or buy single tickets. Grab, Bolt and metered taxis fill the gaps."
+            },
+            {
+              "h": "Healthcare",
+              "p": "Private hospitals are excellent and used to foreign patients, but they're expensive, so keep your insurance card with you. Local clinics are quicker and cheaper for minor issues."
+            }
+          ]
+        },
+        "day1": {
+          "owner": "Training",
+          "intro": "Your Day-1 email has the final details. Here's what to expect.",
+          "blocks": [
+            {
+              "h": "Before you leave home",
+              "list": [
+                "Check your Day-1 email for the time, the floor and who to ask for",
+                "Bring your passport or Thai ID card - building security may need it",
+                "Bring any documents on your onboarding checklist",
+                "Wear smart casual unless your recruiter says otherwise"
+              ],
+              "only": "office"
+            },
+            {
+              "h": "Before you log in",
+              "list": [
+                "Check your Day-1 email for the time and your joining link",
+                "Have your device set up, charged and connected before the session",
+                "Keep your ID and onboarding documents nearby",
+                "Find a quiet space with your camera and headset ready"
+              ],
+              "only": "cloud"
+            },
+            {
+              "h": "What happens",
+              "p": "Expect a welcome session, system access and an introduction to your trainer and training plan. Some set-up steps can take a few days - that's normal."
+            },
+            {
+              "h": "Arrive early",
+              "p": "Aim to arrive 15-20 minutes early so you have time to get through building security.",
+              "only": "office"
+            }
+          ]
+        },
+        "faq": {
+          "owner": "Talent Acquisition"
+        },
+        "pay": {
+          "owner": "HR and Payroll",
+          "intro": "Estimate what lands in your bank account each month, and know what the law guarantees you.",
+          "blocks": [
+            {
+              "h": "Tax basics",
+              "p": "Tax is withheld from your salary every month, and you file a return (PND 91) once a year by 31 March.",
+              "links": [
+                {
+                  "t": "Revenue Department",
+                  "u": "https://www.rd.go.th"
+                }
+              ]
+            },
+            {
+              "h": "Tax residence for foreign employees",
+              "expat": true,
+              "list": [
+                "You're a Thai tax resident if you spend 180 days or more in Thailand in a calendar year",
+                "Non-residents pay the same rates on income from working in Thailand"
+              ]
+            },
+            {
+              "h": "Health cover",
+              "p": "As an employee you're enrolled in Social Security (Section 33).",
+              "list": [
+                "After 3 months of contributions, you get free treatment at your registered social security hospital",
+                "You can change your registered hospital once a year, during the change window early in the year",
+                "Check your offer letter and benefits pack for any private medical cover for your role",
+                "Travel insurance is worth having for your first 3 months"
+              ]
+            },
+            {
+              "h": "Your leave, by law",
+              "p": "Minimums under the Labour Protection Act. Your contract can give you more.",
+              "list": [
+                "Annual leave: at least 6 working days a year after your first year",
+                "Sick leave: paid for up to 30 working days a year",
+                "Personal business leave: 3 paid days a year",
+                "Maternity leave: up to 120 days, 60 of them on full pay from your employer",
+                "Paternity leave: 15 paid days, within 90 days of the birth"
+              ]
+            },
+            {
+              "h": "Your TP benefits",
+              "p": "Your offer letter and benefits pack list the benefits for your role. Ask your recruiter if anything isn't clear.",
+              "list": []
+            }
+          ]
+        },
+        "holidays": {
+          "owner": "HR",
+          "intro": "By law, companies give at least 13 public holidays a year and announce their list in advance. Most follow the Bank of Thailand calendar below - your HR team confirms TP's list.",
+          "note": "Source: Bank of Thailand holiday notification for 2027. The government can add special holidays during the year.",
+          "link": {
+            "t": "Bank of Thailand 2027 holiday notice (PDF)",
+            "u": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf"
+          },
+          "count": "{n} holidays, with weekend holidays moved to a weekday."
+        },
+        "move": {
+          "owner": "Talent Acquisition",
+          "intro": "Coming from overseas means a few extra steps before and after Day 1. Here's the order they happen in. Your recruiter guides you through each one.",
+          "steps": [
+            {
+              "h": "Accept your offer and send your documents",
+              "when": "Week 0",
+              "p": "TP needs a few documents to apply for your permission to work. Send clear scans of everything on your recruiter's list in one go - missing or blurry documents are the most common cause of delays.",
+              "list": [
+                "Passport, valid well beyond your start date - your recruiter confirms the minimum",
+                "Education certificates and previous employment letters",
+                "A recent passport-style photo on a white background"
+              ]
+            },
+            {
+              "h": "TP gets approval for you to work in Thailand",
+              "when": "After you accept",
+              "p": "Before you travel, TP files for pre-approval of your work permit and sends you the documents you need for your visa.",
+              "tip": "Wait for your recruiter's go-ahead before you book flights or give notice at your current job."
+            },
+            {
+              "h": "Apply for your Non-Immigrant B visa",
+              "when": "Once TP sends your documents",
+              "p": "Apply at a Thai embassy or consulate, or on the official Thai e-Visa site. It's a single-entry visa: use it within 90 days of issue, and you get up to 90 days' stay when you land.",
+              "links": [
+                {
+                  "t": "Thai e-Visa (official)",
+                  "u": "https://www.thaievisa.go.th"
+                }
+              ]
+            },
+            {
+              "h": "Book your flight and fill in the TDAC",
+              "when": "The week you fly",
+              "p": "Book once your recruiter confirms your arrival date. Submit the Thailand Digital Arrival Card online in the 3 days before you land.",
+              "list": [
+                "Carry in your hand luggage: passport with your Non-B visa, the documents TP sent, your offer letter and your first address in Thailand"
+              ],
+              "links": [
+                {
+                  "t": "Submit the TDAC (official site)",
+                  "u": "https://tdac.immigration.go.th"
+                }
+              ],
+              "tip": "Use only the official site. Look-alike sites charge fees."
+            },
+            {
+              "h": "Land and settle into your first nights",
+              "when": "Arrival",
+              "p": "Your recruiter confirms where you'll stay when you land and for how long. Hotels report your address to Immigration (TM30) for you. When you move into a rented place, your landlord must report it within 24 hours - ask them for the receipt.",
+              "go": [
+                "live",
+                "money",
+                "commute"
+              ]
+            },
+            {
+              "h": "Get your work permit",
+              "when": "Soon after you arrive",
+              "p": "TP applies for your work permit online through the Department of Employment's e-WorkPermit system. You may be asked to verify your identity with the ThaiID app. Your recruiter confirms when you can start working.",
+              "links": [
+                {
+                  "t": "e-WorkPermit (official)",
+                  "u": "https://eworkpermit.doe.go.th"
+                }
+              ]
+            },
+            {
+              "h": "Extend your stay to one year",
+              "when": "Before your first 90 days end",
+              "p": "With your work permit, you apply to Immigration to extend your stay for a year. TP will guide you through it. Once that's done, opening a bank account is much easier.",
+              "go": [
+                "money"
+              ]
+            },
+            {
+              "h": "Keep up with 90-day reports",
+              "when": "Every 90 days",
+              "p": "For every 90 days you stay in Thailand without leaving, you report your address to Immigration (TM47). It's free and can be done online, but a late report can mean a fine.",
+              "list": [
+                "Before any trip abroad, ask TP whether you need a re-entry permit - leaving without one can cancel your permission to stay"
+              ]
+            }
+          ]
+        }
+      },
+      "pay": {
+        "type": "TH",
+        "currency": "THB",
+        "locale": "en-TH",
+        "example": 30000,
+        "ssf": {
+          "rate": 0.05,
+          "ceiling": 17500
+        },
+        "expense": {
+          "rate": 0.5,
+          "cap": 100000
+        },
+        "personal": 60000,
+        "bands": [
+          [
+            150000,
+            0
+          ],
+          [
+            300000,
+            0.05
+          ],
+          [
+            500000,
+            0.1
+          ],
+          [
+            750000,
+            0.15
+          ],
+          [
+            1000000,
+            0.2
+          ],
+          [
+            2000000,
+            0.25
+          ],
+          [
+            5000000,
+            0.3
+          ],
+          [
+            null,
+            0.35
+          ]
+        ],
+        "notes": [
+          "Based on basic monthly salary only, for 12 months. Allowances, overtime, bonuses and any extra allowances you claim change the result.",
+          "Social security is 5% of salary, counted on up to 17,500 THB a month, so at most 875 THB.",
+          "Tax deducts the employment expense allowance (50% of salary, up to 100,000 THB a year), the 60,000 THB personal allowance and your social security contributions, then applies the 0-35% bands.",
+          "Monthly withholding is estimated as the year's tax divided by 12. Your payslip can differ slightly."
+        ]
+      },
+      "holidayStates": {
+        "TH": "Thailand"
+      },
+      "holidays": [
+        {
+          "d": "2027-01-01",
+          "n": "New Year's Day"
+        },
+        {
+          "d": "2027-02-22",
+          "n": "Makha Bucha Day (moved from Sunday 21 February)"
+        },
+        {
+          "d": "2027-04-06",
+          "n": "Chakri Memorial Day"
+        },
+        {
+          "d": "2027-04-13",
+          "n": "Songkran Festival"
+        },
+        {
+          "d": "2027-04-14",
+          "n": "Songkran Festival"
+        },
+        {
+          "d": "2027-04-15",
+          "n": "Songkran Festival"
+        },
+        {
+          "d": "2027-05-03",
+          "n": "National Labour Day (moved from Saturday 1 May)"
+        },
+        {
+          "d": "2027-05-04",
+          "n": "Coronation Day"
+        },
+        {
+          "d": "2027-05-20",
+          "n": "Visakha Bucha Day"
+        },
+        {
+          "d": "2027-06-03",
+          "n": "Birthday of H.M. Queen Suthida"
+        },
+        {
+          "d": "2027-07-19",
+          "n": "Asarnha Bucha Day (moved from Sunday 18 July)"
+        },
+        {
+          "d": "2027-07-28",
+          "n": "Birthday of H.M. King Maha Vajiralongkorn"
+        },
+        {
+          "d": "2027-08-12",
+          "n": "Birthday of H.M. Queen Sirikit the Queen Mother and Mother's Day"
+        },
+        {
+          "d": "2027-10-13",
+          "n": "King Bhumibol Adulyadej the Great Memorial Day"
+        },
+        {
+          "d": "2027-10-25",
+          "n": "King Chulalongkorn the Great Memorial Day (moved from Saturday 23 October)"
+        },
+        {
+          "d": "2027-12-06",
+          "n": "Father's Day and National Day (moved from Sunday 5 December)"
+        },
+        {
+          "d": "2027-12-10",
+          "n": "Constitution Day"
+        },
+        {
+          "d": "2027-12-31",
+          "n": "New Year's Eve"
+        }
+      ],
+      "journeyExpat": [
+        "offer",
+        {
+          "id": "pass",
+          "name": "Paperwork",
+          "when": "After you accept",
+          "where": "guide",
+          "body": "TP files for pre-approval of your work permit and sends you the documents for your visa.",
+          "go": [
+            "move"
+          ]
+        },
+        {
+          "id": "visa",
+          "name": "Visa and flight",
+          "when": "Once TP sends documents",
+          "where": "guide",
+          "body": "Apply for your Non-Immigrant B visa, book your flight once your recruiter confirms the date, and submit the TDAC in the 3 days before you land.",
+          "go": [
+            "move",
+            "arrive"
+          ]
+        },
+        {
+          "id": "landing",
+          "name": "Arrival",
+          "when": "Your first weeks",
+          "where": "guide",
+          "body": "Settle into your first nights while TP applies for your work permit. Extend your stay to a year before your first 90 days end, then keep up with 90-day reports.",
+          "go": [
+            "move",
+            "live",
+            "money"
+          ]
+        },
+        "day1",
+        "training",
+        "pay",
+        "d90"
+      ]
+    }
+  }
+}

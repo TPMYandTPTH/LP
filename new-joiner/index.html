@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TP New Joiner Guide</title>
+<meta name="description" content="Everything you need before your first day at TP in Malaysia or Thailand: moving, renting, getting to the office, pay, holidays and Day 1.">
+<meta name="theme-color" content="#4B4C6A">
+<link rel="icon" type="image/png" href="tp-logo-dark.png">
+<style>
+/* VOICE: warm and practical, like a colleague who has already made the move.
+   IDEA: a city metro map - every part of the guide is its own coloured line; the journey across the top is the main line, solid in this guide and dashed on the TP intranet.
+   PICTURE: the journey line in the hero, with brand-curve metro lines sweeping in from the right.
+   COLOUR and TYPE: TP Dark Slate with Dark Indigo depth; each section takes one colour from TP's employee palette; turquoise for actions; one pink ring for the selected stop. TP Sans, Calibri fallback.
+   LAYOUT: gradient hero with controls and the line; sticky nav as a line legend; full-width tinted bands with white cards; gradient footer. */
+@font-face{font-family:'TP Sans';src:local('TP Sans'),local('TPSans-Regular');font-weight:400}
+@font-face{font-family:'TP Sans';src:local('TP Sans Bold'),local('TPSans-Bold');font-weight:700}
+:root{color-scheme:light dark;--slate:#4B4C6A;--indigo:#3E2666;--pink:#FF0082;--teal:#00AF9B;--c:#4B4C6A;--ci:#fff;
+ --bg:light-dark(#ffffff,#15161f);--paper:light-dark(#ffffff,#1f2033);--ink:light-dark(#16171f,#ECE9E7);--mut:light-dark(#5b5c69,#b4b7c4);
+ --line:light-dark(#E6E6E5,#33354c);--link:light-dark(#00756a,#45d8c5);--ta:6%;--sh:0 1px 2px rgba(22,23,40,.05),0 12px 32px -16px rgba(22,23,40,.2)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--ta:11%;--sh:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ta:11%;--sh:none}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+@media(min-width:900px){html{scroll-padding-top:76px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 'TP Sans',Calibri,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* Hero */
+.hero{position:relative;color:#fff;background:linear-gradient(150deg,#4B4C6A 0%,#45416b 48%,#3E2666 100%);overflow:hidden;isolation:isolate}
+.lines{position:absolute;right:0;top:0;height:100%;width:min(54vw,660px);opacity:.55;pointer-events:none;z-index:-1}
+.top .tb{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:22px;padding-bottom:22px}
+.brand{display:flex;align-items:center;gap:0}
+.brand .logo{display:block;height:34px;width:auto;flex:none;margin-right:26px}
+.brand .bt{display:flex;flex-direction:column;line-height:1.2;padding-left:22px;border-left:1px solid rgba(255,255,255,.3)}
+.brand b{font-size:18px}.brand small{opacity:.78;font-size:13.5px}
+.sos{color:#fff;text-decoration:none;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 14px;font-size:14px;white-space:nowrap}
+.sos b{margin-left:4px;font-size:16px}
+.hb{padding:clamp(22px,3.5vw,48px) 0 clamp(32px,4.5vw,60px)}
+.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.03;margin:0 0 16px;max-width:17ch;text-wrap:balance;font-weight:700;letter-spacing:-.01em}
+.lede{max-width:60ch;margin:0 0 26px;color:#E2DFE8;font-size:17.5px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-bottom:clamp(24px,3.5vw,40px)}
+.segc{display:inline-flex;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px}
+.segc button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 20px;display:inline-flex;align-items:center;border-radius:999px;font-weight:700;color:#fff;transition:background .2s,color .2s}
+.segc button[aria-pressed=true]{background:#fff;color:var(--slate)}
+.segc button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.sel{display:flex;align-items:center;gap:10px}.sel span{font-size:14px;color:#E2DFE8}
+.hero select{font:inherit;font-size:16px;min-height:46px;padding:8px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.22);color:#fff;max-width:100%}
+.hero select option{color:#16171f;background:#fff}
+.sw{display:inline-flex;align-items:center;gap:10px;cursor:pointer;min-height:44px;position:relative}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.knob{width:48px;height:28px;border-radius:999px;background:rgba(255,255,255,.28);position:relative;flex:none;transition:background .2s}
+.knob::after{content:'';position:absolute;top:4px;left:4px;width:20px;height:20px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked+.knob{background:var(--teal)}.sw input:checked+.knob::after{transform:translateX(20px)}
+.sw input:focus-visible+.knob{outline:3px solid #fff;outline-offset:2px}
+.map{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:26px;padding:clamp(18px,2.6vw,30px);box-shadow:0 24px 60px -34px rgba(0,0,0,.7)}
+.legend{display:grid;grid-template-columns:var(--g,4fr) var(--i,3fr);gap:4px 12px;font-size:14px;color:#E2DFE8;margin-bottom:6px}
+.lg::before{content:'';display:inline-block;width:28px;height:6px;border-radius:3px;margin-right:8px;vertical-align:middle;background:var(--teal)}
+.lg.i{padding-left:8px}.lg.i::before{background:repeating-linear-gradient(90deg,#C2C7CD 0 8px,transparent 8px 13px)}
+.line{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n,7),minmax(0,1fr))}
+.line li{position:relative}
+.line li::before{content:'';position:absolute;top:25px;left:0;right:0;height:6px;background:var(--teal)}
+.line li.intranet::before{background:repeating-linear-gradient(90deg,#C2C7CD 0 10px,transparent 10px 16px)}
+.line li:first-child::before{left:50%}.line li:last-child::before{right:50%}
+.line button{all:unset;box-sizing:border-box;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;padding:12px 4px 4px;cursor:pointer;color:#fff}
+.tx{display:flex;flex-direction:column;align-items:center;text-align:center}
+.dot{width:32px;height:32px;border-radius:50%;background:#3f3d63;border:6px solid var(--sc,var(--teal));transition:transform .2s,background .2s;flex:none}
+.intranet .dot{border-color:#C2C7CD}
+.line button:hover .dot{transform:scale(1.1)}
+.on .dot{border-color:var(--pink);background:#fff;transform:scale(1.22)!important}
+.nm{font-weight:700;font-size:16px;line-height:1.2}
+.wh{font-size:13px;color:#C9C6D8}
+.line button:focus-visible .dot{outline:3px solid #fff;outline-offset:3px}
+.stage{margin-top:18px;background:var(--paper);color:var(--ink);border-radius:20px;padding:20px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center}
+.stage h3{margin:0;font-size:22px}.stage h3 small{font-weight:400;color:var(--mut);font-size:14px;margin-left:8px}
+.stage p{margin:4px 0 0;max-width:64ch}
+
+/* Chips: teal = action, white with a line dot = go to a section */
+.go{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--teal);color:#0d0e16;text-decoration:none;font-weight:700;font-size:15px;border:0;font-family:inherit;cursor:pointer;transition:filter .15s}
+.chip:hover{filter:brightness(1.08)}
+.lchip{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;background:var(--paper);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;transition:border-color .15s}
+.lchip::before{content:'';width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 25%,transparent);flex:none}
+.lchip:hover{border-color:var(--c)}
+.note{color:var(--mut);font-size:15px}
+
+/* Section nav as a line legend */
+.secnav{background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.secnav{position:sticky;top:0;z-index:5}}
+.scroll{display:flex;gap:2px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:thin}
+.secnav a{flex:none;display:inline-flex;align-items:center;gap:8px;padding:0 14px 0 10px;min-height:44px;border-radius:999px;text-decoration:none;color:var(--ink);font-size:15px;transition:background .15s}
+.secnav a::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+.secnav a:hover,.secnav a[aria-current=true]{background:color-mix(in srgb,var(--c) 13%,var(--bg))}
+.secnav a[aria-current=true]{font-weight:700}
+
+/* Section bands */
+.sec{background:color-mix(in srgb,var(--c) var(--ta),var(--bg));padding:clamp(40px,5vw,72px) 0}
+.sh{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:12px}
+.ri{width:54px;height:54px;border-radius:50%;background:var(--c);color:var(--ci);display:grid;place-items:center;flex:none;box-shadow:0 0 0 7px color-mix(in srgb,var(--c) 18%,transparent)}
+.ri svg{width:27px;height:27px}
+.sh h2{font-size:clamp(27px,3.2vw,36px);line-height:1.08;margin:0;flex:1 1 280px;text-wrap:balance}
+.chk{font-size:13px;color:var(--mut);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.intro{margin:0 0 24px;color:var(--mut);max-width:66ch;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:var(--paper);border:1px solid color-mix(in srgb,var(--c) 16%,var(--line));border-radius:22px;padding:22px 24px;box-shadow:var(--sh)}
+.card.wide{grid-column:1/-1}
+.card h3{margin:0 0 8px;font-size:18.5px;line-height:1.25}
+.card p{margin:0 0 10px}.card ul{margin:0 0 10px;padding-left:1.15em}.card li{margin:6px 0}
+.card li::marker{color:var(--c)}
+.card>:last-child{margin-bottom:0}
+.lk{display:flex;flex-wrap:wrap;gap:6px 18px}
+.lk a{font-weight:700;text-underline-offset:3px}
+.lk a::after{content:' \2197';font-weight:400}
+.tip{font-size:15px;color:var(--mut);border-top:1px solid var(--line);padding-top:10px}
+.facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0}
+.facts dt{color:var(--mut)}.facts dd{margin:0}
+.addr{background:linear-gradient(150deg,#4B4C6A,#3E2666);color:#fff;border:0}
+.addr h3{color:#fff}.addr .ad{font-size:20px;line-height:1.35}
+.addr .acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);font-weight:700;font-size:15px;display:inline-flex;align-items:center}
+.btn:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.sosc{border:2px solid var(--c)}
+.nums{list-style:none;padding:0!important;margin:0;display:grid;gap:12px}
+.nums li{display:flex;align-items:baseline;gap:14px;margin:0!important}
+.nums a{font-size:30px;line-height:1;font-weight:700;min-width:3.3ch;white-space:nowrap;text-decoration:none;color:var(--c);font-variant-numeric:tabular-nums}
+.ef label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
+.ef .row{display:flex;flex-wrap:wrap;gap:8px}
+.ef input{font:inherit;font-size:16px;min-height:46px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px}
+.eo{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.eo:empty{display:none}
+.faq{padding-top:6px;padding-bottom:6px}
+.faq details{border-bottom:1px solid var(--line)}.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;min-height:56px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';margin-left:auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:400;background:color-mix(in srgb,var(--c) 12%,var(--paper));flex:none}
+.faq details[open] summary::after{content:'\2212'}
+.faq p{margin:0 0 18px;max-width:66ch}
+
+/* Steps */
+.steps{list-style:none;margin:0!important;padding:0!important;counter-reset:s}
+.steps>li{position:relative;padding:0 0 30px 66px;margin:0!important;counter-increment:s}
+.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--c);color:var(--ci);display:grid;place-items:center;font-weight:700;font-size:18px;box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 16%,transparent)}
+.steps>li::after{content:'';position:absolute;left:20px;top:52px;bottom:8px;width:4px;border-radius:2px;background:color-mix(in srgb,var(--c) 40%,transparent)}
+.steps>li:last-child{padding-bottom:0}.steps>li:last-child::after{display:none}
+.steps h3{margin:8px 0 2px;font-size:19.5px;line-height:1.25}
+.steps .when{display:inline-block;font-size:13px;font-weight:700;color:light-dark(color-mix(in srgb,var(--c) 88%,#000),color-mix(in srgb,var(--c) 45%,#fff));background:color-mix(in srgb,var(--c) 10%,var(--paper));border-radius:999px;padding:2px 10px;margin:4px 0 10px}
+.steps p,.steps ul{max-width:72ch;margin:0 0 10px}
+.steps .go{margin-top:6px}
+
+/* Pay estimator */
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 36px;align-items:start;margin-top:8px}
+.pc .in{display:grid;gap:16px;margin:0}
+fieldset.fld{border:0;padding:0;margin:0;min-width:0}
+.fld label,.fld legend{display:block;font-size:14px;color:var(--mut);margin-bottom:6px;padding:0}
+.fld input[type=number],.fld select{font:inherit;font-size:16px;min-height:48px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.fld input[type=number]{font-size:24px;font-weight:700;font-variant-numeric:tabular-nums}
+.fld input[type=number]:focus{border-color:var(--teal)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;color:var(--ink);font-size:15px;margin:0}
+.opts label:has(input:checked){border-color:var(--teal);background:color-mix(in srgb,var(--teal) 10%,var(--bg))}
+.opts input{width:18px;height:18px;margin:0;flex:none}
+.opts input,.ck input{accent-color:var(--teal)}
+.ck{display:flex;gap:10px;align-items:flex-start;min-height:44px;cursor:pointer;font-size:15px}
+.ck input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.po{background:linear-gradient(155deg,#4B4C6A 0%,#3E2666 100%);color:#fff;border-radius:20px;padding:24px 26px}
+.po .lbl{display:block;font-size:14px;color:#D4D0E4}
+.po .big{display:block;font-size:clamp(38px,5vw,56px);line-height:1.04;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;margin:2px 0}
+.po .note{color:#D4D0E4}
+.bar{display:flex;height:14px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.14);margin:18px 0 8px}
+.bar span{display:block;height:100%}
+.b1{background:var(--teal)}.b2{background:#9aa2c0}.b3{background:#F5D200}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:#D4D0E4}
+.key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.br{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+.br td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.br td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;padding-left:12px}
+.br tr.tot td{font-weight:700;border-bottom:0;font-size:16px}
+.po .tip{color:#C9C6D8;border-top-color:rgba(255,255,255,.14);margin:6px 0 0}
+.as{margin-top:16px;border-top:1px solid var(--line)}
+.as summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;font-size:15px;color:var(--link)}
+.as ul{margin:0 0 4px;padding-left:1.15em;font-size:14px;color:var(--mut)}
+
+/* Holidays as calendar tiles */
+.hsum{color:var(--mut);margin:0}
+.hol{list-style:none;margin:18px 0 16px!important;padding:0!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px 24px}
+.hol li{display:flex;gap:14px;align-items:center;margin:0!important}
+.hol .past{opacity:.45}
+.cal{flex:none;width:60px;border-radius:12px;overflow:hidden;text-align:center;background:var(--paper);border:1.5px solid color-mix(in srgb,var(--c) 75%,var(--line));line-height:1.1}
+.cal .mo{display:block;background:var(--c);color:var(--ci);font-size:12px;font-weight:700;padding:4px 0}
+.cal .dd{display:block;font-size:23px;font-weight:700;padding:5px 0 6px;font-variant-numeric:tabular-nums}
+.hn{display:flex;flex-direction:column;gap:2px}.hn b{line-height:1.3}.hn small{color:var(--mut);font-size:13px}
+.tag{display:inline-block;font-size:12px;line-height:1.5;padding:1px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--mut);margin-left:6px;white-space:nowrap}
+
+/* Footer */
+.foot{position:relative;background:linear-gradient(150deg,#3E2666 0%,#4B4C6A 100%);color:#fff;padding:clamp(40px,5vw,72px) 0 clamp(28px,4vw,48px);overflow:hidden;isolation:isolate}
+.foot .lines{opacity:.35;width:min(44vw,520px)}
+.foot a{color:#7fe8da}
+.fg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px}
+.foot h2{font-size:clamp(26px,3vw,32px);margin:0 0 8px;line-height:1.12}.foot h3{font-size:16px;margin:0 0 6px}
+.foot p{margin:0 0 14px;color:#E2DFE8;max-width:56ch}
+.so{display:flex;flex-wrap:wrap;gap:4px 18px}
+.sign{font-weight:700;color:#fff!important;margin-top:18px!important;display:flex;align-items:center;gap:16px}
+.sign img{height:30px;width:auto;flex:none}
+.fine{font-size:13px;margin-top:20px!important}
+.err,.loading{padding:56px 0;color:var(--mut)}
+
+@media(max-width:700px){
+ .lines{opacity:.25;width:80vw}
+ .legend{grid-template-columns:1fr}.lg.i{padding-left:0}
+ .line{grid-template-columns:1fr}
+ .line li::before{top:0;bottom:0;left:23px;right:auto;width:6px;height:auto}
+ .line li:first-child::before{left:23px;top:50%}.line li:last-child::before{right:auto;bottom:50%}
+ .line button{flex-direction:row;padding:8px 0;gap:14px}
+ .dot{margin-left:10px}.tx{align-items:flex-start;text-align:left}
+ .stage{grid-template-columns:1fr}
+ .pc{grid-template-columns:1fr}
+ .fg{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .brand small{display:none}.brand .logo{height:30px;margin-right:16px}.brand .bt{padding-left:16px}.sel{width:100%}.sel select{flex:1}
+ .steps>li{padding-left:56px}.steps>li::before{width:38px;height:38px;font-size:16px}.steps>li::after{left:17px;top:46px}
+ .ri{width:46px;height:46px}.ri svg{width:23px;height:23px}
+ .po{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <svg class="lines" viewBox="0 0 640 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="14">
+    <g transform="translate(70 60)">
+    <path d="M680 0C480 0 430 130 430 270S390 540 250 720" stroke="#8F51FF"/>
+    <path d="M680 70C530 70 495 190 495 300S470 560 350 720" stroke="#0087FF"/>
+    <path d="M680 140C575 140 555 250 555 340S545 580 450 720" stroke="#00AF9B"/>
+    <path d="M680 210C625 210 610 310 610 390S612 600 560 720" stroke="#FF5C00"/>
+    <g fill="#45416b" stroke="#fff" stroke-width="5"><circle cx="430" cy="270" r="11"/><circle cx="495" cy="300" r="11"/><circle cx="555" cy="340" r="11"/><circle cx="610" cy="390" r="11"/></g>
+    </g>
+  </svg>
+  <header class="top"><div class="wrap tb">
+    <span class="brand"><img class="logo" src="tp-logo-white.png" alt="TP" width="31" height="34"><span class="bt"><b>New Joiner Guide</b><small>from TP Talent Acquisition</small></span></span>
+    <a class="sos" id="sos" href="#daily">Emergency</a>
+  </div></header>
+  <section class="hb">
+    <div class="wrap">
+      <h1>Everything you need before your first day at TP</h1>
+      <p class="lede">Choose your country and office. This guide covers moving, renting, getting to work, pay and Day 1. Once you've started, policies and HR help are on the TP intranet.</p>
+      <div class="ctl">
+        <div class="segc" role="group" aria-label="Country">
+          <button type="button" data-c="MY" aria-pressed="true">Malaysia</button>
+          <button type="button" data-c="TH" aria-pressed="false">Thailand</button>
+        </div>
+        <label class="sel"><span>Office</span><select id="site" aria-label="Office"></select></label>
+        <label class="sw"><input type="checkbox" id="expat" checked><span class="knob"></span><span>I'm moving from another country</span></label>
+      </div>
+      <div class="map">
+        <div class="legend"><span class="lg g">This guide - before you start</span><span class="lg i">TP intranet - once you've started</span></div>
+        <ol class="line" id="line" aria-label="Your journey"></ol>
+        <div class="stage" id="stage" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<nav class="secnav" aria-label="Sections"><div class="wrap scroll" id="nav"></div></nav>
+<main id="main"><p class="wrap loading">Loading the guide...</p></main>
+<footer class="foot">
+  <svg class="lines" viewBox="0 0 640 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="14">
+    <path d="M680 120C520 120 470 260 470 380S440 640 330 780" stroke="#8F51FF"/>
+    <path d="M680 200C580 200 550 320 550 420S530 660 450 780" stroke="#00AF9B"/>
+    <path d="M680 280C630 280 615 380 615 470S615 680 570 780" stroke="#F5D200"/>
+  </svg>
+  <div class="wrap" id="foot"></div>
+</footer>
+<noscript><p class="wrap err">This guide needs JavaScript to show your country and office details.</p></noscript>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const safe=u=>/^(https:\/\/|tel:)/.test(String(u||''))?esc(u):'#';
+const hex=v=>/^#[0-9a-fA-F]{3,8}$/.test(String(v||''))?v:'';
+const maps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const fdate=d=>{const p=String(d||'').split('-').map(Number);return p[0]&&p[1]?p[2]+' '+MON[p[1]-1]+' '+p[0]:''};
+const ICON={
+  move:'<path d="M3 12.8l17.5-7.3-6.6 15-2.9-6.3z"/><path d="M11 14.2l3.4-3.4"/>',
+  arrive:'<rect x="3.5" y="7" width="17" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/>',
+  embassy:'<path d="M5.5 21V4"/><path d="M5.5 4.5h11l-2.2 4 2.2 4h-11"/>',
+  live:'<path d="M3.5 11.5L12 4l8.5 7.5"/><path d="M6 10v10h12V10"/><path d="M10 20v-5.5h4V20"/>',
+  commute:'<rect x="5.5" y="3.5" width="13" height="13" rx="3"/><path d="M5.5 10h13"/><circle cx="9" cy="13.3" r=".9"/><circle cx="15" cy="13.3" r=".9"/><path d="M8.5 16.5l-2 4M15.5 16.5l2 4"/>',
+  money:'<rect x="3" y="6.5" width="18" height="12.5" rx="2.5"/><path d="M3 10.5h18M15.5 15h2"/>',
+  pay:'<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7h7M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01M8.5 18h.01M12 18h3.5"/>',
+  holidays:'<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M12 12.8l.9 1.9 2 .3-1.45 1.4.35 2-1.8-.95-1.8.95.35-2L9.1 15l2-.3z"/>',
+  daily:'<path d="M4.5 9h11v4.5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M15.5 10.5h1.5a2.5 2.5 0 0 1 0 5h-1.8M8 3.5c-.6.8-.6 1.7 0 2.5M11.5 3.5c-.6.8-.6 1.7 0 2.5"/>',
+  day1:'<rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><circle cx="12" cy="10" r="2.8"/><path d="M8 17c.9-1.9 2.3-2.8 4-2.8s3.1.9 4 2.8"/>',
+  faq:'<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6M12 16.8h.01"/>'
+};
+const svgi=id=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[id]||ICON.faq}</svg>`;
+let D=null,secIO=null;
+const st={c:'MY',site:'',expat:true,stage:'pre'};
+try{Object.assign(st,JSON.parse(localStorage.getItem('tpng')||'{}'))}catch(e){}
+try{const q=new URLSearchParams(location.search);if(q.get('c'))st.c=q.get('c').toUpperCase();if(q.get('office'))st.site=q.get('office');if(q.has('expat'))st.expat=q.get('expat')!=='0'}catch(e){}
+const save=()=>{try{localStorage.setItem('tpng',JSON.stringify(st))}catch(e){}};
+const track=(n,p)=>{try{if(window.gtag)window.gtag('event',n,p||{})}catch(e){}};
+const C=()=>D.countries[st.c];
+const S=()=>C().sites.find(s=>s.id===st.site)||C().sites[0];
+const SEC=id=>D.meta.sections.find(x=>x.id===id)||{};
+const cvars=id=>{const x=SEC(id),c=hex(x.color),i=hex(x.onColor);return (c?`--c:${c};`:'')+(i?`--ci:${i};`:'')};
+const ok=b=>(!b.expat||st.expat)&&(!b.only||(b.only==='cloud')===!!S().cloud);
+const titleOf=x=>x.id==='commute'&&S().cloud?'Working from home':x.title;
+const ext=(u,t,cls)=>`<a${cls?` class="${cls}"`:''} href="${safe(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+const links=ls=>ls&&ls.length?`<p class="lk">${ls.map(l=>ext(l.u,l.t)).join('')}</p>`:'';
+const lchip=id=>{const x=SEC(id);return x.id?`<a class="lchip" style="${cvars(id)}" href="#${esc(id)}">${esc(titleOf(x))}</a>`:''};
+const showSec=id=>{const x=SEC(id);return !!x.id&&(!x.expat||st.expat)};
+
+function card(b){
+  return `<article class="card${b.cls?' '+b.cls:''}">${b.h?`<h3>${esc(b.h)}</h3>`:''}${b.p?`<p>${esc(b.p)}</p>`:''}`+
+    (b.facts?`<dl class="facts">${b.facts.map(f=>`<dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd>`).join('')}</dl>`:'')+
+    (b.list&&b.list.length?`<ul>${b.list.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:'')+
+    links(b.links)+(b.tip?`<p class="tip">${esc(b.tip)}</p>`:'')+(b.html||'')+`</article>`;
+}
+
+function extra(id){
+  const c=C(),s=S(),out=[];
+  if(id==='arrive')out.push({h:'Good to know about '+c.name,facts:c.facts});
+  if(id==='move'){
+    const steps=((c.sections.move||{}).steps||[]).map(sp=>`<li><h3>${esc(sp.h)}</h3>${sp.when?`<span class="when">${esc(sp.when)}</span>`:''}${sp.p?`<p>${esc(sp.p)}</p>`:''}`+
+      (sp.list&&sp.list.length?`<ul>${sp.list.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:'')+links(sp.links)+(sp.tip?`<p class="tip">${esc(sp.tip)}</p>`:'')+
+      (sp.go&&sp.go.length?`<div class="go">${sp.go.filter(showSec).map(lchip).join('')}</div>`:'')+`</li>`).join('');
+    out.push({cls:'wide',html:`<ol class="steps">${steps}</ol>`});
+  }
+  if(id==='embassy'){
+    out.push({cls:'wide',h:'Find your embassy',p:'Type your nationality to open its embassy in '+c.embassy.city+' on Google Maps.',
+      html:`<form id="ef" class="ef" autocomplete="off"><label for="nat">Your nationality</label><div class="row"><input id="nat" list="natl" placeholder="For example, Japan"><button class="chip" type="submit">Find</button></div><datalist id="natl">${D.meta.nationalities.map(n=>`<option value="${esc(n)}">`).join('')}</datalist></form><p id="eo" class="eo" aria-live="polite"></p>`});
+    out.push({h:'Every embassy, officially listed',p:c.embassy.note,links:[c.embassy.directory]});
+    out.push({h:'Worth doing early',list:['Save your embassy address, phone number and emergency line on your phone','Register with your embassy if your country offers it','Keep scans of your passport, pass and approval letters in a secure cloud folder']});
+  }
+  if(id==='live'){
+    if(s.cloud)out.push({h:'Where you can live',p:s.areasNote});
+    else out.push({h:'Areas with an easy commute to '+s.short,list:s.areas,links:[{t:'See the area on Google Maps',u:maps(s.address)}]});
+  }
+  if(id==='commute'){
+    if(s.cloud)return s.wfh.slice();
+    out.push({cls:'addr',h:s.name,html:`<p class="ad">${esc(s.address)}</p><p class="acts">${ext(maps(s.address),'Open in Google Maps','chip')}<button class="btn" type="button" data-copy>Copy address</button></p>`});
+    out.push({h:'By public transport',list:s.transit});
+    if(st.expat)out.push({h:'From the airport',p:s.fromAirport});
+    out.push({h:'By car or Grab',p:s.driving});
+  }
+  if(id==='pay'&&c.pay)out.push({cls:'wide',h:'Take-home pay estimator',html:payForm()});
+  if(id==='holidays'&&c.holidays)out.push({cls:'wide',html:holidaysHTML()});
+  if(id==='daily'){
+    out.push({cls:'sosc',h:'Emergency numbers',html:`<ul class="nums">${c.emergency.map(e=>`<li><a href="tel:${esc(e.n)}">${esc(e.n)}</a><span>${esc(e.l)}</span></li>`).join('')}</ul>`});
+    if(!s.cloud){
+      out.push({h:'Near '+s.short,list:s.nearby,links:[{t:'Restaurants',u:maps('restaurants near '+s.address)},{t:'Halal food',u:maps('halal food near '+s.address)},{t:'Vegetarian food',u:maps('vegetarian food near '+s.address)}]});
+      out.push({h:'Hospitals near the office',links:s.hospitals&&s.hospitals.length?s.hospitals.map(n=>({t:n,u:maps(n+', '+s.region)})):[{t:'Hospitals and clinics nearby',u:maps('hospital near '+s.address)}]});
+    }
+  }
+  return out;
+}
+
+const r05=x=>Math.ceil(x*20-1e-9)/20;
+function bandsTax(ci,bands){
+  let tax=0,prev=0;
+  for(const [top,rate] of bands){const cap=top==null?Infinity:top;if(ci>prev)tax+=(Math.min(ci,cap)-prev)*rate;if(ci<=cap)break;prev=cap}
+  return tax;
+}
+function calcMY(P,g,foreign,resident,yearId){
+  const Y=P.years.find(y=>y.id===yearId)||P.years[0];
+  const mid=g>0?Math.ceil(Math.min(g,P.socso.ceiling)/100)*100-50:0;
+  const epf=Math.ceil(g*(foreign?P.foreign.epf:P.citizen.epf)-1e-9);
+  const soc=r05(mid*P.socso.invalidity),lin=r05(mid*P.socso.lindung),eis=foreign?0:r05(mid*P.citizen.eis);
+  let annualTax;
+  if(resident){
+    const rel=Y.relief+Math.min(epf*12,P.epfRelief)+Math.min((soc+lin+eis)*12,P.socsoRelief);
+    const ci=Math.max(0,g*12-rel);
+    annualTax=bandsTax(ci,Y.bands);
+    if(ci<=P.rebate.limit)annualTax=Math.max(0,annualTax-P.rebate.amount);
+  }else annualTax=g*12*P.nonResidentRate;
+  const tax=annualTax/12,contrib=epf+soc+lin+eis;
+  const rows=[['EPF (retirement savings)',epf],['SOCSO',soc],['LINDUNG 24 JAM (SOCSO)',lin]];
+  if(!foreign)rows.push(['EIS (employment insurance)',eis]);
+  rows.push([resident?'Income tax (monthly estimate)':'Income tax at the 30% non-resident rate',tax]);
+  return {rows,contrib,tax,annualTax,net:g-contrib-tax};
+}
+function calcTH(P,g){
+  const ssf=Math.round(Math.min(g,P.ssf.ceiling)*P.ssf.rate);
+  const inc=g*12,ni=Math.max(0,inc-Math.min(inc*P.expense.rate,P.expense.cap)-P.personal-ssf*12);
+  const annualTax=bandsTax(ni,P.bands),tax=annualTax/12;
+  return {rows:[['Social security',ssf],['Income tax (monthly estimate)',tax]],contrib:ssf,tax,annualTax,net:g-ssf-tax};
+}
+function payForm(){
+  const P=C().pay,ps=(st.pay&&st.pay[st.c])||{};
+  const sal=ps.sal??P.example,foreign=ps.foreign??st.expat,res=ps.res??true,yr=ps.yr||(P.years?P.years[0].id:'');
+  let h=`<div class="pc"><form class="in" id="pf" autocomplete="off"><div class="fld"><label for="sal">Monthly basic salary (${esc(P.currency)})</label><input id="sal" type="number" inputmode="decimal" min="0" step="50" value="${esc(sal)}"></div>`;
+  if(P.type==='MY'){
+    h+=`<fieldset class="fld"><legend>You are</legend><div class="opts"><label><input type="radio" name="pn" value="local"${foreign?'':' checked'}>Malaysian or PR</label><label><input type="radio" name="pn" value="foreign"${foreign?' checked':''}>A foreign employee</label></div></fieldset>`+
+      `<label class="ck" id="presw"${foreign?'':' hidden'}><input type="checkbox" id="pres"${res?' checked':''}><span>${esc(P.residentLabel)}</span></label>`+
+      `<div class="fld"><label for="pyr">Tax year</label><select id="pyr">${P.years.map(y=>`<option value="${esc(y.id)}"${y.id===yr?' selected':''}>${esc(y.label)}</option>`).join('')}</select></div>`;
+  }
+  return h+`<p class="note">Enter your own salary - the starting figure is only an example.</p></form><div class="po" id="po" aria-live="polite"></div></div><details class="as"><summary>How this estimate works</summary><ul>${P.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details>`;
+}
+function payRun(){
+  const P=C().pay,po=$('#po');if(!P||!po)return;
+  const g=Math.max(0,parseFloat($('#sal').value)||0),cur=esc(P.currency);
+  const fx=n=>new Intl.NumberFormat(P.locale,{minimumFractionDigits:2,maximumFractionDigits:2}).format(n);
+  const f0=n=>new Intl.NumberFormat(P.locale,{maximumFractionDigits:0}).format(n);
+  let R,saved={sal:g};
+  if(P.type==='MY'){
+    const fo=(document.querySelector('input[name=pn]:checked')||{}).value==='foreign',yr=$('#pyr').value;
+    $('#presw').hidden=!fo;
+    const res=fo?$('#pres').checked:true;
+    R=calcMY(P,g,fo,res,yr);Object.assign(saved,{foreign:fo,res,yr});
+  }else R=calcTH(P,g);
+  st.pay=st.pay||{};st.pay[st.c]=saved;save();
+  if(!g){po.innerHTML='<p class="note">Enter a monthly salary to see your estimate.</p>';return}
+  const pct=v=>Math.min(100,Math.max(0,v/g*100)).toFixed(2);
+  po.innerHTML=`<span class="lbl">Estimated take-home</span><b class="big">${cur} ${esc(f0(R.net))}</b><span class="lbl">a month</span>`+
+    `<div class="bar" role="img" aria-label="Take-home ${pct(R.net)}%, contributions ${pct(R.contrib)}%, income tax ${pct(R.tax)}% of salary"><span class="b1" style="width:${pct(R.net)}%"></span><span class="b2" style="width:${pct(R.contrib)}%"></span><span class="b3" style="width:${pct(R.tax)}%"></span></div>`+
+    `<div class="key"><span><i class="b1"></i>Take-home</span><span><i class="b2"></i>Contributions</span><span><i class="b3"></i>Income tax</span></div>`+
+    `<table class="br"><tbody><tr><td>Basic salary</td><td class="n">${esc(fx(g))}</td></tr>${R.rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">- ${esc(fx(v))}</td></tr>`).join('')}<tr class="tot"><td>Take-home</td><td class="n">${esc(fx(R.net))}</td></tr></tbody></table>`+
+    `<p class="tip">Income tax for the year: about ${cur} ${esc(f0(R.annualTax))} (${(R.annualTax/(g*12)*100).toFixed(1)}% of salary). This is an estimate, not tax advice.</p>`;
+}
+function holidaysHTML(){
+  const c=C(),s=S(),sec=c.sections.holidays||{},names=c.holidayStates||{},code=s.state;
+  const list=c.holidays.filter(h=>!code||!h.s||h.s.includes(code));
+  const now=new Date(),tk=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();
+  const rows=list.map(h=>{
+    const [y,m,d]=h.d.split('-').map(Number),dt=new Date(y,m-1,d);
+    const tags=(h.t?'<span class="tag">May change</span>':'')+(h.r?'<span class="tag">Replacement day</span>':'')+(!code&&h.s?`<span class="tag">${esc(h.s.map(x=>names[x]||x).join(', '))} only</span>`:'');
+    return `<li${y*10000+m*100+d<tk?' class="past"':''}><time class="cal" datetime="${esc(h.d)}"><span class="mo">${esc(MON[m-1])}</span><span class="dd">${esc(d)}</span></time><span class="hn"><b>${esc(h.n)}</b><small>${esc(DAY[dt.getDay()])}${tags}</small></span></li>`;
+  }).join('');
+  const where=code?(names[code]||c.name):c.name;
+  const head=code?`2027 holidays for ${s.short} (${where})`:`2027 holidays in ${c.name}`;
+  const sum=code?String(sec.count||'{n} holidays.').replace('{n}',list.length):'Which ones apply depends on the state you work in.';
+  return `<h3>${esc(head)}</h3><p class="hsum">${esc(sum)}</p><ul class="hol">${rows}</ul>${sec.note?`<p class="tip">${esc(sec.note)}</p>`:''}${sec.link?links([sec.link]):''}`;
+}
+
+function sections(){
+  const c=C(),list=D.meta.sections.filter(x=>!x.expat||st.expat);
+  $('#nav').innerHTML=list.map(x=>`<a href="#${esc(x.id)}" style="${cvars(x.id)}" data-nav="${esc(x.id)}">${esc(titleOf(x))}</a>`).join('');
+  $('#main').innerHTML=list.map(x=>{
+    const sec=c.sections[x.id]||{};
+    const body=x.id==='faq'
+      ?`<div class="card faq">${D.meta.faq.filter(ok).map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>`
+      :`<div class="grid">${extra(x.id).concat(x.id==='commute'&&S().cloud?[]:(sec.blocks||[]).filter(ok)).map(card).join('')}</div>`;
+    const by=sec.owner?' by '+esc(sec.owner):'';
+    return `<section class="sec" id="${esc(x.id)}" style="${cvars(x.id)}"><div class="wrap"><div class="sh"><span class="ri">${svgi(x.id)}</span><h2>${esc(titleOf(x))}</h2><span class="chk">Checked ${esc(fdate(sec.checked||D.meta.lastChecked))}${by}</span></div>${sec.intro&&!(x.id==='commute'&&S().cloud)?`<p class="intro">${esc(sec.intro)}</p>`:''}${body}</div></section>`;
+  }).join('');
+  payRun();
+  watchNav();
+}
+function watchNav(){
+  if(secIO)secIO.disconnect();
+  if(!('IntersectionObserver' in window))return;
+  secIO=new IntersectionObserver(es=>{
+    es.forEach(en=>{if(en.isIntersecting){
+      document.querySelectorAll('[data-nav]').forEach(a=>a.setAttribute('aria-current',String(a.dataset.nav===en.target.id)));
+      const a=document.querySelector(`[data-nav="${en.target.id}"]`);
+      if(a){const n=$('#nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}
+    }});
+  },{rootMargin:'-35% 0px -60% 0px'});
+  document.querySelectorAll('.sec').forEach(s=>secIO.observe(s));
+}
+
+function jlist(){
+  const c=C();
+  if(!st.expat||!c.journeyExpat)return D.meta.journey;
+  const M=Object.fromEntries(D.meta.journey.map(j=>[j.id,j]));
+  return c.journeyExpat.map(x=>typeof x==='string'?M[x]:x).filter(Boolean);
+}
+function journey(){
+  const J=jlist(),g=J.filter(j=>j.where!=='intranet').length;
+  if(!J.some(j=>j.id===st.stage))st.stage=J[0].id;
+  $('#line').style.setProperty('--n',J.length);
+  const lg=document.querySelector('.legend');lg.style.setProperty('--g',g+'fr');lg.style.setProperty('--i',(J.length-g)+'fr');
+  const scol=j=>{const id=(j.go||[]).find(showSec);const col=id&&hex(SEC(id).color);return col?` style="--sc:${col}"`:''};
+  $('#line').innerHTML=J.map(j=>`<li class="${j.where==='intranet'?'intranet':'guide'}${j.id===st.stage?' on':''}"><button type="button" data-stage="${esc(j.id)}" aria-pressed="${j.id===st.stage}"><span class="dot"${j.where==='intranet'?'':scol(j)}></span><span class="tx"><span class="nm">${esc(j.name)}</span><span class="wh">${esc(j.when)}</span></span></button></li>`).join('');
+  const j=J.find(x=>x.id===st.stage);
+  let go='';
+  if(j.where==='intranet'){
+    go=D.meta.intranetUrl?ext(D.meta.intranetUrl,'Open the TP intranet','chip'):`<span class="note">On the TP intranet - you'll get your login in your first days.</span>`;
+  }else go=(j.go||[]).filter(showSec).map(lchip).join('');
+  $('#stage').innerHTML=`<div><h3>${esc(j.name)} <small>${esc(j.when)}</small></h3><p>${esc(j.body)}</p></div><div class="go">${go}</div>`;
+}
+
+function controls(){
+  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===st.c)));
+  const c=C();
+  if(!c.sites.some(s=>s.id===st.site))st.site=c.sites[0].id;
+  $('#site').innerHTML=c.sites.map(s=>`<option value="${esc(s.id)}"${s.id===st.site?' selected':''}>${esc(s.name)}</option>`).join('');
+  $('#expat').checked=!!st.expat;
+  $('#sos').innerHTML=`Emergency <b>${esc(c.emergency[0].n)}</b>`;
+}
+
+function foot(){
+  const c=C(),m=D.meta,so=ls=>ls.map(l=>ext(l.u,l.t)).join('');
+  $('#foot').innerHTML=`<div class="fg"><div><h2>Questions before Day 1?</h2><p>Your recruiter is your first contact until you start. After that, the TP intranet has policies, payroll and HR contacts.</p>${m.intranetUrl?`<p>${ext(m.intranetUrl,'Open the TP intranet','chip')}</p>`:''}<p class="sign"><img src="tp-logo-white.png" alt="TP" width="27" height="30"><span>${esc(m.signoff)}</span></p></div>`+
+    `<div><h3>TP in ${esc(c.name)}</h3><p class="so">${so(c.social)}</p><h3>TP worldwide</h3><p class="so">${so(m.global)}</p></div></div>`+
+    `<p class="fine">Version ${esc(m.version)}. Information last checked ${esc(fdate(m.lastChecked))}. Visa, bank and rental rules change, so always confirm with the official links.</p>`;
+}
+
+function render(){controls();journey();sections();foot();save()}
+
+document.addEventListener('click',e=>{
+  if(!D)return;
+  const cb=e.target.closest('[data-c]');
+  if(cb){if(st.c!==cb.dataset.c){st.c=cb.dataset.c;st.site='';render();track('select_country',{country:st.c})}return}
+  const sb=e.target.closest('[data-stage]');
+  if(sb){st.stage=sb.dataset.stage;journey();save();track('journey_stage',{stage:st.stage});return}
+  const cp=e.target.closest('[data-copy]');
+  if(cp){
+    const reset=t=>{cp.textContent=t;setTimeout(()=>{cp.textContent='Copy address'},1800)};
+    try{navigator.clipboard.writeText(S().address).then(()=>reset('Copied'),()=>reset('Copy failed'))}catch(err){reset('Copy failed')}
+  }
+});
+$('#site').addEventListener('change',e=>{if(!D)return;st.site=e.target.value;sections();journey();save();track('select_site',{site:st.site})});
+$('#expat').addEventListener('change',e=>{if(!D)return;st.expat=e.target.checked;sections();journey();save()});
+['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#pf'))payRun()}));
+document.addEventListener('submit',e=>{
+  if(e.target&&e.target.id==='pf'){e.preventDefault();return}
+  if(!e.target||e.target.id!=='ef')return;
+  e.preventDefault();
+  const c=C(),o=$('#eo'),raw=$('#nat').value.trim();
+  if(!raw){o.textContent='Type your nationality first.';return}
+  const n=D.meta.nationalities.find(x=>x.toLowerCase()===raw.toLowerCase())||raw;
+  if(n.toLowerCase()===c.name.toLowerCase()||n.toLowerCase()===String(c.people).toLowerCase()){o.textContent="You're a citizen here, so you won't need an embassy.";return}
+  const nm=(c.embassy.special&&c.embassy.special[n])||('Embassy of '+n);
+  o.innerHTML=ext(maps(nm+', '+c.embassy.city),nm+', '+c.embassy.city+' on Google Maps','chip')+(n==='Hong Kong'?'<span class="note">Hong Kong passport holders get consular help from the Chinese embassy.</span>':'');
+  track('embassy_search',{country:st.c});
+});
+
+fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{
+  D=d;
+  if(!D.countries[st.c])st.c=Object.keys(D.countries)[0];
+  if(D.meta.ga4Id){
+    window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};
+    window.gtag('js',new Date());window.gtag('config',D.meta.ga4Id);
+    const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(D.meta.ga4Id);document.head.appendChild(g);
+  }
+  render();
+  if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
+}).catch(()=>{
+  $('#main').innerHTML='<p class="wrap err">The guide content could not be loaded. If you opened this file straight from your computer, publish it together with content.json (for example on GitHub Pages) and open it from there.</p>';
+});
+}
+</script>
+</body>
+</html>
