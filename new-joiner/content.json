@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TP New Joiner Guide",
-    "version": "1.0 (team review)",
+    "version": "1.1 (team review)",
     "lastChecked": "2026-12-03",
     "intranetUrl": "",
     "ga4Id": "",
@@ -350,10 +350,6 @@
           "u": "https://www.instagram.com/wearetpinmalaysia"
         },
         {
-          "t": "TikTok",
-          "u": "https://www.tiktok.com/@wearetpinmalaysia"
-        },
-        {
           "t": "LINE",
           "u": "https://line.me/R/ti/p/@286nmdsd"
         }
@@ -522,7 +518,7 @@
           "wfh": [
             {
               "h": "Your equipment",
-              "p": "Your recruiter will confirm how and when you get your work device. Aim to have it set up and tested before Day 1, not on the day."
+              "p": "Your recruiter will confirm how and when you get your work device. Home delivery needs about 5 working days before your start date, and IT doesn't work weekends, so plan any pickup for a weekday. Aim to have it set up and tested before Day 1."
             },
             {
               "h": "Your workspace",
@@ -570,6 +566,12 @@
           "intro": "Most people rent a room or a studio in a condo. Start with a short stay, then view places in person.",
           "blocks": [
             {
+              "h": "Line up viewings before you land",
+              "expat": true,
+              "p": "TP's accommodation covers your first 7 days, and training starts soon after you arrive. Shortlist areas, contact agents and book viewings for your first few days, so you're not dealing with landlords during training.",
+              "tip": "Your recruiter confirms where you'll stay for those 7 days."
+            },
+            {
               "h": "What you pay upfront",
               "p": "Plan for about 3.5 months' rent before you get the keys: a 2-month security deposit, 1 month's rent in advance and a utility deposit of about half a month, plus stamp duty on the tenancy agreement. These amounts aren't set by law - they're whatever your agreement says.",
               "tip": "Example: rent of RM1,500 a month means about RM5,250 upfront, plus stamp duty."
@@ -599,7 +601,7 @@
             {
               "h": "Stay safe while you search",
               "list": [
-                "Book a hotel or serviced apartment for your first 2-4 weeks",
+                "If your first stay ends before you find a place, book a hotel or serviced apartment for a few weeks rather than rushing into a lease",
                 "Never pay a deposit before you've seen the unit and read the agreement",
                 "Check the owner's name matches the agreement, and get a receipt for every payment",
                 "Take dated photos of the unit on move-in day"
@@ -618,13 +620,18 @@
             {
               "h": "Opening a bank account",
               "expat": true,
-              "p": "Most major banks open accounts for Employment Pass holders, in person at a branch. Each bank sets its own rules, and some ask for proof of a minimum income unless your employer pays salaries through them, so ask TP which bank to start with.",
+              "p": "Banks open accounts for Employment Pass holders in person at a branch, and their rules differ. Some ask for a minimum monthly salary of about RM8,000-10,000, some don't open accounts for certain nationalities, and bank staff no longer come to the TP office. Ask your recruiter which banks work for your site and nationality before you go.",
               "list": [
                 "Passport and your pass, or the approval letter",
                 "An employment letter from TP",
                 "Your Malaysian address and phone number"
               ],
-              "tip": "Bring a card that works abroad to cover your first weeks."
+              "tip": "Plan for 2-3 hours at the branch, and bring a card that works abroad to cover your first weeks."
+            },
+            {
+              "h": "If your account isn't ready by payday",
+              "expat": true,
+              "p": "TP can pay your salary through a Touch 'n Go eWallet while you wait for a bank account - your recruiter or HR will explain how. Verifying your passport in the app can take a few attempts, so start as soon as you land."
             },
             {
               "h": "Your phone number",
@@ -687,8 +694,21 @@
               "only": "cloud"
             },
             {
+              "h": "Your welcome session",
+              "only": "office",
+              "p": "From January 2027, most new joiners in Malaysia start with a welcome session on Monday morning, with people from HR, payroll, Talent Acquisition, training, IT and facilities there to help. Some programmes start on another day or shift - your Day-1 email confirms yours."
+            },
+            {
               "h": "What happens",
-              "p": "Expect a welcome session, system access and an introduction to your trainer and training plan. Some set-up steps can take a few days - that's normal."
+              "p": "Expect a welcome session, system access and an introduction to your trainer and training plan. Your login is switched on the day before you start, but some set-up steps can take a few days - that's normal."
+            },
+            {
+              "h": "Your badge and locker",
+              "only": "office",
+              "list": [
+                "Send a clear photo when your recruiter asks - it's used to get your staff badge and building access ready for Day 1",
+                "Lockers are first come, first served and work with your staff card"
+              ]
             },
             {
               "h": "Arrive early",
@@ -715,12 +735,15 @@
               ]
             },
             {
-              "h": "Tax residence for foreign employees",
+              "h": "Why your first payslips may look smaller",
               "expat": true,
               "list": [
                 "You're a Malaysian tax resident if you spend 182 days or more in Malaysia in a calendar year",
-                "If you arrive late in the year you may be taxed as a non-resident at first - ask Payroll how this works for you"
-              ]
+                "Days spent outside Malaysia don't count towards your 182 days, so check with Payroll before a long trip",
+                "Untick the tax-resident box in the estimator to see your first months' pay"
+              ],
+              "p": "Until you're known to be a tax resident, Payroll has to deduct tax at a flat 30% - usually for about your first 6 months. Once you've been in Malaysia 182 days in the year, the lower resident rates apply. If you end up a tax resident for that year, you can claim back the extra tax when you file your return on MyTax.",
+              "tip": "If you arrive late in the year you may be taxed as a non-resident at first - ask Payroll how this works for you"
             },
             {
               "h": "Health cover",
@@ -811,7 +834,7 @@
             {
               "h": "Land and settle into your first nights",
               "when": "Arrival",
-              "p": "Your recruiter confirms where you'll stay when you land and for how long. Use this time to view places to rent, get a local SIM and do a test run of your commute.",
+              "p": "TP's accommodation covers your first 7 days - your recruiter confirms where. That goes quickly once training starts, so line up rental viewings before you fly, get a local SIM and do a test run of your commute.",
               "go": [
                 "live",
                 "money",
@@ -1172,9 +1195,9 @@
         {
           "id": "landing",
           "name": "Arrival",
-          "when": "Your first nights",
+          "when": "Your first week",
           "where": "guide",
-          "body": "Settle into your first nights, get a local SIM and start viewing places to rent. Within 30 days, TP has your Employment Pass put into your passport.",
+          "body": "Settle into TP's accommodation for your first 7 days, get a local SIM and view places to rent. Within 30 days, TP has your Employment Pass put into your passport.",
           "go": [
             "move",
             "live",
@@ -1252,10 +1275,6 @@
         {
           "t": "Instagram",
           "u": "https://www.instagram.com/wearetpinthailand"
-        },
-        {
-          "t": "TikTok",
-          "u": "https://www.tiktok.com/@wearetpinthailand"
         },
         {
           "t": "LINE",
