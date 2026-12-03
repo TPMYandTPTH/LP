@@ -11,20 +11,30 @@
 /* VOICE: warm and practical, like a colleague who has already made the move.
    IDEA: a city metro map - every part of the guide is its own coloured line; the journey across the top is the main line, solid in this guide and dashed on the TP intranet.
    PICTURE: the journey line in the hero, with brand-curve metro lines sweeping in from the right.
-   COLOUR and TYPE: TP Dark Slate with Dark Indigo depth; each section takes one colour from TP's employee palette; turquoise for actions; one pink ring for the selected stop. TP Sans, Calibri fallback.
-   LAYOUT: gradient hero with controls and the line; sticky nav as a line legend; full-width tinted bands with white cards; gradient footer. */
+   COLOUR and TYPE: TP Dark Slate with Dark Indigo depth; each section takes one colour from TP's employee palette; turquoise for actions; one pink ring for the selected stop. TP Sans, Calibri fallback; Noto Sans for Japanese, Korean, Chinese and Thai.
+   LAYOUT: gradient hero with controls and the line; sticky nav as a line legend; full-width tinted bands with white cards; gradient footer.
+   LANGUAGES: English is the master in content.json. i18n/<code>.json holds "English text": "translation" pairs. Any English string without a translation shows in English. */
 @font-face{font-family:'TP Sans';src:local('TP Sans'),local('TPSans-Regular');font-weight:400}
 @font-face{font-family:'TP Sans';src:local('TP Sans Bold'),local('TPSans-Bold');font-weight:700}
 :root{color-scheme:light dark;--slate:#4B4C6A;--indigo:#3E2666;--pink:#FF0082;--teal:#00AF9B;--c:#4B4C6A;--ci:#fff;
  --bg:light-dark(#ffffff,#15161f);--paper:light-dark(#ffffff,#1f2033);--ink:light-dark(#16171f,#ECE9E7);--mut:light-dark(#5b5c69,#b4b7c4);
- --line:light-dark(#E6E6E5,#33354c);--link:light-dark(#00756a,#45d8c5);--ta:6%;--sh:0 1px 2px rgba(22,23,40,.05),0 12px 32px -16px rgba(22,23,40,.2)}
+ --line:light-dark(#E6E6E5,#33354c);--link:light-dark(#00756a,#45d8c5);--ta:6%;--sh:0 1px 2px rgba(22,23,40,.05),0 12px 32px -16px rgba(22,23,40,.2);
+ --ff:'TP Sans',Calibri,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+:root[lang=ja]{--ff:'TP Sans',Calibri,'Noto Sans JP','Noto Sans CJK JP','Hiragino Sans','Yu Gothic UI',Meiryo,sans-serif}
+:root[lang=ko]{--ff:'TP Sans',Calibri,'Noto Sans KR','Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+:root[lang=zh-Hans]{--ff:'TP Sans',Calibri,'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif}
+:root[lang=th]{--ff:'TP Sans',Calibri,'Noto Sans Thai','Leelawadee UI',Thonburi,Tahoma,sans-serif}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark;--ta:11%;--sh:none}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ta:11%;--sh:none}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
 @media(min-width:900px){html{scroll-padding-top:76px}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 'TP Sans',Calibri,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--ff);overflow-x:clip}
+button,input,select{font-family:inherit}
+:root[lang=ko]{word-break:keep-all;overflow-wrap:anywhere}
+:root:is([lang=ja],[lang=zh-Hans]){line-break:strict}
+:root[lang=ja] :is(h1,h2,h3,.nm,.lchip,.secnav a){word-break:auto-phrase}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
 a{color:var(--link)}
 :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
@@ -38,19 +48,33 @@ a{color:var(--link)}
 .brand .logo{display:block;height:34px;width:auto;flex:none;margin-right:26px}
 .brand .bt{display:flex;flex-direction:column;line-height:1.2;padding-left:22px;border-left:1px solid rgba(255,255,255,.3)}
 .brand b{font-size:18px}.brand small{opacity:.78;font-size:13.5px}
-.sos{color:#fff;text-decoration:none;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.28);border-radius:999px;padding:8px 14px;font-size:14px;white-space:nowrap}
-.sos b{margin-left:4px;font-size:16px}
+.tr{display:flex;align-items:center;gap:8px;flex:none}
+.pill{color:#fff;text-decoration:none;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.28);border-radius:999px;min-height:40px;padding:0 14px;font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;gap:7px}
+.pill svg{width:16px;height:16px;flex:none}
+.sos b{font-size:16px}
+.lang{position:relative;cursor:pointer;font-weight:700;letter-spacing:.02em}
+.lang .cv{width:12px;height:12px;opacity:.8}
+.lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0}
+.lang select option{color:#16171f;background:#fff}
+.lang:focus-within{outline:3px solid var(--teal);outline-offset:2px}
+.lang:hover,.sos:hover{background:rgba(255,255,255,.18)}
 .hb{padding:clamp(22px,3.5vw,48px) 0 clamp(32px,4.5vw,60px)}
 .hero h1{font-size:clamp(34px,5vw,56px);line-height:1.03;margin:0 0 16px;max-width:17ch;text-wrap:balance;font-weight:700;letter-spacing:-.01em}
+:root:is([lang=ja],[lang=ko],[lang=zh-Hans]) .hero h1{max-width:12.5em;line-height:1.2;letter-spacing:0}
+:root[lang=th] .hero h1{max-width:20ch;line-height:1.3;letter-spacing:0}
+:root:not([lang=en]) h2,:root:not([lang=en]) h3{line-height:1.3}
 .lede{max-width:60ch;margin:0 0 26px;color:#E2DFE8;font-size:17.5px}
+.tnote{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:-12px 0 24px;font-size:14px;color:#D4D0E4;max-width:70ch}
+.tnote button{all:unset;cursor:pointer;color:#7fe8da;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.tnote button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .ctl{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-bottom:clamp(24px,3.5vw,40px)}
 .segc{display:inline-flex;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:4px}
 .segc button{all:unset;box-sizing:border-box;cursor:pointer;min-height:44px;padding:0 20px;display:inline-flex;align-items:center;border-radius:999px;font-weight:700;color:#fff;transition:background .2s,color .2s}
 .segc button[aria-pressed=true]{background:#fff;color:var(--slate)}
 .segc button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .sel{display:flex;align-items:center;gap:10px}.sel span{font-size:14px;color:#E2DFE8}
-.hero select{font:inherit;font-size:16px;min-height:46px;padding:8px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.22);color:#fff;max-width:100%}
-.hero select option{color:#16171f;background:#fff}
+.hero .sel select{font:inherit;font-size:16px;min-height:46px;padding:8px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.22);color:#fff;max-width:100%}
+.hero .sel select option{color:#16171f;background:#fff}
 .sw{display:inline-flex;align-items:center;gap:10px;cursor:pointer;min-height:44px;position:relative}
 .sw input{position:absolute;opacity:0;width:1px;height:1px}
 .knob{width:48px;height:28px;border-radius:999px;background:rgba(255,255,255,.28);position:relative;flex:none;transition:background .2s}
@@ -190,7 +214,7 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
 .hol li{display:flex;gap:14px;align-items:center;margin:0!important}
 .hol .past{opacity:.45}
 .cal{flex:none;width:60px;border-radius:12px;overflow:hidden;text-align:center;background:var(--paper);border:1.5px solid color-mix(in srgb,var(--c) 75%,var(--line));line-height:1.1}
-.cal .mo{display:block;background:var(--c);color:var(--ci);font-size:12px;font-weight:700;padding:4px 0}
+.cal .mo{display:block;background:var(--c);color:var(--ci);font-size:12px;font-weight:700;padding:4px 0;white-space:nowrap}
 .cal .dd{display:block;font-size:23px;font-weight:700;padding:5px 0 6px;font-variant-numeric:tabular-nums}
 .hn{display:flex;flex-direction:column;gap:2px}.hn b{line-height:1.3}.hn small{color:var(--mut);font-size:13px}
 .tag{display:inline-block;font-size:12px;line-height:1.5;padding:1px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--mut);margin-left:6px;white-space:nowrap}
@@ -221,7 +245,10 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
  .fg{grid-template-columns:1fr}
 }
 @media(max-width:600px){
- .brand small{display:none}.brand .logo{height:30px;margin-right:16px}.brand .bt{padding-left:16px}.sel{width:100%}.sel select{flex:1}
+ .top .tb{gap:8px}
+ .brand small{display:none}.brand b{font-size:16px}.brand .logo{height:28px;margin-right:12px}.brand .bt{padding-left:12px}
+ .pill{padding:0 11px;gap:5px}.lang .gl,.sos .sl{display:none}
+ .sel{width:100%}.sel select{flex:1}
  .steps>li{padding-left:56px}.steps>li::before{width:38px;height:38px;font-size:16px}.steps>li::after{left:17px;top:46px}
  .ri{width:46px;height:46px}.ri svg{width:23px;height:23px}
  .po{padding:20px}
@@ -241,31 +268,40 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
     </g>
   </svg>
   <header class="top"><div class="wrap tb">
-    <span class="brand"><img class="logo" src="tp-logo-white.png" alt="TP" width="31" height="34"><span class="bt"><b>New Joiner Guide</b><small>from TP Talent Acquisition</small></span></span>
-    <a class="sos" id="sos" href="#daily">Emergency</a>
+    <span class="brand"><img class="logo" src="tp-logo-white.png" alt="TP" width="31" height="34"><span class="bt"><b data-t>New Joiner Guide</b><small data-t>from TP Talent Acquisition</small></span></span>
+    <span class="tr">
+      <label class="pill lang" id="langw" hidden>
+        <svg class="gl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg>
+        <span id="lcur" aria-hidden="true">EN</span>
+        <svg class="cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        <select id="lang" data-tl="Language" aria-label="Language"></select>
+      </label>
+      <a class="pill sos" id="sos" href="#daily">Emergency</a>
+    </span>
   </div></header>
   <section class="hb">
     <div class="wrap">
-      <h1>Everything you need before your first day at TP</h1>
-      <p class="lede">Choose your country and office. This guide covers moving, renting, getting to work, pay and Day 1. Once you've started, policies and HR help are on the TP intranet.</p>
+      <h1 data-t>Everything you need before your first day at TP</h1>
+      <p class="lede" data-t>Choose your country and office. This guide covers moving, renting, getting to work, pay and Day 1. Once you've started, policies and HR help are on the TP intranet.</p>
+      <p class="tnote" id="tnote" hidden></p>
       <div class="ctl">
-        <div class="segc" role="group" aria-label="Country">
-          <button type="button" data-c="MY" aria-pressed="true">Malaysia</button>
-          <button type="button" data-c="TH" aria-pressed="false">Thailand</button>
+        <div class="segc" role="group" data-tl="Country" aria-label="Country">
+          <button type="button" data-c="MY" aria-pressed="true" data-t>Malaysia</button>
+          <button type="button" data-c="TH" aria-pressed="false" data-t>Thailand</button>
         </div>
-        <label class="sel"><span>Office</span><select id="site" aria-label="Office"></select></label>
-        <label class="sw"><input type="checkbox" id="expat" checked><span class="knob"></span><span>I'm moving from another country</span></label>
+        <label class="sel"><span data-t>Office</span><select id="site" data-tl="Office" aria-label="Office"></select></label>
+        <label class="sw"><input type="checkbox" id="expat" checked><span class="knob"></span><span data-t>I'm moving from another country</span></label>
       </div>
       <div class="map">
-        <div class="legend"><span class="lg g">This guide - before you start</span><span class="lg i">TP intranet - once you've started</span></div>
-        <ol class="line" id="line" aria-label="Your journey"></ol>
+        <div class="legend"><span class="lg g" data-t>This guide - before you start</span><span class="lg i" data-t>TP intranet - once you've started</span></div>
+        <ol class="line" id="line" data-tl="Your journey" aria-label="Your journey"></ol>
         <div class="stage" id="stage" aria-live="polite"></div>
       </div>
     </div>
   </section>
 </div>
 
-<nav class="secnav" aria-label="Sections"><div class="wrap scroll" id="nav"></div></nav>
+<nav class="secnav" data-tl="Sections" aria-label="Sections"><div class="wrap scroll" id="nav"></div></nav>
 <main id="main"><p class="wrap loading">Loading the guide...</p></main>
 <footer class="foot">
   <svg class="lines" viewBox="0 0 640 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="14">
@@ -280,13 +316,26 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
 <script>
 {
 const $=s=>document.querySelector(s);
-const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const safe=u=>/^(https:\/\/|tel:)/.test(String(u||''))?esc(u):'#';
+// Translation: L holds "English": "translation" pairs for the chosen language. Data stays in English; only what is shown is translated.
+let D=null,L={},LANG='en',secIO=null;
+const LC={};
+const MISS=new Set();
+const T=s=>{if(typeof s!=='string')return s;const v=L[s];if(typeof v==='string'&&v)return v;if(LANG!=='en'&&/[A-Za-z]/.test(s))MISS.add(s);return s};
+window.tpI18nMissing=()=>[...MISS];
+const raw=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const esc=v=>raw(T(v));
+const f=(tpl,vars)=>String(T(tpl)).replace(/\{(\w+)\}/g,(m,k)=>vars&&k in vars?String(T(vars[k])):m);
+const safe=u=>/^(https:\/\/|tel:)/.test(String(u||''))?raw(u):'#';
 const hex=v=>/^#[0-9a-fA-F]{3,8}$/.test(String(v||''))?v:'';
 const maps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
-const fdate=d=>{const p=String(d||'').split('-').map(Number);return p[0]&&p[1]?p[2]+' '+MON[p[1]-1]+' '+p[0]:''};
+const LG=()=>((D&&D.meta.languages)||[]).find(l=>l.code===LANG)||{code:'en',locale:'en-GB'};
+const dfmt=o=>{try{return new Intl.DateTimeFormat(LG().locale||'en-GB',o)}catch(e){return new Intl.DateTimeFormat('en-GB',o)}};
+const pd=d=>String(d||'').split('-').map(Number);
+const fdate=d=>{const p=pd(d);if(!p[0]||!p[1])return '';return LANG==='en'?p[2]+' '+MON[p[1]-1]+' '+p[0]:dfmt({day:'numeric',month:'short',year:'numeric'}).format(new Date(p[0],p[1]-1,p[2]||1))};
+const fmon=dt=>LANG==='en'?MON[dt.getMonth()]:dfmt({month:'short'}).format(dt);
+const fday=dt=>LANG==='en'?DAY[dt.getDay()]:dfmt({weekday:'long'}).format(dt);
 const ICON={
   move:'<path d="M3 12.8l17.5-7.3-6.6 15-2.9-6.3z"/><path d="M11 14.2l3.4-3.4"/>',
   arrive:'<rect x="3.5" y="7" width="17" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/>',
@@ -300,11 +349,12 @@ const ICON={
   day1:'<rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><circle cx="12" cy="10" r="2.8"/><path d="M8 17c.9-1.9 2.3-2.8 4-2.8s3.1.9 4 2.8"/>',
   faq:'<circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6M12 16.8h.01"/>'
 };
+const PHONE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4z"/></svg>';
 const svgi=id=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[id]||ICON.faq}</svg>`;
-let D=null,secIO=null;
-const st={c:'MY',site:'',expat:true,stage:'pre'};
+const st={c:'MY',site:'',expat:true,stage:'pre',lang:''};
 try{Object.assign(st,JSON.parse(localStorage.getItem('tpng')||'{}'))}catch(e){}
-try{const q=new URLSearchParams(location.search);if(q.get('c'))st.c=q.get('c').toUpperCase();if(q.get('office'))st.site=q.get('office');if(q.has('expat'))st.expat=q.get('expat')!=='0'}catch(e){}
+const Q=(()=>{try{return new URLSearchParams(location.search)}catch(e){return new URLSearchParams()}})();
+if(Q.get('c'))st.c=Q.get('c').toUpperCase();if(Q.get('office'))st.site=Q.get('office');if(Q.has('expat'))st.expat=Q.get('expat')!=='0';
 const save=()=>{try{localStorage.setItem('tpng',JSON.stringify(st))}catch(e){}};
 const track=(n,p)=>{try{if(window.gtag)window.gtag('event',n,p||{})}catch(e){}};
 const C=()=>D.countries[st.c];
@@ -315,19 +365,19 @@ const ok=b=>(!b.expat||st.expat)&&(!b.only||(b.only==='cloud')===!!S().cloud);
 const titleOf=x=>x.id==='commute'&&S().cloud?'Working from home':x.title;
 const ext=(u,t,cls)=>`<a${cls?` class="${cls}"`:''} href="${safe(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
 const links=ls=>ls&&ls.length?`<p class="lk">${ls.map(l=>ext(l.u,l.t)).join('')}</p>`:'';
-const lchip=id=>{const x=SEC(id);return x.id?`<a class="lchip" style="${cvars(id)}" href="#${esc(id)}">${esc(titleOf(x))}</a>`:''};
+const lchip=id=>{const x=SEC(id);return x.id?`<a class="lchip" style="${cvars(id)}" href="#${raw(id)}">${esc(titleOf(x))}</a>`:''};
 const showSec=id=>{const x=SEC(id);return !!x.id&&(!x.expat||st.expat)};
 
 function card(b){
   return `<article class="card${b.cls?' '+b.cls:''}">${b.h?`<h3>${esc(b.h)}</h3>`:''}${b.p?`<p>${esc(b.p)}</p>`:''}`+
-    (b.facts?`<dl class="facts">${b.facts.map(f=>`<dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd>`).join('')}</dl>`:'')+
+    (b.facts?`<dl class="facts">${b.facts.map(x=>`<dt>${esc(x.k)}</dt><dd>${esc(x.v)}</dd>`).join('')}</dl>`:'')+
     (b.list&&b.list.length?`<ul>${b.list.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:'')+
     links(b.links)+(b.tip?`<p class="tip">${esc(b.tip)}</p>`:'')+(b.html||'')+`</article>`;
 }
 
 function extra(id){
   const c=C(),s=S(),out=[];
-  if(id==='arrive')out.push({h:'Good to know about '+c.name,facts:c.facts});
+  if(id==='arrive')out.push({h:f('Good to know about {country}',{country:c.name}),facts:c.facts});
   if(id==='move'){
     const steps=((c.sections.move||{}).steps||[]).map(sp=>`<li><h3>${esc(sp.h)}</h3>${sp.when?`<span class="when">${esc(sp.when)}</span>`:''}${sp.p?`<p>${esc(sp.p)}</p>`:''}`+
       (sp.list&&sp.list.length?`<ul>${sp.list.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:'')+links(sp.links)+(sp.tip?`<p class="tip">${esc(sp.tip)}</p>`:'')+
@@ -335,18 +385,18 @@ function extra(id){
     out.push({cls:'wide',html:`<ol class="steps">${steps}</ol>`});
   }
   if(id==='embassy'){
-    out.push({cls:'wide',h:'Find your embassy',p:'Type your nationality to open its embassy in '+c.embassy.city+' on Google Maps.',
-      html:`<form id="ef" class="ef" autocomplete="off"><label for="nat">Your nationality</label><div class="row"><input id="nat" list="natl" placeholder="For example, Japan"><button class="chip" type="submit">Find</button></div><datalist id="natl">${D.meta.nationalities.map(n=>`<option value="${esc(n)}">`).join('')}</datalist></form><p id="eo" class="eo" aria-live="polite"></p>`});
+    out.push({cls:'wide',h:'Find your embassy',p:f('Type your nationality to open its embassy in {city} on Google Maps.',{city:c.embassy.city}),
+      html:`<form id="ef" class="ef" autocomplete="off"><label for="nat">${esc('Your nationality')}</label><div class="row"><input id="nat" list="natl" placeholder="${esc('For example, Japan')}"><button class="chip" type="submit">${esc('Find')}</button></div><datalist id="natl">${D.meta.nationalities.map(n=>`<option value="${esc(n)}">`).join('')}</datalist></form><p id="eo" class="eo" aria-live="polite"></p>`});
     out.push({h:'Every embassy, officially listed',p:c.embassy.note,links:[c.embassy.directory]});
     out.push({h:'Worth doing early',list:['Save your embassy address, phone number and emergency line on your phone','Register with your embassy if your country offers it','Keep scans of your passport, pass and approval letters in a secure cloud folder']});
   }
   if(id==='live'){
     if(s.cloud)out.push({h:'Where you can live',p:s.areasNote});
-    else out.push({h:'Areas with an easy commute to '+s.short,list:s.areas,links:[{t:'See the area on Google Maps',u:maps(s.address)}]});
+    else out.push({h:f('Areas with an easy commute to {site}',{site:s.short}),list:s.areas,links:[{t:'See the area on Google Maps',u:maps(s.address)}]});
   }
   if(id==='commute'){
     if(s.cloud)return s.wfh.slice();
-    out.push({cls:'addr',h:s.name,html:`<p class="ad">${esc(s.address)}</p><p class="acts">${ext(maps(s.address),'Open in Google Maps','chip')}<button class="btn" type="button" data-copy>Copy address</button></p>`});
+    out.push({cls:'addr',h:s.name,html:`<p class="ad">${raw(s.address)}</p><p class="acts">${ext(maps(s.address),'Open in Google Maps','chip')}<button class="btn" type="button" data-copy>${esc('Copy address')}</button></p>`});
     out.push({h:'By public transport',list:s.transit});
     if(st.expat)out.push({h:'From the airport',p:s.fromAirport});
     out.push({h:'By car or Grab',p:s.driving});
@@ -354,9 +404,9 @@ function extra(id){
   if(id==='pay'&&c.pay)out.push({cls:'wide',h:'Take-home pay estimator',html:payForm()});
   if(id==='holidays'&&c.holidays)out.push({cls:'wide',html:holidaysHTML()});
   if(id==='daily'){
-    out.push({cls:'sosc',h:'Emergency numbers',html:`<ul class="nums">${c.emergency.map(e=>`<li><a href="tel:${esc(e.n)}">${esc(e.n)}</a><span>${esc(e.l)}</span></li>`).join('')}</ul>`});
+    out.push({cls:'sosc',h:'Emergency numbers',html:`<ul class="nums">${c.emergency.map(e=>`<li><a href="tel:${raw(e.n)}">${raw(e.n)}</a><span>${esc(e.l)}</span></li>`).join('')}</ul>`});
     if(!s.cloud){
-      out.push({h:'Near '+s.short,list:s.nearby,links:[{t:'Restaurants',u:maps('restaurants near '+s.address)},{t:'Halal food',u:maps('halal food near '+s.address)},{t:'Vegetarian food',u:maps('vegetarian food near '+s.address)}]});
+      out.push({h:f('Near {site}',{site:s.short}),list:s.nearby,links:[{t:'Restaurants',u:maps('restaurants near '+s.address)},{t:'Halal food',u:maps('halal food near '+s.address)},{t:'Vegetarian food',u:maps('vegetarian food near '+s.address)}]});
       out.push({h:'Hospitals near the office',links:s.hospitals&&s.hospitals.length?s.hospitals.map(n=>({t:n,u:maps(n+', '+s.region)})):[{t:'Hospitals and clinics nearby',u:maps('hospital near '+s.address)}]});
     }
   }
@@ -396,17 +446,17 @@ function calcTH(P,g){
 function payForm(){
   const P=C().pay,ps=(st.pay&&st.pay[st.c])||{};
   const sal=ps.sal??P.example,foreign=ps.foreign??st.expat,res=ps.res??true,yr=ps.yr||(P.years?P.years[0].id:'');
-  let h=`<div class="pc"><form class="in" id="pf" autocomplete="off"><div class="fld"><label for="sal">Monthly basic salary (${esc(P.currency)})</label><input id="sal" type="number" inputmode="decimal" min="0" step="50" value="${esc(sal)}"></div>`;
+  let h=`<div class="pc"><form class="in" id="pf" autocomplete="off"><div class="fld"><label for="sal">${esc(f('Monthly basic salary ({cur})',{cur:P.currency}))}</label><input id="sal" type="number" inputmode="decimal" min="0" step="50" value="${raw(sal)}"></div>`;
   if(P.type==='MY'){
-    h+=`<fieldset class="fld"><legend>You are</legend><div class="opts"><label><input type="radio" name="pn" value="local"${foreign?'':' checked'}>Malaysian or PR</label><label><input type="radio" name="pn" value="foreign"${foreign?' checked':''}>A foreign employee</label></div></fieldset>`+
+    h+=`<fieldset class="fld"><legend>${esc('You are')}</legend><div class="opts"><label><input type="radio" name="pn" value="local"${foreign?'':' checked'}>${esc('Malaysian or PR')}</label><label><input type="radio" name="pn" value="foreign"${foreign?' checked':''}>${esc('A foreign employee')}</label></div></fieldset>`+
       `<label class="ck" id="presw"${foreign?'':' hidden'}><input type="checkbox" id="pres"${res?' checked':''}><span>${esc(P.residentLabel)}</span></label>`+
-      `<div class="fld"><label for="pyr">Tax year</label><select id="pyr">${P.years.map(y=>`<option value="${esc(y.id)}"${y.id===yr?' selected':''}>${esc(y.label)}</option>`).join('')}</select></div>`;
+      `<div class="fld"><label for="pyr">${esc('Tax year')}</label><select id="pyr">${P.years.map(y=>`<option value="${raw(y.id)}"${y.id===yr?' selected':''}>${esc(y.label)}</option>`).join('')}</select></div>`;
   }
-  return h+`<p class="note">Enter your own salary - the starting figure is only an example.</p></form><div class="po" id="po" aria-live="polite"></div></div><details class="as"><summary>How this estimate works</summary><ul>${P.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details>`;
+  return h+`<p class="note">${esc('Enter your own salary - the starting figure is only an example.')}</p></form><div class="po" id="po" aria-live="polite"></div></div><details class="as"><summary>${esc('How this estimate works')}</summary><ul>${P.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details>`;
 }
 function payRun(){
   const P=C().pay,po=$('#po');if(!P||!po)return;
-  const g=Math.max(0,parseFloat($('#sal').value)||0),cur=esc(P.currency);
+  const g=Math.max(0,parseFloat($('#sal').value)||0),cur=raw(P.currency);
   const fx=n=>new Intl.NumberFormat(P.locale,{minimumFractionDigits:2,maximumFractionDigits:2}).format(n);
   const f0=n=>new Intl.NumberFormat(P.locale,{maximumFractionDigits:0}).format(n);
   let R,saved={sal:g};
@@ -417,39 +467,40 @@ function payRun(){
     R=calcMY(P,g,fo,res,yr);Object.assign(saved,{foreign:fo,res,yr});
   }else R=calcTH(P,g);
   st.pay=st.pay||{};st.pay[st.c]=saved;save();
-  if(!g){po.innerHTML='<p class="note">Enter a monthly salary to see your estimate.</p>';return}
+  if(!g){po.innerHTML=`<p class="note">${esc('Enter a monthly salary to see your estimate.')}</p>`;return}
   const pct=v=>Math.min(100,Math.max(0,v/g*100)).toFixed(2);
-  po.innerHTML=`<span class="lbl">Estimated take-home</span><b class="big">${cur} ${esc(f0(R.net))}</b><span class="lbl">a month</span>`+
-    `<div class="bar" role="img" aria-label="Take-home ${pct(R.net)}%, contributions ${pct(R.contrib)}%, income tax ${pct(R.tax)}% of salary"><span class="b1" style="width:${pct(R.net)}%"></span><span class="b2" style="width:${pct(R.contrib)}%"></span><span class="b3" style="width:${pct(R.tax)}%"></span></div>`+
-    `<div class="key"><span><i class="b1"></i>Take-home</span><span><i class="b2"></i>Contributions</span><span><i class="b3"></i>Income tax</span></div>`+
-    `<table class="br"><tbody><tr><td>Basic salary</td><td class="n">${esc(fx(g))}</td></tr>${R.rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">- ${esc(fx(v))}</td></tr>`).join('')}<tr class="tot"><td>Take-home</td><td class="n">${esc(fx(R.net))}</td></tr></tbody></table>`+
-    `<p class="tip">Income tax for the year: about ${cur} ${esc(f0(R.annualTax))} (${(R.annualTax/(g*12)*100).toFixed(1)}% of salary). This is an estimate, not tax advice.</p>`;
+  po.innerHTML=`<span class="lbl">${esc('Estimated take-home')}</span><b class="big">${cur} ${raw(f0(R.net))}</b><span class="lbl">${esc('a month')}</span>`+
+    `<div class="bar" role="img" aria-label="${esc(f('Take-home {a}%, contributions {b}%, income tax {c}% of salary',{a:pct(R.net),b:pct(R.contrib),c:pct(R.tax)}))}"><span class="b1" style="width:${pct(R.net)}%"></span><span class="b2" style="width:${pct(R.contrib)}%"></span><span class="b3" style="width:${pct(R.tax)}%"></span></div>`+
+    `<div class="key"><span><i class="b1"></i>${esc('Take-home')}</span><span><i class="b2"></i>${esc('Contributions')}</span><span><i class="b3"></i>${esc('Income tax')}</span></div>`+
+    `<table class="br"><tbody><tr><td>${esc('Basic salary')}</td><td class="n">${raw(fx(g))}</td></tr>${R.rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">- ${raw(fx(v))}</td></tr>`).join('')}<tr class="tot"><td>${esc('Take-home')}</td><td class="n">${raw(fx(R.net))}</td></tr></tbody></table>`+
+    `<p class="tip">${esc(f('Income tax for the year: about {cur} {amt} ({pct}% of salary). This is an estimate, not tax advice.',{cur:P.currency,amt:f0(R.annualTax),pct:(R.annualTax/(g*12)*100).toFixed(1)}))}</p>`;
 }
 function holidaysHTML(){
   const c=C(),s=S(),sec=c.sections.holidays||{},names=c.holidayStates||{},code=s.state;
   const list=c.holidays.filter(h=>!code||!h.s||h.s.includes(code));
   const now=new Date(),tk=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();
   const rows=list.map(h=>{
-    const [y,m,d]=h.d.split('-').map(Number),dt=new Date(y,m-1,d);
-    const tags=(h.t?'<span class="tag">May change</span>':'')+(h.r?'<span class="tag">Replacement day</span>':'')+(!code&&h.s?`<span class="tag">${esc(h.s.map(x=>names[x]||x).join(', '))} only</span>`:'');
-    return `<li${y*10000+m*100+d<tk?' class="past"':''}><time class="cal" datetime="${esc(h.d)}"><span class="mo">${esc(MON[m-1])}</span><span class="dd">${esc(d)}</span></time><span class="hn"><b>${esc(h.n)}</b><small>${esc(DAY[dt.getDay()])}${tags}</small></span></li>`;
+    const [y,m,d]=pd(h.d),dt=new Date(y,m-1,d);
+    const tags=(h.t?`<span class="tag">${esc('May change')}</span>`:'')+(h.r?`<span class="tag">${esc('Replacement day')}</span>`:'')+(!code&&h.s?`<span class="tag">${esc(f('{states} only',{states:h.s.map(x=>T(names[x]||x)).join(', ')}))}</span>`:'');
+    return `<li${y*10000+m*100+d<tk?' class="past"':''}><time class="cal" datetime="${raw(h.d)}"><span class="mo">${raw(fmon(dt))}</span><span class="dd">${raw(d)}</span></time><span class="hn"><b>${esc(h.n)}</b><small>${raw(fday(dt))}${tags}</small></span></li>`;
   }).join('');
   const where=code?(names[code]||c.name):c.name;
-  const head=code?`2027 holidays for ${s.short} (${where})`:`2027 holidays in ${c.name}`;
-  const sum=code?String(sec.count||'{n} holidays.').replace('{n}',list.length):'Which ones apply depends on the state you work in.';
+  const head=code?f('2027 holidays for {site} ({where})',{site:s.short,where}):f('2027 holidays in {country}',{country:c.name});
+  const sum=code?f(sec.count||'{n} holidays.',{n:list.length}):'Which ones apply depends on the state you work in.';
   return `<h3>${esc(head)}</h3><p class="hsum">${esc(sum)}</p><ul class="hol">${rows}</ul>${sec.note?`<p class="tip">${esc(sec.note)}</p>`:''}${sec.link?links([sec.link]):''}`;
 }
 
 function sections(){
   const c=C(),list=D.meta.sections.filter(x=>!x.expat||st.expat);
-  $('#nav').innerHTML=list.map(x=>`<a href="#${esc(x.id)}" style="${cvars(x.id)}" data-nav="${esc(x.id)}">${esc(titleOf(x))}</a>`).join('');
+  $('#nav').innerHTML=list.map(x=>`<a href="#${raw(x.id)}" style="${cvars(x.id)}" data-nav="${raw(x.id)}">${esc(titleOf(x))}</a>`).join('');
   $('#main').innerHTML=list.map(x=>{
     const sec=c.sections[x.id]||{};
     const body=x.id==='faq'
-      ?`<div class="card faq">${D.meta.faq.filter(ok).map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>`
+      ?`<div class="card faq">${D.meta.faq.filter(ok).map(q=>`<details><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join('')}</div>`
       :`<div class="grid">${extra(x.id).concat(x.id==='commute'&&S().cloud?[]:(sec.blocks||[]).filter(ok)).map(card).join('')}</div>`;
-    const by=sec.owner?' by '+esc(sec.owner):'';
-    return `<section class="sec" id="${esc(x.id)}" style="${cvars(x.id)}"><div class="wrap"><div class="sh"><span class="ri">${svgi(x.id)}</span><h2>${esc(titleOf(x))}</h2><span class="chk">Checked ${esc(fdate(sec.checked||D.meta.lastChecked))}${by}</span></div>${sec.intro&&!(x.id==='commute'&&S().cloud)?`<p class="intro">${esc(sec.intro)}</p>`:''}${body}</div></section>`;
+    const d=fdate(sec.checked||D.meta.lastChecked);
+    const chk=sec.owner?f('Checked {d} by {o}',{d,o:sec.owner}):f('Checked {d}',{d});
+    return `<section class="sec" id="${raw(x.id)}" style="${cvars(x.id)}"><div class="wrap"><div class="sh"><span class="ri">${svgi(x.id)}</span><h2>${esc(titleOf(x))}</h2><span class="chk">${esc(chk)}</span></div>${sec.intro&&!(x.id==='commute'&&S().cloud)?`<p class="intro">${esc(sec.intro)}</p>`:''}${body}</div></section>`;
   }).join('');
   payRun();
   watchNav();
@@ -479,11 +530,11 @@ function journey(){
   $('#line').style.setProperty('--n',J.length);
   const lg=document.querySelector('.legend');lg.style.setProperty('--g',g+'fr');lg.style.setProperty('--i',(J.length-g)+'fr');
   const scol=j=>{const id=(j.go||[]).find(showSec);const col=id&&hex(SEC(id).color);return col?` style="--sc:${col}"`:''};
-  $('#line').innerHTML=J.map(j=>`<li class="${j.where==='intranet'?'intranet':'guide'}${j.id===st.stage?' on':''}"><button type="button" data-stage="${esc(j.id)}" aria-pressed="${j.id===st.stage}"><span class="dot"${j.where==='intranet'?'':scol(j)}></span><span class="tx"><span class="nm">${esc(j.name)}</span><span class="wh">${esc(j.when)}</span></span></button></li>`).join('');
+  $('#line').innerHTML=J.map(j=>`<li class="${j.where==='intranet'?'intranet':'guide'}${j.id===st.stage?' on':''}"><button type="button" data-stage="${raw(j.id)}" aria-pressed="${j.id===st.stage}"><span class="dot"${j.where==='intranet'?'':scol(j)}></span><span class="tx"><span class="nm">${esc(j.name)}</span><span class="wh">${esc(j.when)}</span></span></button></li>`).join('');
   const j=J.find(x=>x.id===st.stage);
   let go='';
   if(j.where==='intranet'){
-    go=D.meta.intranetUrl?ext(D.meta.intranetUrl,'Open the TP intranet','chip'):`<span class="note">On the TP intranet - you'll get your login in your first days.</span>`;
+    go=D.meta.intranetUrl?ext(D.meta.intranetUrl,'Open the TP intranet','chip'):`<span class="note">${esc("On the TP intranet - you'll get your login in your first days.")}</span>`;
   }else go=(j.go||[]).filter(showSec).map(lchip).join('');
   $('#stage').innerHTML=`<div><h3>${esc(j.name)} <small>${esc(j.when)}</small></h3><p>${esc(j.body)}</p></div><div class="go">${go}</div>`;
 }
@@ -492,32 +543,81 @@ function controls(){
   document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===st.c)));
   const c=C();
   if(!c.sites.some(s=>s.id===st.site))st.site=c.sites[0].id;
-  $('#site').innerHTML=c.sites.map(s=>`<option value="${esc(s.id)}"${s.id===st.site?' selected':''}>${esc(s.name)}</option>`).join('');
+  $('#site').innerHTML=c.sites.map(s=>`<option value="${raw(s.id)}"${s.id===st.site?' selected':''}>${esc(s.name)}</option>`).join('');
   $('#expat').checked=!!st.expat;
-  $('#sos').innerHTML=`Emergency <b>${esc(c.emergency[0].n)}</b>`;
+  const n=c.emergency[0].n;
+  $('#sos').innerHTML=`${PHONE}<span class="sl">${esc('Emergency')}</span><b>${raw(n)}</b>`;
+  $('#sos').setAttribute('aria-label',T('Emergency')+' '+n);
 }
 
 function foot(){
   const c=C(),m=D.meta,so=ls=>ls.map(l=>ext(l.u,l.t)).join('');
-  $('#foot').innerHTML=`<div class="fg"><div><h2>Questions before Day 1?</h2><p>Your recruiter is your first contact until you start. After that, the TP intranet has policies, payroll and HR contacts.</p>${m.intranetUrl?`<p>${ext(m.intranetUrl,'Open the TP intranet','chip')}</p>`:''}<p class="sign"><img src="tp-logo-white.png" alt="TP" width="27" height="30"><span>${esc(m.signoff)}</span></p></div>`+
-    `<div><h3>TP in ${esc(c.name)}</h3><p class="so">${so(c.social)}</p><h3>TP worldwide</h3><p class="so">${so(m.global)}</p></div></div>`+
-    `<p class="fine">Version ${esc(m.version)}. Information last checked ${esc(fdate(m.lastChecked))}. Visa, bank and rental rules change, so always confirm with the official links.</p>`;
+  $('#foot').innerHTML=`<div class="fg"><div><h2>${esc('Questions before Day 1?')}</h2><p>${esc('Your recruiter is your first contact until you start. After that, the TP intranet has policies, payroll and HR contacts.')}</p>${m.intranetUrl?`<p>${ext(m.intranetUrl,'Open the TP intranet','chip')}</p>`:''}<p class="sign"><img src="tp-logo-white.png" alt="TP" width="27" height="30"><span>${raw(m.signoff)}</span></p></div>`+
+    `<div><h3>${esc(f('TP in {country}',{country:c.name}))}</h3><p class="so">${so(c.social)}</p><h3>${esc('TP worldwide')}</h3><p class="so">${so(m.global)}</p></div></div>`+
+    `<p class="fine">${esc(f('Version {v}. Information last checked {d}. Visa, bank and rental rules change, so always confirm with the official links.',{v:m.version,d:fdate(m.lastChecked)}))}</p>`;
+}
+
+// Language: static text, fonts, the switcher and the "translated" note
+function applyLang(){
+  const lg=LG(),h=document.documentElement;
+  h.lang=lg.html||lg.code||'en';
+  document.querySelectorAll('[data-t]').forEach(el=>{if(el.dataset.en==null)el.dataset.en=el.textContent;el.textContent=T(el.dataset.en)});
+  document.querySelectorAll('[data-tl]').forEach(el=>el.setAttribute('aria-label',T(el.dataset.tl)));
+  document.title=T('TP New Joiner Guide');
+  if(lg.font&&!document.querySelector(`link[data-f="${lg.code}"]`)){
+    ['400','700'].forEach(w=>{const l=document.createElement('link');l.rel='stylesheet';l.dataset.f=lg.code;l.href=`https://cdn.jsdelivr.net/npm/@fontsource/${lg.font}@5/${w}.css`;document.head.appendChild(l)});
+  }
+  const langs=D.meta.languages||[];
+  $('#lang').innerHTML=langs.map(l=>`<option value="${raw(l.code)}" lang="${raw(l.html||l.code)}"${l.code===LANG?' selected':''}>${raw(l.name)}</option>`).join('');
+  $('#lcur').textContent=(lg.short||lg.code||'en').toUpperCase();
+  $('#langw').hidden=langs.length<2;
+  const tn=$('#tnote');
+  tn.hidden=LANG==='en';
+  if(LANG!=='en')tn.innerHTML=`<span>${esc('This page was translated from English. If anything differs, the English version applies.')}</span><button type="button" data-lang="en">Read in English</button>`;
+}
+function loadLang(code){
+  if(code==='en'){L={};return Promise.resolve()}
+  if(LC[code]){L=LC[code];return Promise.resolve()}
+  return fetch('i18n/'+code+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(j=>{LC[code]=L=(j&&j.strings)||{}});
+}
+function setLang(code,fromUser){
+  const codes=(D.meta.languages||[]).map(l=>l.code);
+  if(!codes.includes(code))code='en';
+  return loadLang(code).then(()=>{LANG=code},()=>{L={};LANG='en'}).then(()=>{
+    st.lang=LANG;
+    if(fromUser){
+      try{const u=new URL(location.href);if(LANG==='en')u.searchParams.delete('lang');else u.searchParams.set('lang',LANG);history.replaceState(null,'',u)}catch(e){}
+      track('select_language',{language:LANG});
+    }
+    applyLang();render();
+  });
+}
+function pickLang(){
+  const codes=(D.meta.languages||[]).map(l=>l.code);
+  const q=String(Q.get('lang')||'').toLowerCase();
+  if(codes.includes(q))return q;
+  if(st.lang&&codes.includes(st.lang))return st.lang;
+  for(const n of (navigator.languages||[navigator.language||''])){const b=String(n).toLowerCase().split('-')[0];if(codes.includes(b))return b}
+  return 'en';
 }
 
 function render(){controls();journey();sections();foot();save()}
 
 document.addEventListener('click',e=>{
   if(!D)return;
+  const lb=e.target.closest('[data-lang]');
+  if(lb){setLang(lb.dataset.lang,true);return}
   const cb=e.target.closest('[data-c]');
   if(cb){if(st.c!==cb.dataset.c){st.c=cb.dataset.c;st.site='';render();track('select_country',{country:st.c})}return}
   const sb=e.target.closest('[data-stage]');
   if(sb){st.stage=sb.dataset.stage;journey();save();track('journey_stage',{stage:st.stage});return}
   const cp=e.target.closest('[data-copy]');
   if(cp){
-    const reset=t=>{cp.textContent=t;setTimeout(()=>{cp.textContent='Copy address'},1800)};
+    const reset=t=>{cp.textContent=T(t);setTimeout(()=>{cp.textContent=T('Copy address')},1800)};
     try{navigator.clipboard.writeText(S().address).then(()=>reset('Copied'),()=>reset('Copy failed'))}catch(err){reset('Copy failed')}
   }
 });
+$('#lang').addEventListener('change',e=>{if(D)setLang(e.target.value,true)});
 $('#site').addEventListener('change',e=>{if(!D)return;st.site=e.target.value;sections();journey();save();track('select_site',{site:st.site})});
 $('#expat').addEventListener('change',e=>{if(!D)return;st.expat=e.target.checked;sections();journey();save()});
 ['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#pf'))payRun()}));
@@ -525,12 +625,12 @@ document.addEventListener('submit',e=>{
   if(e.target&&e.target.id==='pf'){e.preventDefault();return}
   if(!e.target||e.target.id!=='ef')return;
   e.preventDefault();
-  const c=C(),o=$('#eo'),raw=$('#nat').value.trim();
-  if(!raw){o.textContent='Type your nationality first.';return}
-  const n=D.meta.nationalities.find(x=>x.toLowerCase()===raw.toLowerCase())||raw;
-  if(n.toLowerCase()===c.name.toLowerCase()||n.toLowerCase()===String(c.people).toLowerCase()){o.textContent="You're a citizen here, so you won't need an embassy.";return}
+  const c=C(),o=$('#eo'),typed=$('#nat').value.trim(),lc=typed.toLowerCase();
+  if(!typed){o.textContent=T('Type your nationality first.');return}
+  const n=D.meta.nationalities.find(x=>x.toLowerCase()===lc||T(x).toLowerCase()===lc)||typed;
+  if(n.toLowerCase()===c.name.toLowerCase()||n.toLowerCase()===String(c.people).toLowerCase()){o.textContent=T("You're a citizen here, so you won't need an embassy.");return}
   const nm=(c.embassy.special&&c.embassy.special[n])||('Embassy of '+n);
-  o.innerHTML=ext(maps(nm+', '+c.embassy.city),nm+', '+c.embassy.city+' on Google Maps','chip')+(n==='Hong Kong'?'<span class="note">Hong Kong passport holders get consular help from the Chinese embassy.</span>':'');
+  o.innerHTML=ext(maps(nm+', '+c.embassy.city),f('{place} on Google Maps',{place:nm+', '+c.embassy.city}),'chip')+(n==='Hong Kong'?`<span class="note">${esc('Hong Kong passport holders get consular help from the Chinese embassy.')}</span>`:'');
   track('embassy_search',{country:st.c});
 });
 
@@ -542,7 +642,8 @@ fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP
     window.gtag('js',new Date());window.gtag('config',D.meta.ga4Id);
     const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(D.meta.ga4Id);document.head.appendChild(g);
   }
-  render();
+  return setLang(pickLang(),false);
+}).then(()=>{
   if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 }).catch(()=>{
   $('#main').innerHTML='<p class="wrap err">The guide content could not be loaded. If you opened this file straight from your computer, publish it together with content.json (for example on GitHub Pages) and open it from there.</p>';
