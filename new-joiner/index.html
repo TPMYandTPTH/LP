@@ -27,6 +27,19 @@
 <meta name="twitter:title" content="TP New Joiner Guide - Malaysia and Thailand">
 <meta name="twitter:description" content="Everything you need before your first day at TP: visa, housing, getting to the office, pay, holidays and Day 1.">
 <meta name="twitter:image" content="https://tpmyandtpth.github.io/LP/new-joiner/share.jpg?v=1">
+<link rel="alternate" type="text/markdown" href="llms-full.txt" title="TP New Joiner Guide - full text">
+<!-- Google Analytics 4. Change the ID here. It only runs on the live site, so previews don't count as visits. -->
+<script>
+window.TP_GA4='G-XXXXXXXXXX';
+(function(id){
+  if(!/^G-[A-Z0-9]{6,}$/.test(id)||id==='G-XXXXXXXXXX'||location.hostname!=='tpmyandtpth.github.io')return;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){dataLayer.push(arguments)};
+  gtag('js',new Date());
+  gtag('config',id,{send_page_view:false});
+  var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);
+})(window.TP_GA4);
+</script>
 <style>
 /* VOICE: warm and practical, like a colleague who has already made the move.
    IDEA: a city metro map - every part of the guide is its own coloured line; the journey across the top is the main line, solid in this guide and dashed on the TP intranet.
@@ -416,7 +429,7 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
 </footer>
 <button type="button" class="totop" id="totop" data-tl="Back to top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<noscript><p class="wrap err">This guide needs JavaScript to show your country and office details.</p></noscript>
+<noscript><p class="wrap err">This guide needs JavaScript to show your country and office details. You can also read the <a href="llms-full.txt">text-only version</a>.</p></noscript>
 
 <script>
 {
@@ -464,7 +477,12 @@ const Q=(()=>{try{return new URLSearchParams(location.search)}catch(e){return ne
 if(Q.get('c'))st.c=Q.get('c').toUpperCase();if(Q.get('office'))st.site=Q.get('office');if(Q.has('expat'))st.expat=Q.get('expat')!=='0';
 if(!st.done||typeof st.done!=='object'||Array.isArray(st.done))st.done={};
 const save=()=>{try{localStorage.setItem('tpng',JSON.stringify(st))}catch(e){}};
+// Analytics: no personal data is sent - only choices on the page (country, office, language) and which parts are used
 const track=(n,p)=>{try{if(window.gtag)window.gtag('event',n,p||{})}catch(e){}};
+const gaCtx=()=>{try{if(window.gtag)window.gtag('set',{guide_country:st.c,guide_office:st.site||'',guide_language:LANG,moving_from_abroad:st.expat?'yes':'no'})}catch(e){}};
+let pvSent=false;
+const pageView=()=>{if(pvSent)return;pvSent=true;gaCtx();track('page_view',{page_title:document.title,page_location:location.href})};
+const seenSec=new Set();let payUsed=false;
 const C=()=>D.countries[st.c];
 const S=()=>C().sites.find(s=>s.id===st.site)||C().sites[0];
 const SEC=id=>D.meta.sections.find(x=>x.id===id)||{};
@@ -692,6 +710,7 @@ function watchNav(){
     es.forEach(en=>{if(en.isIntersecting){
       document.querySelectorAll('[data-nav]').forEach(a=>a.setAttribute('aria-current',String(a.dataset.nav===en.target.id)));
       const pc=hex(SEC(en.target.id).color);if(pc)$('#top').style.setProperty('--pc',pc);
+      if(pvSent&&!seenSec.has(en.target.id)){seenSec.add(en.target.id);track('section_view',{section_id:en.target.id})}
       const a=document.querySelector(`[data-nav="${en.target.id}"]`);
       if(a){const n=$('#nav');n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}
     }});
@@ -784,7 +803,7 @@ function pickLang(){
   return 'en';
 }
 
-function render(){controls();journey();sections();foot();save()}
+function render(){controls();journey();sections();foot();save();gaCtx()}
 
 document.addEventListener('click',e=>{
   if(!D)return;
@@ -818,12 +837,17 @@ document.addEventListener('click',e=>{
   if(cp){
     const reset=t=>{cp.textContent=T(t);setTimeout(()=>{cp.textContent=T('Copy address')},1800)};
     try{navigator.clipboard.writeText(S().address).then(()=>reset('Copied'),()=>reset('Copy failed'))}catch(err){reset('Copy failed')}
+    track('copy_address',{office:st.site});
   }
+  const tel=e.target.closest('a[href^="tel:"],#sos');
+  if(tel)track('emergency_click',{number:tel.id==='sos'?'header':tel.getAttribute('href').slice(4)});
 });
+// The G Tower "find us" video
+document.addEventListener('play',e=>{if(e.target&&e.target.tagName==='VIDEO')track('video_play',{office:st.site})},true);
 $('#lang').addEventListener('change',e=>{if(D)setLang(e.target.value,true)});
 $('#site').addEventListener('change',e=>{if(!D)return;st.site=e.target.value;sections();journey();save();track('select_site',{site:st.site})});
 $('#expat').addEventListener('change',e=>{if(!D)return;st.expat=e.target.checked;sections();journey();save()});
-['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#pf'))payRun()}));
+['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#pf')){payRun();if(!payUsed){payUsed=true;track('pay_estimator_use',{country:st.c})}}}));
 // Scroll: solid app bar, reading progress, back-to-top, and on phones the section bar tucks away while you scroll down
 {
   let lastY=scrollY,tick=false;
@@ -860,15 +884,12 @@ document.addEventListener('submit',e=>{
 fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{
   D=d;
   if(!D.countries[st.c])st.c=Object.keys(D.countries)[0];
-  if(D.meta.ga4Id){
-    window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};
-    window.gtag('js',new Date());window.gtag('config',D.meta.ga4Id);
-    const g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(D.meta.ga4Id);document.head.appendChild(g);
-  }
   return setLang(pickLang(),false);
 }).then(()=>{
+  pageView();
   if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 }).catch(()=>{
+  pageView();
   $('#main').innerHTML='<p class="wrap err">The guide content could not be loaded. If you opened this file straight from your computer, publish it together with content.json (for example on GitHub Pages) and open it from there.</p>';
 });
 }

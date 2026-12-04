@@ -1,0 +1,67 @@
+# TP New Joiner Guide
+
+> Public guide for people about to join TP (formerly Teleperformance) in Malaysia and Thailand: moving from abroad, work passes and visas, where to live, getting to the office, money and phone, pay, tax and benefits, official government links, public holidays, daily life and Day 1. Written by TP Talent Acquisition.
+
+The guide page is drawn with JavaScript from content.json, so read llms-full.txt for the complete text.
+
+- Version 1.4 (team review), information last checked 3 December 2026. Visa, tax, bank and rental rules change: always confirm with the official links listed.
+- Languages: English, 日本語, 한국어, 简体中文, 繁體中文, ไทย. English is the master; the other languages are translations, and the English version applies if anything differs. Add ?lang=ja, ko, zh, zh-hant or th to the page link.
+- Each person's recruiter is their contact until Day 1. TP policies, payroll and HR contacts after the start date are on the TP intranet, which is internal and not covered here.
+- Pay, tax and cost figures are estimates and examples, not tax or financial advice.
+
+## Guide
+- [TP New Joiner Guide](https://tpmyandtpth.github.io/LP/new-joiner/): interactive guide - choose country, office and language
+- [Full guide as Markdown](https://tpmyandtpth.github.io/LP/new-joiner/llms-full.txt): every section for Malaysia and Thailand in one file
+- [Malaysia](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY): offices in Kuala Lumpur, Selangor, Penang and Johor, plus Cloud Campus (work from home)
+- [Thailand](https://tpmyandtpth.github.io/LP/new-joiner/?c=TH): offices and Cloud Campus in Thailand
+
+## Sections
+- [Moving from abroad, step by step](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#move): for people moving from another country
+- [Before you arrive](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#arrive)
+- [Your embassy](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#embassy): for people moving from another country
+- [Where to live](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#live)
+- [Getting to the office](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#commute)
+- [Money and phone](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#money)
+- [Pay, tax and benefits](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#pay)
+- [Official documents](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#official)
+- [Public holidays 2027](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#holidays)
+- [Daily life](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#daily)
+- [Your Day 1](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#day1)
+- [After you start](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#after)
+- [Questions](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#faq)
+
+## Official sources
+- [MDEC Expats Service Centre (Malaysia)](https://mdec.my/expats/msc/faq): Employment Pass for Malaysia Digital (MD) companies like TP
+- [MDEC checklists and forms (Malaysia)](https://mdec.my/expats/msc/document-library): Official Employment Pass checklists
+- [Malaysia eVisa (Malaysia)](https://malaysiavisa.imi.gov.my/evisa/login): Apply for your Visa with Reference (VDR)
+- [Malaysia Digital Arrival Card (MDAC) (Malaysia)](https://imigresen-online.imi.gov.my/mdac/main): Submit in the 3 days before you land
+- [Immigration Department of Malaysia (Malaysia)](https://www.imi.gov.my): Passes, entry and exit rules
+- [Individual income tax (LHDN) (Malaysia)](https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/): Who pays tax and how - non-residents pay a flat 30%
+- [Tax rates (LHDN) (Malaysia)](https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-rate/): The official resident tax bands
+- [Residence status (LHDN) (Malaysia)](https://www.hasil.gov.my/en/individual/individual-life-cycle/residence-status/): The 182-day rule and how residence is decided
+- [MyTax (Malaysia)](https://mytax.hasil.gov.my): File your yearly tax return online
+- [EPF (KWSP) (Malaysia)](https://www.kwsp.gov.my): Retirement savings - 2% for foreign employees since October 2025 wages
+- [SOCSO (PERKESO) (Malaysia)](https://www.perkeso.gov.my): Injury cover at work and, through LINDUNG 24 JAM, outside work
+- [Labour Department (JTKSM) (Malaysia)](https://jtksm.mohr.gov.my): The Employment Act: leave and working hours
+- [Public holidays (Prime Minister's Department) (Malaysia)](https://www.kabinet.gov.my/hari-kelepasan-am/): The official federal and state holiday list
+- [Thai e-Visa (Thailand)](https://www.thaievisa.go.th): Apply for your Non-Immigrant B visa
+- [Thailand Digital Arrival Card (TDAC) (Thailand)](https://tdac.immigration.go.th): Submit in the 3 days before you land
+- [e-WorkPermit (Department of Employment) (Thailand)](https://eworkpermit.doe.go.th): Your work permit, applied for by TP
+- [90-day report online (TM47) (Thailand)](https://tm47.immigration.go.th/tm47/#/login): Your first report is in person - after that you can file online
+- [Immigration Bureau (Thailand)](https://www.immigration.go.th): Visa extensions, re-entry permits and address reports
+- [Personal income tax (Revenue Department) (Thailand)](https://www.rd.go.th/english/6045.0.html): Official tax rates and who pays
+- [Guide to the PND 91 tax return (Thailand)](https://rd.go.th/fileadmin/download/english_form/2024/GUIDE_91_67_Complete.pdf): English guide for people with employment income only
+- [Revenue Department (Thailand)](https://www.rd.go.th): File your yearly return online by 31 March
+- [Social Security Office (SSO) (Thailand)](https://www.sso.go.th): Your Section 33 cover and registered hospital
+- [Department of Labour Protection and Welfare (Thailand)](https://www.labour.go.th): The Labour Protection Act: leave and working hours
+- [Bank of Thailand holidays 2027 (Thailand)](https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf): The holiday calendar most companies follow
+
+## Optional
+- [content.json](https://tpmyandtpth.github.io/LP/new-joiner/content.json): the structured source of the guide (English)
+- [日本語 translations](https://tpmyandtpth.github.io/LP/new-joiner/i18n/ja.json): English text paired with its translation
+- [한국어 translations](https://tpmyandtpth.github.io/LP/new-joiner/i18n/ko.json): English text paired with its translation
+- [简体中文 translations](https://tpmyandtpth.github.io/LP/new-joiner/i18n/zh.json): English text paired with its translation
+- [繁體中文 translations](https://tpmyandtpth.github.io/LP/new-joiner/i18n/zh-hant.json): English text paired with its translation
+- [ไทย translations](https://tpmyandtpth.github.io/LP/new-joiner/i18n/th.json): English text paired with its translation
+- [TP careers in Malaysia and Thailand](https://tpmyandtpth.github.io/LP/): job landing pages
+- [TP Group on LinkedIn](https://www.linkedin.com/company/wearetpgroup)

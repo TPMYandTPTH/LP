@@ -1,0 +1,827 @@
+# TP New Joiner Guide - full text
+
+> Public guide for people about to join TP (formerly Teleperformance) in Malaysia and Thailand: moving from abroad, work passes and visas, where to live, getting to the office, money and phone, pay, tax and benefits, official government links, public holidays, daily life and Day 1. Written by TP Talent Acquisition.
+
+Source: https://tpmyandtpth.github.io/LP/new-joiner/
+
+- Version 1.4 (team review), information last checked 3 December 2026. Visa, tax, bank and rental rules change: always confirm with the official links listed.
+- Languages: English, 日本語, 한국어, 简体中文, 繁體中文, ไทย. English is the master; the other languages are translations, and the English version applies if anything differs. Add ?lang=ja, ko, zh, zh-hant or th to the page link.
+- Each person's recruiter is their contact until Day 1. TP policies, payroll and HR contacts after the start date are on the TP intranet, which is internal and not covered here.
+- Pay, tax and cost figures are estimates and examples, not tax or financial advice.
+
+## The new joiner journey
+- **Offer** (Week 0, in this guide): Read your offer carefully and estimate your take-home pay below. Ask your recruiter about anything that isn't clear - start date, location, pay or work pass. No question is too small at this stage.
+- **Preboarding** (2-8 weeks before, in this guide): Send the documents your recruiter asks for, ideally all in one go. Moving from abroad? TP applies for your work pass - don't book a one-way flight until your recruiter confirms approval and entry instructions.
+- **Arrival** (1-2 weeks before, in this guide): Land a few days early if you can. Get a local SIM, stay somewhere short-term while you view places, and do a test run of your commute.
+- **Day 1** (Start date, in this guide): A welcome session, your system access and an introduction to your trainer. Your Day-1 email confirms the time and where to report.
+- **Training** (First weeks, on the TP intranet): Learn your account, tools and TP policies with your trainer. From here on, policies, HR contacts and how-to guides live on the TP intranet.
+- **First pay** (First payday, on the TP intranet): Your first payslip. Questions about pay, deductions or bank details go to HR and Payroll - the intranet explains who handles what.
+- **First 90 days** (Months 1-3, on the TP intranet): Working on live tasks, regular check-ins with your team lead, and your first milestones at TP.
+
+---
+
+# Malaysia
+Open the guide for Malaysia: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY
+
+Quick facts:
+- **Currency:** Malaysian ringgit (RM)
+- **Time zone:** UTC+8
+- **Plugs:** 3-pin square (UK-style), 240V
+- **Weather:** Hot and humid all year, with afternoon rain
+- **Language:** Malay is official; English is widely used at work and in cities
+
+Emergency numbers: 999 (Police, ambulance and fire); 112 (Emergency from any mobile)
+
+## Offices in Malaysia
+### G Tower, Kuala Lumpur
+- **Address:** Suite 27-11, Level 27, GTower, 199 Jalan Tun Razak, 50400 Kuala Lumpur ([Google Maps](https://www.google.com/maps/search/?api=1&query=GTower%2C%20199%20Jalan%20Tun%20Razak%2C%20Kuala%20Lumpur))
+- **By public transport:** Ampang Park LRT (Kelana Jaya Line) and MRT (Putrajaya Line) - about 4-5 minutes' walk; Persiaran KLCC MRT (Putrajaya Line) - about 5 minutes' walk
+- **From the airport:** From KLIA, take the KLIA Ekspres to KL Sentral, then the Kelana Jaya Line straight to Ampang Park - no more changes.
+- **By car or Grab:** At the junction of Jalan Tun Razak and Jalan Ampang. Peak-hour traffic is heavy, so the train is usually faster.
+- **Areas with an easy commute:** Kelana Jaya Line, north-east: Dato' Keramat, Setiawangsa and Wangsa Maju; Kelana Jaya Line, south-west: KL Sentral and Bangsar; Putrajaya Line: Kampung Baru, Titiwangsa and Sentul; KLCC and Jalan Ampang if you'd rather walk to work (higher rents)
+- **Nearby:** Avenue K - about 850 m; Suria KLCC and KLCC Park - about 1 km
+- **Hospitals near the office:** Gleneagles Hospital Kuala Lumpur; Prince Court Medical Centre
+- **Finding TP reception on level 11:** On Day 1, go to TP reception on level 11 (Suite 11-02), not the level 27 address. The video shows the way. Steps: 1) From the drop-off area, go up the steps into the G Tower lobby 2) Walk through the lobby to the lifts 3) Take a lift to level 11 4) Turn left at the 'Suites 11-02' sign - TP reception is behind the glass doors
+  - Video: https://tpmyandtpth.github.io/LP/new-joiner/media/gtower-level11.mp4
+
+### Kelana Centre Point, Petaling Jaya
+- **Address:** Kelana Centre Point, 3 Jalan SS 7/19, Kelana Jaya, 47301 Petaling Jaya, Selangor ([Google Maps](https://www.google.com/maps/search/?api=1&query=Kelana%20Centre%20Point%2C%203%20Jalan%20SS%207/19%2C%20Kelana%20Jaya%2C%2047301%20Petaling%20Jaya%2C%20Selangor))
+- **By public transport:** Glenmarie LRT (Kelana Jaya Line) - about 550 m
+- **From the airport:** Grab or a taxi from KLIA is simplest. By train: KLIA Ekspres to KL Sentral, then the Kelana Jaya Line to Glenmarie.
+- **By car or Grab:** Easy access to the LDP and NKVE highways, with parking at the building.
+- **Areas with an easy commute:** Kelana Jaya and SS7, around Paradigm Mall; Ara Damansara and Subang Jaya; Glenmarie and Taman Bahagia, along the Kelana Jaya Line
+- **Nearby:** Paradigm Mall - a short drive
+
+### One Precinct, Bayan Baru (Penang)
+- **Address:** One Precinct, Lengkok Mayang Pasir 1, Bandar Bayan Baru, 11900 Bayan Lepas, Penang ([Google Maps](https://www.google.com/maps/search/?api=1&query=One%20Precinct%2C%20Lengkok%20Mayang%20Pasir%201%2C%20Bandar%20Bayan%20Baru%2C%2011900%20Bayan%20Lepas%2C%20Penang))
+- **By public transport:** Rapid Penang bus stops at Sunshine Square, Jalan Mayang Pasir (about 400 m) and on Jalan Mahsuri (about 600 m); Bayan Baru bus hub - about 700 m
+- **From the airport:** Penang International Airport is about 10 minutes away by car or Grab.
+- **By car or Grab:** About 10 minutes from the Penang Bridge and the airport.
+- **Areas with an easy commute:** Bayan Baru and Bukit Jambul - walking distance or a short ride; Bayan Lepas, Sungai Ara and Relau; Sungai Nibong and Gelugor, towards George Town
+- **Nearby:** Sunshine Square; D'Piazza Mall; Queensbay Mall - a short drive
+- **Hospitals near the office:** Pantai Hospital Penang
+
+### GBS@Mahsuri, Bayan Baru (Penang)
+- **Address:** GBS@Mahsuri, No. 1A Persiaran Mahsuri, Bayan Baru, 11900 Bayan Lepas, Penang ([Google Maps](https://www.google.com/maps/search/?api=1&query=GBS%40Mahsuri%2C%20No.%201A%20Persiaran%20Mahsuri%2C%20Bayan%20Baru%2C%2011900%20Bayan%20Lepas%2C%20Penang))
+- **By public transport:** Several Rapid Penang bus routes run along nearby Jalan Mahsuri - check live routes in Google Maps
+- **From the airport:** Penang International Airport is a short drive away by car or Grab.
+- **By car or Grab:** In central Bayan Baru, a short drive from the airport and both Penang bridges.
+- **Areas with an easy commute:** Bayan Baru and Bukit Jambul - walking distance or a short ride; Bayan Lepas, Sungai Ara and Relau; Sungai Nibong and Gelugor, towards George Town
+- **Nearby:** SPICE Arena; Sunshine Square; Queensbay Mall - a short drive
+- **Hospitals near the office:** Pantai Hospital Penang
+
+### Livingston Tower, George Town (Penang)
+- **Address:** Livingston Tower, 170 Jalan Argyll, 10050 George Town, Penang ([Google Maps](https://www.google.com/maps/search/?api=1&query=Livingston%20Tower%2C%20170%20Jalan%20Argyll%2C%2010050%20George%20Town%2C%20Penang))
+- **By public transport:** No buses run on Jalan Argyll - the nearest stops are on Transfer Road, about 10 minutes' walk; Most people use Grab or drive
+- **From the airport:** Grab or a taxi from Penang International Airport.
+- **By car or Grab:** A 5-10 minute drive from the George Town city centre, with covered parking in the building.
+- **Areas with an easy commute:** George Town and the heritage area; Pulau Tikus, Gurney and Tanjung Tokong; Jelutong and Air Itam
+- **Hospitals near the office:** Gleneagles Hospital Penang; Island Hospital; Penang General Hospital (public)
+
+### Menara IIB, Iskandar Puteri (Johor)
+- **Address:** Menara IIB, Persiaran Medini Sentral 1, Bandar Medini Iskandar, 79250 Iskandar Puteri, Johor ([Google Maps](https://www.google.com/maps/search/?api=1&query=Menara%20IIB%2C%20Persiaran%20Medini%20Sentral%201%2C%20Bandar%20Medini%20Iskandar%2C%2079250%20Iskandar%20Puteri%2C%20Johor))
+- **By public transport:** Public transport is limited here - most people drive or use Grab
+- **From the airport:** Senai International Airport is the nearest airport in Malaysia. If you fly into Singapore and cross by land, check the entry rules for both countries.
+- **By car or Grab:** Close to the Second Link to Singapore, the Iskandar Coastal Highway and the North-South Expressway.
+- **Areas with an easy commute:** Medini and Puteri Harbour; Bukit Indah and Nusa Bestari; Horizon Hills and Skudai
+- **Nearby:** Mall of Medini; LEGOLAND Malaysia
+- **Hospitals near the office:** Gleneagles Hospital Medini Johor
+
+### Cloud Campus (work from home)
+Work from home in Malaysia.
+Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move.
+#### Your equipment
+Your recruiter will confirm how and when you get your work device. Home delivery needs about 5 working days before your start date, and IT doesn't work weekends, so plan any pickup for a weekday. Aim to have it set up and tested before Day 1.
+#### Your workspace
+- A quiet, private space where calls can't be overheard
+- A stable internet connection - your recruiter will share the minimum speed
+- A backup for power or internet cuts, such as mobile data
+#### Where you can live
+Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move.
+
+## Moving from abroad, step by step _(for people moving from another country)_
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#move
+Coming from overseas means a few extra steps before Day 1. Here's the order they happen in. Your recruiter guides you through each one.
+
+1. **Accept your offer and send your documents** (Week 0)
+   After you accept, you'll get an email titled 'Welcome to the TP Family!'. Log in with its link and finish your Onboarding Tasks as soon as you can. Upload these documents there and email them to your recruiter too:
+   - Your whole passport as one colour PDF - every page, including the covers and blank pages, scanned as open spreads in order. It needs at least 18 months' validity and 6 blank pages
+   - A passport photo as a .jpg file (not .jpeg) under 20KB: white background, dark clothes, facing forward, taken at a studio or photo booth - not a selfie
+   - Your degree certificate and transcript in English, together in one PDF with the certificate first. Universities can take up to 2 weeks to issue them
+   - An English CV: your name exactly as in your passport, newest job first, dates as DD/MM/YYYY, at least 3 duties per job, and an end date instead of 'Present'
+   - The 'MYS EP Processing (Onboarding)' form in your Onboarding Tasks
+   Tip: Missing or unclear documents are the most common cause of delays, and photos are the most common reason for resubmitting.
+2. **TP applies for your Employment Pass** (After you accept)
+   TP applies for your Employment Pass through MDEC (Malaysia Digital Economy Corporation). When it's approved, you get an MDEC Approval Letter - keep it safe, because you need its IMM reference number for your eVisa.
+   - Don't travel abroad while your visa is in progress - TP books your flight once it's done
+   - If you leave the country on your own, you may have to apply again, and the new visa fees and flights could be at your own cost
+   - Planning a trip anyway? Talk to your recruiter first
+   - Your spouse and children under 18 can join you on a Dependent Pass (DP). They can stay as long as your pass lasts, but can't work on a DP
+   - [MDEC (official)](https://mdec.my)
+   Tip: Wait for your recruiter's go-ahead before you give notice at your current job.
+3. **Apply for your eVisa** (Once your pass is approved)
+   Apply on the official Malaysia eVisa site, on a computer and in English - browser translation can cause errors. You need your passport, the MDEC Approval Letter and a card to pay the fee. Approval usually takes 1-5 working days.
+   - Sign in with your email and the one-time password (OTP) it sends you, choose '+Apply New' and agree to the terms
+   - Choose 'Visa with Reference', then 'Others'
+   - Enter the IMM reference number from your MDEC Approval Letter and your passport number, then press Verify
+   - Upload your passport photo page and, under documents, the MDEC Approval Letter PDF. For 'Address in Malaysia', use your home address or, if you don't have one yet, the office address on your offer letter
+   - Check everything, pay, and download the receipt
+   - Screen 1: Sign in with your email
+   - Screen 2: Choose '+Apply New'
+   - Screen 3: Choose 'Visa with Reference'
+   - Screen 4: Then choose 'Others'
+   - Screen 5: Enter the IMM reference and passport number, then Verify
+   - Screen 6: Fill in your address in Malaysia
+   - Screen 7: Upload your photo page and the approval letter
+   - Screen 8: Tick the declaration and continue
+   - Screen 9: Pay by card and keep the receipt
+   - [Malaysia eVisa (official)](https://malaysiavisa.imi.gov.my/evisa/login)
+   Tip: Send the receipt to your recruiter - TP refunds the fee after you join. When your eVisa is approved, download the PDF and email it to TPMY.GlobalMobility@tp.com and your recruiter. Family members on a Dependent Pass need their own eVisas, sent the same way.
+4. **Get your flight and hotel, and fill in the MDAC** (The week you fly)
+   TP books your flight and your first hotel and emails you the confirmations. Register the Malaysia Digital Arrival Card online in the 3 days before you land.
+   - Print and carry: your Immigration Contract and MDEC Approval Letter (both attached to the GMT team's email), your eVisa, the flight confirmation and the hotel booking
+   - Your offer letter and other visa documents are worth bringing too
+   - [Submit the MDAC (official site)](https://imigresen-online.imi.gov.my/mdac/main)
+   Tip: Use only the official site. Look-alike sites charge fees.
+5. **At the airport: get your passport stamped** (When you land)
+   Important: Go to a staffed immigration counter - not the automated gates (autogates) - and make sure your passport gets an entry stamp. Using an autogate, or not getting or not sending the stamp, can mean leaving and re-entering Malaysia or restarting your visa.
+   - Once you reach your hotel, scan the open passport pages showing the stamp as a PDF
+   - Email it to TPMY.GlobalMobility@tp.com, with your recruiter copied, no later than the day after you arrive
+   - Coming with family on a Dependent Pass? Send their stamped pages too
+   - Not sure where to go? Ask airport staff for a staffed counter
+6. **Land and settle into your first nights** (Arrival)
+   TP books your hotel for your first 7 days. That goes quickly once training starts, so line up rental viewings before you fly, get a local SIM and do a test run of your commute.
+7. **Hand over your passport for pass endorsement** (Within 30 days of arrival)
+   Your Employment Pass is put into your passport after you arrive, within the 30 days your entry allows. TP will ask for your passport and tell you how long it takes.
+   - Don't plan trips outside Malaysia until your pass is in your passport
+   - Keep copies of your passport and approval letter on your phone while TP has the original
+8. **Open a bank account and switch to a regular SIM** (Once your pass is endorsed)
+   With your pass in your passport, you can open a bank account for your salary and move from a tourist SIM to a regular plan.
+
+## Before you arrive
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#arrive
+What to sort out before you travel or start.
+
+### Documents to have ready
+Your recruiter gives you the exact list. People are usually asked for:
+- Passport, or MyKad if you're Malaysian
+- Education certificates and previous employment letters
+- Recent passport-style photos
+- Bank details, once you have a local account
+
+### What to pack
+Light, breathable clothes, an umbrella, and a light jacket for air-conditioned offices and malls. Also worth packing:
+- A UK-style 3-pin plug adapter (type G)
+- A power bank, in your hand luggage
+- A black pen for arrival forms
+- Any regular or prescription medicines
+- Your laptop and charger, if you use one
+- An International Driving Permit, if you plan to drive
+- Your cards, some cash from home and some ringgit for your first meals
+- Toiletries for your first week
+- Digital copies of important documents, in the cloud or printed
+- Travel insurance, if you have it
+
+## Your embassy _(for people moving from another country)_
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#embassy
+Know where your embassy is before you need it. Keep copies of your passport and pass on your phone.
+
+Most embassies and high commissions are in Kuala Lumpur, several close to Jalan Ampang and Jalan Tun Razak. Some countries also have consulates in Penang or Johor Bahru.
+
+- [Foreign embassies in Malaysia (Ministry of Foreign Affairs)](https://www.kln.gov.my/web/guest/foreign-embassy-malaysia)
+
+## Where to live
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#live
+Most people rent a room or a studio in a condo. Start with a short stay, then view places in person.
+
+### Line up viewings before you land _(for people moving from another country)_
+TP's accommodation covers your first 7 days, and training starts soon after you arrive. Shortlist areas, contact agents and book viewings for your first few days, so you're not dealing with landlords during training.
+Tip: Your recruiter confirms where you'll stay for those 7 days.
+
+### What a condo is like
+Most people rent in a condominium (condo) - an apartment tower, often furnished, with a pool, gym, parking and 24-hour security. Facilities vary by building.
+![A typical condo: pool, gym, living room, bedroom and kitchen](https://tpmyandtpth.github.io/LP/new-joiner/media/condo.jpg)
+
+### What you pay upfront
+Plan for about 3.5 months' rent before you get the keys: a 2-month security deposit, 1 month's rent in advance and a utility deposit of about half a month, plus stamp duty on the tenancy agreement. These amounts aren't set by law - they're whatever your agreement says.
+Tip: Example: rent of RM1,500 a month means about RM5,250 upfront, plus stamp duty.
+
+### Where to search
+Whole units and rooms are listed on these sites. Message the owner or agent on WhatsApp from the listing and view the place before you sign - photos don't always match. Many units are ready to move into the day you sign.
+- [PropertyGuru](https://www.propertyguru.com.my)
+- [iProperty](https://www.iproperty.com.my)
+- [Mudah.my](https://www.mudah.my)
+- [Speedhome](https://speedhome.com)
+Tip: A room in a shared condo is a common, cheaper way to start. TP doesn't arrange agents or viewings for you.
+
+### Stay safe while you search
+- If your first stay ends before you find a place, book a hotel or serviced apartment for a few weeks rather than rushing into a lease
+- Never pay a deposit before you've seen the unit and read the agreement
+- Check the owner's name matches the agreement, and get a receipt for every payment
+- Take dated photos of the unit on move-in day
+
+### Popular areas in Kuala Lumpur _(only in Kuala Lumpur, Selangor)_
+- KLCC and Bukit Bintang - the city centre near G Tower, with malls, restaurants and easy transport
+- Mont Kiara and Sri Hartamas - popular with Japanese residents, with Japanese supermarkets and restaurants; quiet and easy for a first move abroad
+- Bangsar - cafés and restaurants, popular with foreigners, relaxed but convenient
+- Bangsar South - newer condos and offices, often better value, with good transport links
+- Damansara and TTDI - green, quiet neighbourhoods with cafés and local food
+![Illustrated map of popular areas in Kuala Lumpur](https://tpmyandtpth.github.io/LP/new-joiner/media/kl-areas.jpg)
+Tip: How an area feels depends on your lifestyle and your office.
+
+### Popular areas in Penang _(only in Penang)_
+- George Town - the heritage centre near Livingston Tower, with great food, malls and offices
+- Batu Ferringhi (north) - a beach resort area with hotels and restaurants, for sea views and active weekends
+- Balik Pulau (west) - countryside and fruit farms, for a slower pace (and durian lovers)
+- Bayan Lepas (south) - near the airport, GBS@Mahsuri and One Precinct, with big malls and easy commutes
+![Illustrated map of popular areas in Penang](https://tpmyandtpth.github.io/LP/new-joiner/media/penang-areas.jpg)
+Tip: How an area feels depends on your lifestyle and your office.
+
+## Getting to the office
+Checked 3 December 2026 by Facilities · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#commute
+Do a test run before Day 1, at the time you'll actually travel.
+
+### Apps and cards for getting around
+- [Grab](https://www.grab.com/my/)
+- [MyRapid (Rapid KL and Rapid Penang)](https://myrapid.com.my)
+- [KTM](https://www.ktmb.com.my)
+- [Touch 'n Go card](https://www.touchngo.com.my)
+- [Waze](https://www.waze.com)
+- [Google Maps](https://maps.google.com)
+
+## Money and phone
+Checked 3 December 2026 by HR and Payroll · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#money
+Get a local number first - banks and apps ask for one.
+
+### Your phone number _(for people moving from another country)_
+Buy a SIM at KLIA, KLIA2 or Penang airport, in the networks' own stores, in malls or in some convenience and electronics shops - the airport is easiest if you need data straight away. You'll need your passport. Your number is used for bank and app sign-ups and verification.
+- **Prepaid:** Pay as you go, no contract, about RM20-50 a month
+- **Postpaid:** Monthly bill, contract depends on the plan, about RM40-100 a month
+Tip: Prepaid SIMs stop working if you don't top up for a while. Tourist SIMs expire after 3 months, so switch to a regular plan once your pass is approved. Prices are a guide only.
+
+### Paying day to day
+Cards and QR payments are accepted almost everywhere. Touch 'n Go eWallet and DuitNow QR are the most common. Keep some cash for hawker stalls and small shops. A Touch 'n Go card also pays for trains, buses and tolls.
+
+### Mobile networks
+Prepaid or postpaid SIMs from the main networks.
+- [CelcomDigi](https://www.celcomdigi.com)
+- [Maxis and Hotlink](https://www.maxis.com.my)
+- [U Mobile](https://www.u.com.my)
+
+### Home internet
+Fibre broadband for your home.
+- [Unifi](https://unifi.com.my)
+- [TIME](https://www.time.com.my)
+
+### E-wallets and payments
+Pay by QR, top up transport and pay tolls.
+- [Touch 'n Go eWallet](https://www.touchngo.com.my)
+- [DuitNow QR](https://www.duitnow.my)
+- [GrabPay](https://www.grab.com/my/pay/)
+- [Boost](https://www.myboost.com.my)
+- [ShopeePay](https://shopeepay.com.my)
+
+### Banks
+Rules differ by bank and nationality. You open your account after you start - ask HR which banks to try first.
+- [Maybank](https://www.maybank2u.com.my)
+- [CIMB](https://www.cimb.com.my)
+- [Public Bank](https://www.pbebank.com)
+- [RHB](https://www.rhbgroup.com)
+- [Hong Leong Bank](https://www.hlb.com.my)
+- [AmBank](https://www.ambank.com.my)
+- [UOB](https://www.uob.com.my)
+- [OCBC](https://www.ocbc.com.my)
+- [HSBC](https://www.hsbc.com.my)
+- [Standard Chartered](https://www.sc.com/my/)
+- [Bank Islam](https://www.bankislam.com)
+- [Alliance Bank](https://www.alliancebank.com.my)
+
+### Sending money home
+Compare fees and exchange rates before you send.
+- [Wise](https://wise.com)
+- [Merchantrade](https://www.merchantrade.com)
+
+## Pay, tax and benefits
+Checked 3 December 2026 by HR and Payroll · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#pay
+Estimate what lands in your bank account each month, and know what the law guarantees you.
+
+The page has a take-home pay estimator for Malaysia: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#pay
+
+### Example monthly budgets
+Examples to help you plan - your costs depend on your area and lifestyle.
+- **Single, own room or studio:** Rent RM1,600-2,000; Food RM1,000; Going out RM1,500; Utilities RM130; Wi-Fi RM100 (total about RM4,330-4,730 a month)
+- **Sharing a unit with 2 others:** Rent, including utilities RM1,550; Food RM1,000; Going out RM1,000; Phone RM140 (total about RM3,690 a month)
+- **Family with one child:** Rent RM2,200; Food RM1,500; School fees RM1,300; Utilities RM200-300; Wi-Fi RM100 (total about RM5,300-5,400 a month)
+Tip: Your first month costs more - deposits and things for your home add up, so arrive with some extra.
+
+### Tax basics
+Tax is deducted from your salary every month (PCB), and you file a return once a year on MyTax.
+- [Inland Revenue Board (LHDN)](https://www.hasil.gov.my)
+
+### Why your first payslips may look smaller _(for people moving from another country)_
+Until you're known to be a tax resident, Payroll has to deduct tax at a flat 30% - usually for about your first 6 months. Once you've been in Malaysia 182 days in the year, the lower resident rates apply. If you end up a tax resident for that year, you can claim back the extra tax when you file your return on MyTax.
+- You're a Malaysian tax resident if you spend 182 days or more in Malaysia in a calendar year
+- Days spent outside Malaysia don't count towards your 182 days, so check with Payroll before a long trip
+- Untick the tax-resident box in the estimator to see your first months' pay
+Tip: If you arrive late in the year you may be taxed as a non-resident at first - ask Payroll how this works for you
+
+### Health cover
+Your offer letter and benefits pack explain the medical cover for your role.
+- SOCSO covers injuries at work, and since 1 June 2026 its LINDUNG 24 JAM scheme also covers accidents outside working hours
+- Public hospitals charge foreigners higher fees, and private hospitals usually ask for a deposit or insurance details first
+- Travel insurance is worth having until your cover starts
+
+### Your leave, by law
+Minimums under the Employment Act. Your contract can give you more.
+- Annual leave: 8 days a year (less than 2 years' service), 12 days (2-5 years), 16 days (over 5 years)
+- Sick leave: 14, 18 or 22 days a year by length of service, plus up to 60 days if you're hospitalised
+- Maternity leave: 98 consecutive days
+- Paternity leave: 7 consecutive days for married male employees
+
+### Your TP benefits
+Your offer letter and benefits pack list the benefits for your role. Ask your recruiter if anything isn't clear.
+
+## Official documents
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#official
+Visa and tax rules come from these official sources. If anything in this guide differs from them, the official page is right - and your recruiter or HR can help.
+
+### Visa and immigration _(for people moving from another country)_
+- [MDEC Expats Service Centre](https://mdec.my/expats/msc/faq) - Employment Pass for Malaysia Digital (MD) companies like TP
+- [MDEC checklists and forms](https://mdec.my/expats/msc/document-library) - Official Employment Pass checklists
+- [Malaysia eVisa](https://malaysiavisa.imi.gov.my/evisa/login) - Apply for your Visa with Reference (VDR)
+- [Malaysia Digital Arrival Card (MDAC)](https://imigresen-online.imi.gov.my/mdac/main) - Submit in the 3 days before you land
+- [Immigration Department of Malaysia](https://www.imi.gov.my) - Passes, entry and exit rules
+
+### Tax
+- [Individual income tax (LHDN)](https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/) - Who pays tax and how - non-residents pay a flat 30%
+- [Tax rates (LHDN)](https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-rate/) - The official resident tax bands
+- [Residence status (LHDN)](https://www.hasil.gov.my/en/individual/individual-life-cycle/residence-status/) - The 182-day rule and how residence is decided
+- [MyTax](https://mytax.hasil.gov.my) - File your yearly tax return online
+
+### Retirement savings and social security
+- [EPF (KWSP)](https://www.kwsp.gov.my) - Retirement savings - 2% for foreign employees since October 2025 wages
+- [SOCSO (PERKESO)](https://www.perkeso.gov.my) - Injury cover at work and, through LINDUNG 24 JAM, outside work
+
+### Work and holidays
+- [Labour Department (JTKSM)](https://jtksm.mohr.gov.my) - The Employment Act: leave and working hours
+- [Public holidays (Prime Minister's Department)](https://www.kabinet.gov.my/hari-kelepasan-am/) - The official federal and state holiday list
+
+## Public holidays 2027
+Checked 3 December 2026 by HR · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#holidays
+Holidays depend on the state you work in. Your HR team confirms TP's holiday calendar each year.
+
+- Fri 1 Jan 2027: New Year's Day (only Kuala Lumpur, Selangor, Penang)
+- Fri 22 Jan 2027: Thaipusam
+- Mon 1 Feb 2027: Federal Territory Day (only Kuala Lumpur)
+- Sat 6 Feb 2027: Chinese New Year
+- Sun 7 Feb 2027: Chinese New Year (second day)
+- Mon 8 Feb 2027: Replacement holiday for Chinese New Year (only Kuala Lumpur, Selangor, Penang; replacement day)
+- Mon 8 Feb 2027: Awal Ramadan (only Johor; may change)
+- Tue 9 Feb 2027: Replacement holiday for Chinese New Year (only Johor; replacement day)
+- Wed 24 Feb 2027: Nuzul Al-Quran (only Kuala Lumpur, Selangor, Penang)
+- Wed 10 Mar 2027: Hari Raya Aidilfitri (may change)
+- Thu 11 Mar 2027: Hari Raya Aidilfitri (second day) (may change)
+- Tue 23 Mar 2027: Birthday of the Sultan of Johor (only Johor)
+- Sat 1 May 2027: Labour Day
+- Mon 17 May 2027: Hari Raya Haji (may change)
+- Thu 20 May 2027: Wesak Day
+- Sun 6 Jun 2027: Awal Muharram
+- Mon 7 Jun 2027: Birthday of the Yang di-Pertuan Agong
+- Tue 8 Jun 2027: Replacement holiday for Awal Muharram (replacement day)
+- Wed 7 Jul 2027: George Town World Heritage City Day (only Penang)
+- Sat 10 Jul 2027: Birthday of the Governor of Penang (only Penang)
+- Sun 11 Jul 2027: Hol of the late Sultan Iskandar (only Johor)
+- Sun 15 Aug 2027: Maulidur Rasul
+- Mon 16 Aug 2027: Replacement holiday for Maulidur Rasul (replacement day)
+- Tue 31 Aug 2027: National Day
+- Thu 16 Sep 2027: Malaysia Day
+- Thu 28 Oct 2027: Deepavali (may change)
+- Sat 11 Dec 2027: Birthday of the Sultan of Selangor (only Selangor)
+- Sat 25 Dec 2027: Christmas Day
+
+Dates marked 'may change' depend on moon sighting or final announcements. Replacement days follow the official rule for holidays that fall on a Sunday. Source: the 2027 federal and state holiday schedule from the Prime Minister's Department.
+
+- [Official public holiday list (Prime Minister's Department)](https://www.kabinet.gov.my/hari-kelepasan-am/)
+
+## Daily life
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#daily
+The practical bits of everyday life.
+
+### Eating out
+Food is cheap, varied and open late. Hawker centres, food courts and 24-hour mamak restaurants are where most people eat. Halal food is everywhere, and Indian and Chinese vegetarian restaurants make meat-free eating easy.
+- Try nasi lemak, roti canai, char kuey teow, banana leaf rice and laksa - Penang's assam laksa is famous
+
+### Delivery and groceries
+GrabFood and ShopeeFood deliver almost anywhere. For groceries, try AEON, Lotus's or Jaya Grocer, or a 99 Speedmart or 7-Eleven for the basics.
+
+### Getting around
+Grab is the main ride-hailing app, and Google Maps plans public transport routes well. Rapid KL trains in the Klang Valley take a Touch 'n Go card or a token at the gates. Bank cards work at station counters but not at the gates yet.
+
+### Healthcare
+Public hospitals treat everyone in an emergency, but foreigners pay higher fees. Private hospitals usually ask for a deposit or your insurance details first, so keep your insurance card with you.
+
+### Japanese food and shops
+Plenty of Japanese restaurants and shops make it easy to find a taste of home.
+- Restaurants: Sukiya, Shabu-Yo and Ippudo (KL and Penang); Yayoi, Saizeriya, Sushiro and Gindaco (KL)
+- Shops: Daiso, AEON, MUJI, Uniqlo and Nitori (KL and Penang); Don Don Donki and Isetan (KL)
+
+### Food delivery apps
+- [GrabFood](https://food.grab.com/my/en/)
+- [foodpanda](https://www.foodpanda.my)
+- [ShopeeFood](https://shopee.com.my)
+
+### Supermarkets and convenience stores
+- [AEON](https://www.aeonretail.com.my)
+- [Lotus's](https://www.lotuss.com.my)
+- [Jaya Grocer](https://jayagrocer.com)
+- [99 Speedmart](https://www.99speedmart.com.my)
+- [7-Eleven](https://www.7eleven.com.my)
+
+## Your Day 1
+Checked 3 December 2026 by Training · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#day1
+Your Day-1 email has the final details. Here's what to expect.
+
+### Before you leave home _(for office-based roles)_
+- Check your Day-1 email for the time, the building and who to ask for
+- Bring your passport or MyKad - building security may need it
+- Bring any documents on your onboarding checklist
+- Wear smart casual unless your recruiter says otherwise
+
+### Before you log in _(for Cloud Campus (work from home) roles)_
+- Check your Day-1 email for the time and your joining link
+- Have your device set up, charged and connected before the session
+- Keep your ID and onboarding documents nearby
+- Find a quiet space with your camera and headset ready
+
+### Your welcome session _(for office-based roles)_
+From January 2027, most new joiners in Malaysia start with a welcome session on Monday morning, with people from HR, payroll, Talent Acquisition, training, IT and facilities there to help. Some programmes start on another day or shift - your Day-1 email confirms yours.
+
+### What happens
+Expect a welcome session, system access and an introduction to your trainer and training plan. Your login is switched on the day before you start, but some set-up steps can take a few days - that's normal.
+
+### Your badge and locker _(for office-based roles)_
+- Send a clear photo when your recruiter asks - it's used to get your staff badge and building access ready for Day 1
+- Lockers are first come, first served and work with your staff card
+
+### Arrive early _(for office-based roles)_
+Aim to arrive 15-20 minutes early so you have time to get through building security.
+
+## After you start
+Checked 3 December 2026 by HR and Payroll · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#after
+Things you'll sort out in your first weeks. This part will move to the TP intranet.
+
+### Opening your bank account _(for people moving from another country)_
+Once you've started, HR gives you a bank letter. Take these three to a branch - without all of them, the bank may not open your account:
+- Your passport, with plenty of validity left
+- The bank letter from TP, in your name
+- Your Employment Pass (PDF)
+Tip: Some branches also ask for proof of address, such as your tenancy agreement, or a first deposit. Some open the account the same day, others take a few working days. Afterwards, register for the bank's app for DuitNow transfers and QR payments.
+
+### Choosing a bank _(for people moving from another country)_
+Rules differ by bank. Some ask for a minimum monthly salary of about RM8,000-10,000, some don't open accounts for certain nationalities, and bank staff no longer come to the TP office. Ask HR which banks work for your site and nationality, and plan for 2-3 hours at the branch.
+
+### If your account isn't ready by payday _(for people moving from another country)_
+TP can pay your salary through a Touch 'n Go eWallet while you wait for a bank account - your recruiter or HR will explain how. Verifying your passport in the app can take a few attempts, so start as soon as you land.
+
+### Get your eVisa fee back _(for people moving from another country)_
+Send your eVisa payment receipt to your recruiter. TP refunds the fee after you join.
+
+### Who to ask
+After Day 1, ask HR or your manager about your bank account, pay and benefits. Policies, payroll and HR contacts are on the TP intranet.
+
+## TP in Malaysia on social media
+- [Facebook](https://www.facebook.com/wearetpinmalaysia)
+- [Instagram](https://www.instagram.com/wearetpinmalaysia)
+- [LINE](https://line.me/R/ti/p/@286nmdsd)
+
+---
+
+# Thailand
+Open the guide for Thailand: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH
+
+Quick facts:
+- **Currency:** Thai baht (THB)
+- **Time zone:** UTC+7
+- **Plugs:** Mostly 2-pin sockets, 220V
+- **Weather:** Hot all year; rainy season roughly June to October
+- **Language:** Thai; English is common in offices and central Bangkok
+
+Emergency numbers: 191 (Police and general emergencies); 1669 (Ambulance and medical emergencies); 199 (Fire); 1155 (Tourist Police (English spoken))
+
+## Offices in Thailand
+### Singha Complex, Bangkok
+- **Address:** Singha Complex, 1788 New Petchaburi Road, Bang Kapi, Huai Khwang, Bangkok 10310 ([Google Maps](https://www.google.com/maps/search/?api=1&query=Singha%20Complex%2C%201788%20New%20Petchaburi%20Road%2C%20Bang%20Kapi%2C%20Huai%20Khwang%2C%20Bangkok%2010310))
+- **By public transport:** MRT Phetchaburi (Blue Line) - the building connects directly to the station; Airport Rail Link Makkasan - linked to MRT Phetchaburi by a covered walkway; BTS Asok - one MRT stop away, at Sukhumvit
+- **From the airport:** From Suvarnabhumi, take the Airport Rail Link to Makkasan, then follow the covered walkway to MRT Phetchaburi and the building.
+- **By car or Grab:** At the Asok-Phetchaburi junction. Peak-hour traffic is heavy, so the MRT is usually faster.
+- **Areas with an easy commute:** MRT Blue Line: Phra Ram 9, Thailand Cultural Centre and Huai Khwang - often better value than Sukhumvit; Sukhumvit via BTS: Asok, Phrom Phong and Thong Lo (higher rents); Airport Rail Link: Ratchaprarop and Ramkhamhaeng
+- **Nearby:** Shops and restaurants inside Singha Complex; Terminal 21 at Asok; Central Rama 9
+- **Hospitals near the office:** Bangkok Hospital; Praram 9 Hospital; Bumrungrad International Hospital
+
+### Cloud Campus (work from home)
+Work from home in Thailand.
+Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move.
+#### Your equipment
+Your recruiter will confirm how and when you get your work device. Aim to have it set up and tested before Day 1, not on the day.
+#### Your workspace
+- A quiet, private space where calls can't be overheard
+- A stable internet connection - your recruiter will share the minimum speed
+- A backup for power or internet cuts, such as mobile data
+#### Where you can live
+Cloud Campus roles still have location rules in your contract. Check them with your recruiter before you move.
+
+## Moving from abroad, step by step _(for people moving from another country)_
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#move
+Coming from overseas means a few extra steps before and after Day 1. Here's the order they happen in. Your recruiter guides you through each one.
+
+1. **Accept your offer and send your documents** (Week 0)
+   TP needs a few documents to apply for your permission to work. Send clear scans of everything on your recruiter's list in one go - missing or blurry documents are the most common cause of delays.
+   - Passport, valid well beyond your start date - your recruiter confirms the minimum
+   - Education certificates and previous employment letters
+   - A recent passport-style photo on a white background
+2. **TP gets approval for you to work in Thailand** (After you accept)
+   Before you travel, TP files for pre-approval of your work permit and sends you the documents you need for your visa.
+   Tip: Wait for your recruiter's go-ahead before you book flights or give notice at your current job.
+3. **Apply for your Non-Immigrant B visa** (Once TP sends your documents)
+   Apply at a Thai embassy or consulate, or on the official Thai e-Visa site. It's a single-entry visa: use it within 90 days of issue, and you get up to 90 days' stay when you land.
+   - [Thai e-Visa (official)](https://www.thaievisa.go.th)
+4. **Book your flight and fill in the TDAC** (The week you fly)
+   Book once your recruiter confirms your arrival date. Submit the Thailand Digital Arrival Card online in the 3 days before you land.
+   - Carry in your hand luggage: passport with your Non-B visa, the documents TP sent, your offer letter and your first address in Thailand
+   - [Submit the TDAC (official site)](https://tdac.immigration.go.th)
+   Tip: Use only the official site. Look-alike sites charge fees.
+5. **Land and settle into your first nights** (Arrival)
+   Your recruiter confirms where you'll stay when you land and for how long. Hotels report your address to Immigration (TM30) for you. When you move into a rented place, your landlord must report it within 24 hours - ask them for the receipt.
+6. **Get your work permit** (Soon after you arrive)
+   TP applies for your work permit online through the Department of Employment's e-WorkPermit system. You may be asked to verify your identity with the ThaiID app. Your recruiter confirms when you can start working.
+   - [e-WorkPermit (official)](https://eworkpermit.doe.go.th)
+7. **Extend your stay to one year** (Before your first 90 days end)
+   With your work permit, you apply to Immigration to extend your stay for a year. TP will guide you through it. Once that's done, opening a bank account is much easier.
+8. **Keep up with 90-day reports** (Every 90 days)
+   For every 90 days you stay in Thailand without leaving, you report your address to Immigration (TM47). It's free and can be done online, but a late report can mean a fine.
+   - Your first 90-day report must be made in person at an immigration office - after that you can report online
+   - Before any trip abroad, ask TP whether you need a re-entry permit - leaving without one can cancel your permission to stay
+
+## Before you arrive
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#arrive
+What to sort out before you travel or start.
+
+### Documents to have ready
+Your recruiter gives you the exact list. People are usually asked for:
+- Passport, or Thai ID card if you're Thai
+- Education certificates and previous employment letters
+- Recent passport-style photos
+- Bank details, once you have a local account
+
+### What to pack
+Light clothes for the heat, an umbrella for the rainy season and a layer for cold offices. Most 2-pin plugs fit Thai sockets, but a universal adapter is safest.
+
+## Your embassy _(for people moving from another country)_
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#embassy
+Know where your embassy is before you need it. Keep copies of your passport and visa on your phone.
+
+Embassies are in Bangkok. Some countries also have consulates in Chiang Mai, Phuket or other cities.
+
+- [Diplomatic and consular list (Ministry of Foreign Affairs)](https://www.mfa.go.th/en/page/diplomatic-and-consular-list)
+
+## Where to live
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#live
+Most people rent a condo unit on a 12-month lease. Start with a short stay, then view places in person.
+
+### What you pay upfront
+Most Bangkok condos ask for a 2-month security deposit plus the first month's rent when you sign, so about 3 months' rent upfront. Landlords usually ask to see your passport and proof of employment. Agency fees are normally paid by the landlord.
+Tip: Example: rent of 15,000 THB a month means about 45,000 THB when you sign.
+
+### Where to search
+- [DDproperty](https://www.ddproperty.com)
+- [Hipflat](https://www.hipflat.co.th)
+- [FazWaz](https://www.fazwaz.com)
+- [Renthub](https://www.renthub.in.th)
+
+### Stay safe while you search
+- Book a hotel or serviced apartment for your first 2-4 weeks
+- Never pay a deposit before you've seen the unit and read the lease
+- Check the electricity and water rates - some buildings charge more than the standard rate
+- Agree in writing what happens if you leave before the lease ends
+
+## Getting to the office
+Checked 3 December 2026 by Facilities · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#commute
+Do a test run before Day 1, at the time you'll actually travel.
+
+### Apps and cards for getting around
+- [Grab](https://www.grab.com/th/en/)
+- [Bolt](https://bolt.eu)
+- [BTS Skytrain](https://www.bts.co.th)
+- [MRT (Bangkok Metro)](https://metro.bemplc.co.th)
+- [Airport Rail Link](https://www.srtet.co.th)
+- [Google Maps](https://maps.google.com)
+
+## Money and phone
+Checked 3 December 2026 by HR and Payroll · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#money
+Get a Thai number first - banks and apps ask for one.
+
+### Opening a bank account _(for people moving from another country)_
+Thai banks open accounts in person at a branch. It's easiest once your work permit is issued - a Non-B visa with a work permit is the most widely accepted combination.
+- Passport with your Non-B visa
+- Your work permit, or an employment letter from TP
+- A Thai phone number and your address
+Tip: Bring a card that works abroad to cover your first weeks.
+
+### Your phone number _(for people moving from another country)_
+AIS and True sell SIMs at the airport, in malls and in their stores. Registration is in person, with your original passport and a face scan. Foreign nationals can register up to 3 SIMs per provider.
+
+### Paying day to day
+Once you have a Thai bank account, PromptPay QR lets you pay almost anywhere, including street stalls. Until then, cards work in malls and chains - keep cash for markets and street food.
+
+### Mobile networks
+Prepaid or postpaid SIMs from the main networks.
+- [AIS](https://www.ais.th)
+- [True](https://www.true.th)
+- [dtac](https://www.dtac.co.th)
+
+### Home internet
+Fibre broadband for your home.
+- [AIS Fibre](https://www.ais.th)
+- [True Online](https://www.true.th)
+- [3BB](https://www.3bb.co.th)
+
+### E-wallets and payments
+PromptPay works through your Thai bank app once you have an account.
+- [TrueMoney Wallet](https://www.truemoney.com)
+- [Rabbit Card (BTS)](https://www.rabbit.co.th)
+
+### Banks
+Thai banks open accounts in person at a branch - it's easiest once your work permit is issued.
+- [Bangkok Bank](https://www.bangkokbank.com)
+- [Kasikornbank](https://www.kasikornbank.com)
+- [SCB](https://www.scb.co.th)
+- [Krungthai](https://krungthai.com)
+- [Krungsri](https://www.krungsri.com)
+- [ttb](https://www.ttbbank.com)
+- [UOB Thailand](https://www.uob.co.th)
+
+### Sending money home
+Compare fees and exchange rates before you send.
+- [Wise](https://wise.com)
+
+## Pay, tax and benefits
+Checked 3 December 2026 by HR and Payroll · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#pay
+Estimate what lands in your bank account each month, and know what the law guarantees you.
+
+The page has a take-home pay estimator for Thailand: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#pay
+
+### Tax basics
+Tax is withheld from your salary every month, and you file a return (PND 91) once a year by 31 March.
+- [Revenue Department](https://www.rd.go.th)
+
+### Tax residence for foreign employees _(for people moving from another country)_
+- You're a Thai tax resident if you spend 180 days or more in Thailand in a calendar year
+- Non-residents pay the same rates on income from working in Thailand
+
+### Health cover
+As an employee you're enrolled in Social Security (Section 33).
+- After 3 months of contributions, you get free treatment at your registered social security hospital
+- You can change your registered hospital once a year, during the change window early in the year
+- Check your offer letter and benefits pack for any private medical cover for your role
+- Travel insurance is worth having for your first 3 months
+
+### Your leave, by law
+Minimums under the Labour Protection Act. Your contract can give you more.
+- Annual leave: at least 6 working days a year after your first year
+- Sick leave: paid for up to 30 working days a year
+- Personal business leave: 3 paid days a year
+- Maternity leave: up to 120 days, 60 of them on full pay from your employer
+- Paternity leave: 15 paid days, within 90 days of the birth
+
+### Your TP benefits
+Your offer letter and benefits pack list the benefits for your role. Ask your recruiter if anything isn't clear.
+
+## Official documents
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#official
+Visa and tax rules come from these official sources. If anything in this guide differs from them, the official page is right - and your recruiter or HR can help.
+
+### Visa and immigration _(for people moving from another country)_
+- [Thai e-Visa](https://www.thaievisa.go.th) - Apply for your Non-Immigrant B visa
+- [Thailand Digital Arrival Card (TDAC)](https://tdac.immigration.go.th) - Submit in the 3 days before you land
+- [e-WorkPermit (Department of Employment)](https://eworkpermit.doe.go.th) - Your work permit, applied for by TP
+- [90-day report online (TM47)](https://tm47.immigration.go.th/tm47/#/login) - Your first report is in person - after that you can file online
+- [Immigration Bureau](https://www.immigration.go.th) - Visa extensions, re-entry permits and address reports
+
+### Tax
+- [Personal income tax (Revenue Department)](https://www.rd.go.th/english/6045.0.html) - Official tax rates and who pays
+- [Guide to the PND 91 tax return](https://rd.go.th/fileadmin/download/english_form/2024/GUIDE_91_67_Complete.pdf) - English guide for people with employment income only
+- [Revenue Department](https://www.rd.go.th) - File your yearly return online by 31 March
+
+### Social security and work
+- [Social Security Office (SSO)](https://www.sso.go.th) - Your Section 33 cover and registered hospital
+- [Department of Labour Protection and Welfare](https://www.labour.go.th) - The Labour Protection Act: leave and working hours
+- [Bank of Thailand holidays 2027](https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf) - The holiday calendar most companies follow
+
+## Public holidays 2027
+Checked 3 December 2026 by HR · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#holidays
+By law, companies give at least 13 public holidays a year and announce their list in advance. Most follow the Bank of Thailand calendar below - your HR team confirms TP's list.
+
+- Fri 1 Jan 2027: New Year's Day
+- Mon 22 Feb 2027: Makha Bucha Day (moved from Sunday 21 February)
+- Tue 6 Apr 2027: Chakri Memorial Day
+- Tue 13 Apr 2027: Songkran Festival
+- Wed 14 Apr 2027: Songkran Festival
+- Thu 15 Apr 2027: Songkran Festival
+- Mon 3 May 2027: National Labour Day (moved from Saturday 1 May)
+- Tue 4 May 2027: Coronation Day
+- Thu 20 May 2027: Visakha Bucha Day
+- Thu 3 Jun 2027: Birthday of H.M. Queen Suthida
+- Mon 19 Jul 2027: Asarnha Bucha Day (moved from Sunday 18 July)
+- Wed 28 Jul 2027: Birthday of H.M. King Maha Vajiralongkorn
+- Thu 12 Aug 2027: Birthday of H.M. Queen Sirikit the Queen Mother and Mother's Day
+- Wed 13 Oct 2027: King Bhumibol Adulyadej the Great Memorial Day
+- Mon 25 Oct 2027: King Chulalongkorn the Great Memorial Day (moved from Saturday 23 October)
+- Mon 6 Dec 2027: Father's Day and National Day (moved from Sunday 5 December)
+- Fri 10 Dec 2027: Constitution Day
+- Fri 31 Dec 2027: New Year's Eve
+
+Source: Bank of Thailand holiday notification for 2027. The government can add special holidays during the year.
+
+- [Bank of Thailand 2027 holiday notice (PDF)](https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf)
+
+## Daily life
+Checked 3 December 2026 by Talent Acquisition · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#daily
+The practical bits of everyday life.
+
+### Eating out
+Street food, mall food courts and small family restaurants are where most people eat, and it's cheap. Yellow flags with red Thai lettering mean vegetarian (jay) food. Look for the halal sign for halal food.
+- Try pad kra pao, khao man gai, som tam, tom yum and khao soi
+
+### Delivery and groceries
+GrabFood and LINE MAN deliver across Bangkok. 7-Eleven is on almost every corner, and Lotus's, Big C and Tops cover the weekly shop.
+
+### Getting around
+The MRT takes contactless Visa, Mastercard and UnionPay cards at the gates. The BTS Skytrain doesn't take bank cards - get a Rabbit card or buy single tickets. Grab, Bolt and metered taxis fill the gaps.
+
+### Healthcare
+Private hospitals are excellent and used to foreign patients, but they're expensive, so keep your insurance card with you. Local clinics are quicker and cheaper for minor issues.
+
+### Food delivery apps
+- [GrabFood](https://food.grab.com/th/en/)
+- [LINE MAN](https://lineman.line.me)
+
+### Supermarkets and convenience stores
+- [7-Eleven](https://www.7eleven.co.th)
+- [Lotus's](https://www.lotuss.com)
+- [Big C](https://www.bigc.co.th)
+- [Tops](https://www.tops.co.th)
+
+## Your Day 1
+Checked 3 December 2026 by Training · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#day1
+Your Day-1 email has the final details. Here's what to expect.
+
+### Before you leave home _(for office-based roles)_
+- Check your Day-1 email for the time, the floor and who to ask for
+- Bring your passport or Thai ID card - building security may need it
+- Bring any documents on your onboarding checklist
+- Wear smart casual unless your recruiter says otherwise
+
+### Before you log in _(for Cloud Campus (work from home) roles)_
+- Check your Day-1 email for the time and your joining link
+- Have your device set up, charged and connected before the session
+- Keep your ID and onboarding documents nearby
+- Find a quiet space with your camera and headset ready
+
+### What happens
+Expect a welcome session, system access and an introduction to your trainer and training plan. Some set-up steps can take a few days - that's normal.
+
+### Arrive early _(for office-based roles)_
+Aim to arrive 15-20 minutes early so you have time to get through building security.
+
+## TP in Thailand on social media
+- [Facebook](https://www.facebook.com/wearetpinthailand)
+- [Instagram](https://www.instagram.com/wearetpinthailand)
+- [LINE](https://line.me/R/ti/p/@380twjmk)
+
+---
+
+# Questions
+**Who do I contact before Day 1?**
+Your recruiter. Their name and contact details are in your offer email.
+
+**My start date, address or documents have changed.**
+Tell your recruiter as soon as you know. Late changes are the most common reason Day 1 doesn't go smoothly.
+
+**Can my family come with me?** _(for people moving from another country)_
+It depends on your pass or visa. Ask your recruiter before you make plans or book flights.
+
+**Do I need a local bank account before Day 1?**
+Usually not. Most people open one after they arrive, once their pass or work permit is in place. See Money and phone for what to bring.
+
+**What happens after Day 1?**
+Policies, payroll, leave and HR contacts are on the TP intranet. You'll get your login in your first days.
+
+**Is this guide official advice?**
+It's a practical guide from TP Talent Acquisition. Visa, bank and rental rules change, so always check the official links. Spotted something out of date? Tell your recruiter.
+
+# TP worldwide
+- [LinkedIn](https://www.linkedin.com/company/wearetpgroup)
+- [YouTube](https://www.youtube.com/@wearetpgroup)
+- [TikTok (global)](https://www.tiktok.com/@wearetpgroup)
+
+TP Talent Acquisition
