@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TP New Joiner Guide",
-    "version": "1.2 (team review)",
+    "version": "1.3 (team review)",
     "lastChecked": "2026-12-03",
     "intranetUrl": "",
     "ga4Id": "",
@@ -50,6 +50,12 @@
         "title": "Pay, tax and benefits",
         "color": "#780096",
         "onColor": "#ffffff"
+      },
+      {
+        "id": "official",
+        "title": "Official documents",
+        "color": "#AB2C37",
+        "onColor": "#FFFFFF"
       },
       {
         "id": "holidays",
@@ -102,7 +108,8 @@
         "body": "Send the documents your recruiter asks for, ideally all in one go. Moving from abroad? TP applies for your work pass - don't book a one-way flight until your recruiter confirms approval and entry instructions.",
         "go": [
           "arrive",
-          "embassy"
+          "embassy",
+          "official"
         ]
       },
       {
@@ -271,10 +278,18 @@
       {
         "code": "zh",
         "name": "简体中文",
-        "short": "中文",
+        "short": "简体",
         "html": "zh-Hans",
         "locale": "zh-CN",
         "font": "noto-sans-sc"
+      },
+      {
+        "code": "zh-hant",
+        "name": "繁體中文",
+        "short": "繁體",
+        "html": "zh-Hant",
+        "locale": "zh-TW",
+        "font": "noto-sans-tc"
       },
       {
         "code": "th",
@@ -402,7 +417,8 @@
             "tip": "TP's office address is Suite 27-11, Level 27, but Day 1 reception is on level 11.",
             "day1h": "Day 1 at G Tower: level 11",
             "day1p": "Go to TP reception on level 11 (Suite 11-02), not the level 27 address. There's a short video of the route in 'Getting to the office'."
-          }
+          },
+          "mapq": "GTower, 199 Jalan Tun Razak, Kuala Lumpur"
         },
         {
           "id": "pj-kelana",
@@ -606,7 +622,11 @@
             },
             {
               "h": "What a condo is like",
-              "p": "Most people rent in a condominium (condo) - an apartment tower, often furnished, with a pool, gym, parking and 24-hour security. Facilities vary by building."
+              "p": "Most people rent in a condominium (condo) - an apartment tower, often furnished, with a pool, gym, parking and 24-hour security. Facilities vary by building.",
+              "img": {
+                "src": "media/condo.jpg",
+                "alt": "A typical condo: pool, gym, living room, bedroom and kitchen"
+              }
             },
             {
               "h": "What you pay upfront",
@@ -616,25 +636,25 @@
             {
               "h": "Where to search",
               "p": "Whole units and rooms are listed on these sites. Message the owner or agent on WhatsApp from the listing and view the place before you sign - photos don't always match. Many units are ready to move into the day you sign.",
-              "links": [
+              "tip": "A room in a shared condo is a common, cheaper way to start. TP doesn't arrange agents or viewings for you.",
+              "tiles": [
                 {
-                  "t": "PropertyGuru",
+                  "n": "PropertyGuru",
                   "u": "https://www.propertyguru.com.my"
                 },
                 {
-                  "t": "iProperty",
+                  "n": "iProperty",
                   "u": "https://www.iproperty.com.my"
                 },
                 {
-                  "t": "Mudah.my",
+                  "n": "Mudah.my",
                   "u": "https://www.mudah.my"
                 },
                 {
-                  "t": "Speedhome",
+                  "n": "Speedhome",
                   "u": "https://speedhome.com"
                 }
-              ],
-              "tip": "A room in a shared condo is a common, cheaper way to start. TP doesn't arrange agents or viewings for you."
+              ]
             },
             {
               "h": "Stay safe while you search",
@@ -658,7 +678,11 @@
                 "Bangsar South - newer condos and offices, often better value, with good transport links",
                 "Damansara and TTDI - green, quiet neighbourhoods with cafés and local food"
               ],
-              "tip": "How an area feels depends on your lifestyle and your office."
+              "tip": "How an area feels depends on your lifestyle and your office.",
+              "img": {
+                "src": "media/kl-areas.jpg",
+                "alt": "Illustrated map of popular areas in Kuala Lumpur"
+              }
             },
             {
               "h": "Popular areas in Penang",
@@ -671,13 +695,48 @@
                 "Balik Pulau (west) - countryside and fruit farms, for a slower pace (and durian lovers)",
                 "Bayan Lepas (south) - near the airport, GBS@Mahsuri and One Precinct, with big malls and easy commutes"
               ],
-              "tip": "How an area feels depends on your lifestyle and your office."
+              "tip": "How an area feels depends on your lifestyle and your office.",
+              "img": {
+                "src": "media/penang-areas.jpg",
+                "alt": "Illustrated map of popular areas in Penang"
+              }
             }
           ]
         },
         "commute": {
           "owner": "Facilities",
-          "intro": "Do a test run before Day 1, at the time you'll actually travel."
+          "intro": "Do a test run before Day 1, at the time you'll actually travel.",
+          "blocks": [
+            {
+              "h": "Apps and cards for getting around",
+              "tiles": [
+                {
+                  "n": "Grab",
+                  "u": "https://www.grab.com/my/"
+                },
+                {
+                  "n": "MyRapid (Rapid KL and Rapid Penang)",
+                  "u": "https://myrapid.com.my"
+                },
+                {
+                  "n": "KTM",
+                  "u": "https://www.ktmb.com.my"
+                },
+                {
+                  "n": "Touch 'n Go card",
+                  "u": "https://www.touchngo.com.my"
+                },
+                {
+                  "n": "Waze",
+                  "u": "https://www.waze.com"
+                },
+                {
+                  "n": "Google Maps",
+                  "u": "https://maps.google.com"
+                }
+              ]
+            }
+          ]
         },
         "money": {
           "owner": "HR and Payroll",
@@ -734,6 +793,48 @@
               "list": [
                 "Restaurants: Sukiya, Shabu-Yo and Ippudo (KL and Penang); Yayoi, Saizeriya, Sushiro and Gindaco (KL)",
                 "Shops: Daiso, AEON, MUJI, Uniqlo and Nitori (KL and Penang); Don Don Donki and Isetan (KL)"
+              ]
+            },
+            {
+              "h": "Food delivery apps",
+              "tiles": [
+                {
+                  "n": "GrabFood",
+                  "u": "https://food.grab.com/my/en/"
+                },
+                {
+                  "n": "foodpanda",
+                  "u": "https://www.foodpanda.my"
+                },
+                {
+                  "n": "ShopeeFood",
+                  "u": "https://shopee.com.my"
+                }
+              ]
+            },
+            {
+              "h": "Supermarkets and convenience stores",
+              "tiles": [
+                {
+                  "n": "AEON",
+                  "u": "https://www.aeonretail.com.my"
+                },
+                {
+                  "n": "Lotus's",
+                  "u": "https://www.lotuss.com.my"
+                },
+                {
+                  "n": "Jaya Grocer",
+                  "u": "https://jayagrocer.com"
+                },
+                {
+                  "n": "99 Speedmart",
+                  "u": "https://www.99speedmart.com.my"
+                },
+                {
+                  "n": "7-Eleven",
+                  "u": "https://www.7eleven.com.my"
+                }
               ]
             }
           ]
@@ -883,6 +984,9 @@
                   "t": "Inland Revenue Board (LHDN)",
                   "u": "https://www.hasil.gov.my"
                 }
+              ],
+              "go": [
+                "official"
               ]
             },
             {
@@ -965,6 +1069,9 @@
                 "If you leave the country on your own, you may have to apply again, and the new visa fees and flights could be at your own cost",
                 "Planning a trip anyway? Talk to your recruiter first",
                 "Your spouse and children under 18 can join you on a Dependent Pass (DP). They can stay as long as your pass lasts, but can't work on a DP"
+              ],
+              "go": [
+                "official"
               ]
             },
             {
@@ -983,6 +1090,47 @@
                 {
                   "t": "Malaysia eVisa (official)",
                   "u": "https://malaysiavisa.imi.gov.my/evisa/login"
+                }
+              ],
+              "go": [
+                "official"
+              ],
+              "shots": [
+                {
+                  "src": "media/evisa-1-login.jpg",
+                  "cap": "Sign in with your email"
+                },
+                {
+                  "src": "media/evisa-2-apply-new.jpg",
+                  "cap": "Choose '+Apply New'"
+                },
+                {
+                  "src": "media/evisa-3-visa-with-reference.jpg",
+                  "cap": "Choose 'Visa with Reference'"
+                },
+                {
+                  "src": "media/evisa-4-others.jpg",
+                  "cap": "Then choose 'Others'"
+                },
+                {
+                  "src": "media/evisa-5-verify.jpg",
+                  "cap": "Enter the IMM reference and passport number, then Verify"
+                },
+                {
+                  "src": "media/evisa-6-address.jpg",
+                  "cap": "Fill in your address in Malaysia"
+                },
+                {
+                  "src": "media/evisa-7-upload.jpg",
+                  "cap": "Upload your photo page and the approval letter"
+                },
+                {
+                  "src": "media/evisa-8-declare.jpg",
+                  "cap": "Tick the declaration and continue"
+                },
+                {
+                  "src": "media/evisa-9-pay.jpg",
+                  "cap": "Pay by card and keep the receipt"
                 }
               ]
             },
@@ -1012,7 +1160,11 @@
                 "Email it to TPMY.GlobalMobility@tp.com, with your recruiter copied, no later than the day after you arrive",
                 "Coming with family on a Dependent Pass? Send their stamped pages too",
                 "Not sure where to go? Ask airport staff for a staffed counter"
-              ]
+              ],
+              "img": {
+                "src": "media/entry-stamp-sample.jpg",
+                "alt": "Sample passport page with Malaysian entry stamps"
+              }
             },
             {
               "h": "Land and settle into your first nights",
@@ -1080,6 +1232,102 @@
             {
               "h": "Who to ask",
               "p": "After Day 1, ask HR or your manager about your bank account, pay and benefits. Policies, payroll and HR contacts are on the TP intranet."
+            }
+          ]
+        },
+        "official": {
+          "owner": "Talent Acquisition",
+          "intro": "Visa and tax rules come from these official sources. If anything in this guide differs from them, the official page is right - and your recruiter or HR can help.",
+          "blocks": [
+            {
+              "h": "Visa and immigration",
+              "expat": true,
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "MDEC Expats Service Centre",
+                  "u": "https://mdec.my/expats/msc/faq",
+                  "note": "Employment Pass for Malaysia Digital (MD) companies like TP"
+                },
+                {
+                  "n": "MDEC checklists and forms",
+                  "u": "https://mdec.my/expats/msc/document-library",
+                  "note": "Official Employment Pass checklists"
+                },
+                {
+                  "n": "Malaysia eVisa",
+                  "u": "https://malaysiavisa.imi.gov.my/evisa/login",
+                  "note": "Apply for your Visa with Reference (VDR)"
+                },
+                {
+                  "n": "Malaysia Digital Arrival Card (MDAC)",
+                  "u": "https://imigresen-online.imi.gov.my/mdac/main",
+                  "note": "Submit in the 3 days before you land"
+                },
+                {
+                  "n": "Immigration Department of Malaysia",
+                  "u": "https://www.imi.gov.my",
+                  "note": "Passes, entry and exit rules"
+                }
+              ]
+            },
+            {
+              "h": "Tax",
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "Individual income tax (LHDN)",
+                  "u": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/",
+                  "note": "Who pays tax and how - non-residents pay a flat 30%"
+                },
+                {
+                  "n": "Tax rates (LHDN)",
+                  "u": "https://www.hasil.gov.my/en/individual/individual-life-cycle/income-declaration/tax-rate/",
+                  "note": "The official resident tax bands"
+                },
+                {
+                  "n": "Residence status (LHDN)",
+                  "u": "https://www.hasil.gov.my/en/individual/individual-life-cycle/residence-status/",
+                  "note": "The 182-day rule and how residence is decided"
+                },
+                {
+                  "n": "MyTax",
+                  "u": "https://mytax.hasil.gov.my",
+                  "note": "File your yearly tax return online"
+                }
+              ]
+            },
+            {
+              "h": "Retirement savings and social security",
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "EPF (KWSP)",
+                  "u": "https://www.kwsp.gov.my",
+                  "note": "Retirement savings - 2% for foreign employees since October 2025 wages"
+                },
+                {
+                  "n": "SOCSO (PERKESO)",
+                  "u": "https://www.perkeso.gov.my",
+                  "note": "Injury cover at work and, through LINDUNG 24 JAM, outside work"
+                }
+              ]
+            },
+            {
+              "h": "Work and holidays",
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "Labour Department (JTKSM)",
+                  "u": "https://jtksm.mohr.gov.my",
+                  "note": "The Employment Act: leave and working hours"
+                },
+                {
+                  "n": "Public holidays (Prime Minister's Department)",
+                  "u": "https://www.kabinet.gov.my/hari-kelepasan-am/",
+                  "note": "The official federal and state holiday list"
+                }
+              ]
             }
           ]
         }
@@ -1481,6 +1729,14 @@
             {
               "n": "GrabPay",
               "u": "https://www.grab.com/my/pay/"
+            },
+            {
+              "n": "Boost",
+              "u": "https://www.myboost.com.my"
+            },
+            {
+              "n": "ShopeePay",
+              "u": "https://shopeepay.com.my"
             }
           ]
         },
@@ -1531,6 +1787,28 @@
             {
               "n": "Standard Chartered",
               "u": "https://www.sc.com/my/"
+            },
+            {
+              "n": "Bank Islam",
+              "u": "https://www.bankislam.com"
+            },
+            {
+              "n": "Alliance Bank",
+              "u": "https://www.alliancebank.com.my"
+            }
+          ]
+        },
+        {
+          "h": "Sending money home",
+          "p": "Compare fees and exchange rates before you send.",
+          "items": [
+            {
+              "n": "Wise",
+              "u": "https://wise.com"
+            },
+            {
+              "n": "Merchantrade",
+              "u": "https://www.merchantrade.com"
             }
           ]
         }
@@ -1702,21 +1980,21 @@
             },
             {
               "h": "Where to search",
-              "links": [
+              "tiles": [
                 {
-                  "t": "DDproperty",
+                  "n": "DDproperty",
                   "u": "https://www.ddproperty.com"
                 },
                 {
-                  "t": "Hipflat",
+                  "n": "Hipflat",
                   "u": "https://www.hipflat.co.th"
                 },
                 {
-                  "t": "FazWaz",
+                  "n": "FazWaz",
                   "u": "https://www.fazwaz.com"
                 },
                 {
-                  "t": "Renthub",
+                  "n": "Renthub",
                   "u": "https://www.renthub.in.th"
                 }
               ]
@@ -1734,7 +2012,38 @@
         },
         "commute": {
           "owner": "Facilities",
-          "intro": "Do a test run before Day 1, at the time you'll actually travel."
+          "intro": "Do a test run before Day 1, at the time you'll actually travel.",
+          "blocks": [
+            {
+              "h": "Apps and cards for getting around",
+              "tiles": [
+                {
+                  "n": "Grab",
+                  "u": "https://www.grab.com/th/en/"
+                },
+                {
+                  "n": "Bolt",
+                  "u": "https://bolt.eu"
+                },
+                {
+                  "n": "BTS Skytrain",
+                  "u": "https://www.bts.co.th"
+                },
+                {
+                  "n": "MRT (Bangkok Metro)",
+                  "u": "https://metro.bemplc.co.th"
+                },
+                {
+                  "n": "Airport Rail Link",
+                  "u": "https://www.srtet.co.th"
+                },
+                {
+                  "n": "Google Maps",
+                  "u": "https://maps.google.com"
+                }
+              ]
+            }
+          ]
         },
         "money": {
           "owner": "HR and Payroll",
@@ -1784,6 +2093,40 @@
             {
               "h": "Healthcare",
               "p": "Private hospitals are excellent and used to foreign patients, but they're expensive, so keep your insurance card with you. Local clinics are quicker and cheaper for minor issues."
+            },
+            {
+              "h": "Food delivery apps",
+              "tiles": [
+                {
+                  "n": "GrabFood",
+                  "u": "https://food.grab.com/th/en/"
+                },
+                {
+                  "n": "LINE MAN",
+                  "u": "https://lineman.line.me"
+                }
+              ]
+            },
+            {
+              "h": "Supermarkets and convenience stores",
+              "tiles": [
+                {
+                  "n": "7-Eleven",
+                  "u": "https://www.7eleven.co.th"
+                },
+                {
+                  "n": "Lotus's",
+                  "u": "https://www.lotuss.com"
+                },
+                {
+                  "n": "Big C",
+                  "u": "https://www.bigc.co.th"
+                },
+                {
+                  "n": "Tops",
+                  "u": "https://www.tops.co.th"
+                }
+              ]
             }
           ]
         },
@@ -1837,6 +2180,9 @@
                   "t": "Revenue Department",
                   "u": "https://www.rd.go.th"
                 }
+              ],
+              "go": [
+                "official"
               ]
             },
             {
@@ -1965,7 +2311,91 @@
               "when": "Every 90 days",
               "p": "For every 90 days you stay in Thailand without leaving, you report your address to Immigration (TM47). It's free and can be done online, but a late report can mean a fine.",
               "list": [
+                "Your first 90-day report must be made in person at an immigration office - after that you can report online",
                 "Before any trip abroad, ask TP whether you need a re-entry permit - leaving without one can cancel your permission to stay"
+              ],
+              "go": [
+                "official"
+              ]
+            }
+          ]
+        },
+        "official": {
+          "owner": "Talent Acquisition",
+          "intro": "Visa and tax rules come from these official sources. If anything in this guide differs from them, the official page is right - and your recruiter or HR can help.",
+          "blocks": [
+            {
+              "h": "Visa and immigration",
+              "expat": true,
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "Thai e-Visa",
+                  "u": "https://www.thaievisa.go.th",
+                  "note": "Apply for your Non-Immigrant B visa"
+                },
+                {
+                  "n": "Thailand Digital Arrival Card (TDAC)",
+                  "u": "https://tdac.immigration.go.th",
+                  "note": "Submit in the 3 days before you land"
+                },
+                {
+                  "n": "e-WorkPermit (Department of Employment)",
+                  "u": "https://eworkpermit.doe.go.th",
+                  "note": "Your work permit, applied for by TP"
+                },
+                {
+                  "n": "90-day report online (TM47)",
+                  "u": "https://tm47.immigration.go.th/tm47/#/login",
+                  "note": "Your first report is in person - after that you can file online"
+                },
+                {
+                  "n": "Immigration Bureau",
+                  "u": "https://www.immigration.go.th",
+                  "note": "Visa extensions, re-entry permits and address reports"
+                }
+              ]
+            },
+            {
+              "h": "Tax",
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "Personal income tax (Revenue Department)",
+                  "u": "https://www.rd.go.th/english/6045.0.html",
+                  "note": "Official tax rates and who pays"
+                },
+                {
+                  "n": "Guide to the PND 91 tax return",
+                  "u": "https://rd.go.th/fileadmin/download/english_form/2024/GUIDE_91_67_Complete.pdf",
+                  "note": "English guide for people with employment income only"
+                },
+                {
+                  "n": "Revenue Department",
+                  "u": "https://www.rd.go.th",
+                  "note": "File your yearly return online by 31 March"
+                }
+              ]
+            },
+            {
+              "h": "Social security and work",
+              "cls": "wide",
+              "tiles": [
+                {
+                  "n": "Social Security Office (SSO)",
+                  "u": "https://www.sso.go.th",
+                  "note": "Your Section 33 cover and registered hospital"
+                },
+                {
+                  "n": "Department of Labour Protection and Welfare",
+                  "u": "https://www.labour.go.th",
+                  "note": "The Labour Protection Act: leave and working hours"
+                },
+                {
+                  "n": "Bank of Thailand holidays 2027",
+                  "u": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf",
+                  "note": "The holiday calendar most companies follow"
+                }
               ]
             }
           ]
@@ -2226,6 +2656,16 @@
             {
               "n": "UOB Thailand",
               "u": "https://www.uob.co.th"
+            }
+          ]
+        },
+        {
+          "h": "Sending money home",
+          "p": "Compare fees and exchange rates before you send.",
+          "items": [
+            {
+              "n": "Wise",
+              "u": "https://wise.com"
             }
           ]
         }
