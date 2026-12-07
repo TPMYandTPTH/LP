@@ -68,7 +68,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--ff);o
 button,input,select{font-family:inherit}
 :root[lang=ko]{word-break:keep-all;overflow-wrap:anywhere}
 :root:is([lang=ja],[lang=zh-Hans],[lang=zh-Hant]){line-break:strict}
-:root[lang=ja] :is(h1,h2,h3,.nm,.lchip,#nav a,.mt b,.dk-t b){word-break:auto-phrase}
+:root[lang=ja] :is(h1,h2,h3,.nm,.lchip,#nav a,.mt b,.dk-t b,.su-o b,.su-o small,.su-p){word-break:auto-phrase}
 .wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
 a{color:var(--link)}
 :focus-visible{outline:3px solid var(--teal);outline-offset:2px}
@@ -280,6 +280,57 @@ mark{background:color-mix(in srgb,#00AF9B 30%,transparent);color:inherit;border-
 .gm-e{padding:26px 4px;color:var(--mut);font-size:15px}
 .flash{animation:flash 2.4s ease-out}
 @keyframes flash{0%,35%{outline:3px solid #00AF9B;outline-offset:4px}100%{outline:3px solid transparent;outline-offset:4px}}
+
+/* Your guide: the choices, shown in the hero */
+.you{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;width:fit-content;max-width:100%;box-sizing:border-box;margin-bottom:clamp(24px,3.5vw,40px);padding:9px 9px 9px 18px;border-radius:24px;background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.14)}
+.yl{font-size:14px;font-weight:700;color:#C9C3E3}
+.yc{display:flex;flex-wrap:wrap;gap:8px}
+.yi{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 13px 0 10px;border-radius:999px;background:rgba(255,255,255,.1);font-size:15px;color:#fff}
+.yi svg{width:17px;height:17px;flex:none;opacity:.85}
+.ych{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px 0 13px;border-radius:999px;background:#fff;color:#4B4C6A;font-weight:700;font-size:15px}
+.ych svg{width:18px;height:18px}
+.ych:hover{background:#E2DFE8}
+.ych:focus-visible{outline:3px solid #00AF9B;outline-offset:2px}
+@media(max-width:600px){.you{width:100%;padding:12px 12px 12px 14px}.yl{flex-basis:100%}.ych{margin-left:auto}}
+
+/* Welcome setup: three quick choices on the first visit */
+.su{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#fff;overflow:hidden}
+.su::backdrop{background:#3E2666}
+.su-in{position:absolute;inset:0;display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;isolation:isolate;background:linear-gradient(150deg,#4B4C6A 0%,#45416b 48%,#3E2666 100%)}
+.su-in .lines{position:fixed;right:0;top:0;height:100%;width:min(46vw,560px);opacity:.4;z-index:-1;pointer-events:none}
+.su-top{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(820px,100%);margin:0 auto;box-sizing:border-box;padding:20px max(5vw,20px) 0}
+.su-brand{display:flex;align-items:center;gap:14px;font-size:17px}
+.su-brand img{height:30px;width:auto}
+.su-dots{display:flex;gap:6px}
+.su-dots i{width:26px;height:4px;border-radius:4px;background:rgba(255,255,255,.25);transition:background .3s}
+.su-dots i.on{background:#00AF9B}
+.su-body{flex:1;width:min(820px,100%);margin:0 auto;box-sizing:border-box;padding:clamp(28px,7vh,80px) max(5vw,20px) 20px}
+.su-k{margin:0 0 10px;font-size:14px;color:#C9C3E3}
+.su-body h2{margin:0 0 10px;font-size:clamp(30px,4.8vw,50px);line-height:1.05;text-wrap:balance}
+.su-p{margin:0 0 26px;font-size:17px;color:#E2DFE8;max-width:52ch}
+.su-h3{margin:24px 0 10px;font-size:15px;font-weight:700;color:#C9C3E3}
+.su-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.su-g.su-2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.su-o{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:66px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.2);color:#fff;transition:background .15s,border-color .15s,color .15s}
+.su-o:hover{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.45)}
+.su-o:focus-visible{outline:3px solid #00AF9B;outline-offset:3px}
+.su-o[aria-pressed=true]{background:#fff;border-color:#fff;color:#16171f}
+.su-o svg{width:26px;height:26px;flex:none;opacity:.9}
+.su-o b{display:block;font-size:18px;line-height:1.2}
+.su-o small{display:block;margin-top:3px;font-size:13.5px;line-height:1.35;opacity:.78}
+.su-o.big{min-height:96px;padding:18px 20px;align-items:flex-start}
+.su-o.big svg{width:30px;height:30px}
+.su-foot{display:flex;justify-content:space-between;gap:12px;width:min(820px,100%);margin:0 auto;box-sizing:border-box;padding:12px max(5vw,20px) max(20px,env(safe-area-inset-bottom))}
+.su-back,.su-skip{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;color:#E2DFE8}
+.su-back svg{width:20px;height:20px}
+.su-skip{margin-left:auto}
+.su-back:hover,.su-skip:hover{background:rgba(255,255,255,.1)}
+.su-back:focus-visible,.su-skip:focus-visible{outline:3px solid #00AF9B;outline-offset:2px}
+.su-body.su-fwd{animation:suin .38s cubic-bezier(.2,.7,.2,1)}
+.su-body.su-rev{animation:suback .38s cubic-bezier(.2,.7,.2,1)}
+@keyframes suin{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes suback{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.su-body.su-fwd,.su-body.su-rev{animation:none}}
 
 /* Hairline figures (MIT, Lucas Marques): one stroke in four weights, highlight in the section colour */
 .hlf{--hairline-edge:light-dark(#4B4C6A,#c6c9d8);--hairline-mid:light-dark(#8d93ae,#7f839e);--hairline-lo:light-dark(#d6d9e0,#383a52);--hairline-hi:light-dark(color-mix(in oklab,var(--c) 82%,#000),color-mix(in oklab,var(--c) 62%,#fff));--hairline-stroke:1;--hairline-plate:var(--paper)}
@@ -507,15 +558,12 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
   <section class="hb">
     <div class="wrap">
       <h1 data-t>Everything you need before your first day at TP</h1>
-      <p class="lede" data-t>Choose your country and office. This guide covers moving, renting, getting to work, pay and Day 1. Once you've started, policies and HR help are on the TP intranet.</p>
+      <p class="lede" data-t>Moving, renting, getting to work, pay and Day 1, for your office. Once you've started, policies and HR help are on the TP intranet.</p>
       <p class="tnote" id="tnote" hidden></p>
-      <div class="ctl">
-        <div class="segc" role="group" data-tl="Country" aria-label="Country">
-          <button type="button" data-c="MY" aria-pressed="true" data-t>Malaysia</button>
-          <button type="button" data-c="TH" aria-pressed="false" data-t>Thailand</button>
-        </div>
-        <label class="sel"><span data-t>Office</span><select id="site" data-tl="Office" aria-label="Office"></select></label>
-        <label class="sw"><input type="checkbox" id="expat" checked><span class="knob"></span><span data-t>I'm moving from another country</span></label>
+      <div class="you" id="you" hidden>
+        <span class="yl" data-t>Your guide</span>
+        <span class="yc" id="yc"></span>
+        <button type="button" class="ych" data-setup><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span data-t>Change</span></button>
       </div>
       <div class="map">
         <div class="legend"><span class="lg g" data-t>This guide - before you start</span><span class="lg i" data-t>TP intranet - once you've started</span></div>
@@ -547,6 +595,14 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
   <button type="button" class="dk-b" data-search data-tl="Search the guide" aria-label="Search the guide" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></button>
   <button type="button" class="dk-b dk-u" id="dktop" data-tl="Back to top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></button>
 </div>
+<dialog class="su" id="setup" aria-labelledby="suh">
+  <div class="su-in">
+    <svg class="lines" viewBox="0 0 640 720" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="14"><g transform="translate(70 60)"><path d="M680 0C480 0 430 130 430 270S390 540 250 720" stroke="#8F51FF"/><path d="M680 70C530 70 495 190 495 300S470 560 350 720" stroke="#0087FF"/><path d="M680 140C575 140 555 250 555 340S545 580 450 720" stroke="#00AF9B"/><path d="M680 210C625 210 610 310 610 390S612 600 560 720" stroke="#FF5C00"/></g></svg>
+    <div class="su-top"><span class="su-brand"><img src="tp-logo-white.png" alt="TP" width="27" height="30"><b data-t>New Joiner Guide</b></span><span class="su-dots" id="sud" aria-hidden="true"><i></i><i></i><i></i></span></div>
+    <div class="su-body" id="sub"></div>
+    <div class="su-foot"><button type="button" class="su-back" data-sback hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5.5L8.5 12l6.5 6.5"/></svg><span data-t>Back</span></button><button type="button" class="su-skip" data-sskip><span data-t>Skip</span></button></div>
+  </div>
+</dialog>
 <dialog class="gmap" id="gmap" aria-labelledby="gmt">
   <div class="gm-in">
     <div class="gm-h"><div><h2 id="gmt" data-t>Guide map</h2><p id="gmp"></p></div><button type="button" class="gm-x" data-close data-tl="Close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
@@ -1021,15 +1077,64 @@ function journey(){
 }
 
 function controls(){
-  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.c===st.c)));
   const c=C();
-  if(!c.sites.some(s=>s.id===st.site))st.site=c.sites[0].id;
-  $('#site').innerHTML=c.sites.map(s=>`<option value="${raw(s.id)}"${s.id===st.site?' selected':''}>${esc(s.name)}</option>`).join('');
-  $('#expat').checked=!!st.expat;
+  if(!c.sites.some(x=>x.id===st.site))st.site=c.sites[0].id;
+  const si=S(),lg=LG();
+  $('#yc').innerHTML=`<span class="yi">${si.cloud?SUI.laptop:SUI.pin}${esc(si.name)}</span><span class="yi">${SUI.globe}${raw(lg.name||'English')}</span><span class="yi">${st.expat?SUI.plane:SUI.home}${esc(st.expat?'Moving from abroad':f('Living in {country}',{country:c.name}))}</span>`;
+  $('#you').hidden=false;
   const n=c.emergency[0].n;
   $('#sos').innerHTML=`${PHONE}<span class="sl">${esc('Emergency')}</span><b>${raw(n)}</b>`;
   $('#sos').setAttribute('aria-label',T('Emergency')+' '+n);
 }
+
+// ---- Welcome setup: language, office, moving from abroad. Shown once; "Change" opens it again ----
+const SVG=d=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const SUI={
+  pin:SVG('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>'),
+  laptop:SVG('<rect x="4.5" y="5" width="15" height="10" rx="1.5"/><path d="M2.5 18.5h19"/>'),
+  globe:SVG('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/>'),
+  plane:SVG('<path d="M3 12.8l17.5-7.3-6.6 15-2.9-6.3z"/><path d="M11 14.2l3.4-3.4"/>'),
+  home:SVG('<path d="M3.5 11.5L12 4l8.5 7.5"/><path d="M6 10v10h12V10"/><path d="M10 20v-5.5h4V20"/>')
+};
+let suStep=1;
+function openSetup(step){
+  if(!D)return;
+  const d=$('#setup');suStep=step||1;renderSetup(0);
+  if(!d.open){d.showModal();document.documentElement.classList.add('gm-open')}
+  const b=$('#sub'),first=b.querySelector('[aria-pressed=true]')||b.querySelector('.su-o');if(first)first.focus({preventScroll:true});
+  track('setup_open',{step:suStep});
+}
+function renderSetup(dir){
+  const b=$('#sub'),n=suStep,k=`<p class="su-k">${esc(f('Step {n} of {total}',{n:String(n),total:'3'}))}</p>`;
+  document.querySelectorAll('#sud i').forEach((i,x)=>i.classList.toggle('on',x<n));
+  $('[data-sback]').hidden=n===1;
+  let h='';
+  if(n===1){
+    let dn=null;try{dn=new Intl.DisplayNames([LG().locale||'en'],{type:'language'})}catch(e){}
+    h=k+`<h2 id="suh">${esc('Which language would you like?')}</h2><p class="su-p">${esc('You can change this any time.')}</p><div class="su-g">`+
+      (D.meta.languages||[]).map(l=>{let sub='';try{sub=dn?dn.of(l.html||l.code):''}catch(e){}if(sub&&sub.toLowerCase()===String(l.name).toLowerCase())sub='';
+        return `<button type="button" class="su-o" data-slang="${raw(l.code)}" aria-pressed="${l.code===LANG}"><span><b lang="${raw(l.html||l.code)}">${raw(l.name)}</b>${sub?`<small>${raw(sub)}</small>`:''}</span></button>`}).join('')+`</div>`;
+  }else if(n===2){
+    h=k+`<h2 id="suh">${esc('Where will you work?')}</h2><p class="su-p">${esc('Choose the office on your offer letter.')}</p>`+
+      Object.entries(D.countries).map(([code,c])=>`<h3 class="su-h3">${esc(c.name)}</h3><div class="su-g">`+c.sites.map(x=>`<button type="button" class="su-o" data-ssite="${raw(code)}|${raw(x.id)}" aria-pressed="${code===st.c&&x.id===st.site}">${x.cloud?SUI.laptop:SUI.pin}<span><b>${raw(x.short||x.name)}</b><small>${x.cloud?esc('Work from home'):raw(x.region||'')}</small></span></button>`).join('')+`</div>`).join('');
+  }else{
+    const cn=C().name;
+    h=k+`<h2 id="suh">${esc('Are you moving from another country?')}</h2><p class="su-p">${esc('This decides which steps the guide shows you.')}</p><div class="su-g su-2">`+
+      `<button type="button" class="su-o big" data-sexp="1" aria-pressed="${!!st.expat}">${SUI.plane}<span><b>${esc(f("Yes, I'm moving to {country}",{country:cn}))}</b><small>${esc('Adds your work pass, eVisa, flights and first week.')}</small></span></button>`+
+      `<button type="button" class="su-o big" data-sexp="0" aria-pressed="${!st.expat}">${SUI.home}<span><b>${esc(f('No, I already live in {country}',{country:cn}))}</b><small>${esc('Leaves out the relocation steps.')}</small></span></button></div>`;
+  }
+  b.innerHTML=h;b.classList.remove('su-fwd','su-rev');
+  if(dir){void b.offsetWidth;b.classList.add(dir>0?'su-fwd':'su-rev')}
+  b.parentElement.scrollTop=0;
+}
+function stepTo(n){const dir=n>=suStep?1:-1;suStep=n;renderSetup(dir);const b=$('#sub'),first=b.querySelector('[aria-pressed=true]')||b.querySelector('.su-o');if(first)first.focus({preventScroll:true})}
+function finishSetup(){st.setup=1;save();const d=$('#setup');if(d.open)d.close()}
+$('#setup').addEventListener('close',()=>{
+  document.documentElement.classList.remove('gm-open');
+  if(!st.setup)st.setup=1;
+  render();window.scrollTo({top:0});
+  track('setup_done',{country:st.c,office:st.site,language:LANG,moving_from_abroad:st.expat?'yes':'no'});
+});
 
 function foot(){
   const c=C(),m=D.meta,so=ls=>ls.map(l=>ext(l.u,l.t)).join('');
@@ -1110,6 +1215,15 @@ document.addEventListener('click',e=>{
     try{navigator.clipboard.writeText(u).then(()=>toast(T('Link copied')),()=>toast(T('Copy failed')))}catch(err){toast(T('Copy failed'))}
     track('copy_section_link',{section:dl.dataset.link});return;
   }
+  if(e.target.closest('[data-setup]')){openSetup(1);return}
+  const sl=e.target.closest('[data-slang]');
+  if(sl){const code=sl.dataset.slang;(code===LANG?Promise.resolve():setLang(code,true)).then(()=>stepTo(2));return}
+  const ss=e.target.closest('[data-ssite]');
+  if(ss){const [c,id]=ss.dataset.ssite.split('|');if(D.countries[c]){st.c=c;st.site=id;save();track('select_site',{site:id})}stepTo(3);return}
+  const sx=e.target.closest('[data-sexp]');
+  if(sx){st.expat=sx.dataset.sexp==='1';finishSetup();return}
+  if(e.target.closest('[data-sback]')){stepTo(Math.max(1,suStep-1));return}
+  if(e.target.closest('[data-sskip]')){finishSetup();return}
   if(e.target.closest('[data-close]')){closeMap();return}
   if(e.target.closest('[data-map]')){openMap(false);return}
   if(e.target.closest('[data-search]')){openMap(true);return}
@@ -1134,8 +1248,6 @@ document.addEventListener('click',e=>{
 // The G Tower "find us" video
 document.addEventListener('play',e=>{if(e.target&&e.target.tagName==='VIDEO')track('video_play',{office:st.site})},true);
 $('#lang').addEventListener('change',e=>{if(D)setLang(e.target.value,true)});
-$('#site').addEventListener('change',e=>{if(!D)return;st.site=e.target.value;sections();journey();save();track('select_site',{site:st.site})});
-$('#expat').addEventListener('change',e=>{if(!D)return;st.expat=e.target.checked;sections();journey();save()});
 ['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#pf')){payRun();if(!payUsed){payUsed=true;track('pay_estimator_use',{country:st.c})}}}));
 // Scroll: solid app bar, reading progress, back-to-top, and the dock label at the top of the page
 {
@@ -1173,6 +1285,7 @@ fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP
   return setLang(pickLang(),false);
 }).then(()=>{
   pageView();
+  if(!st.setup){if(Q.has('office')||Q.has('c')){st.setup=1;save()}else openSetup(1)}
   if(location.hash){const t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView()}
 }).catch(()=>{
   pageView();
