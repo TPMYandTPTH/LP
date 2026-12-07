@@ -11,80 +11,106 @@
         "title": "Moving from abroad, step by step",
         "expat": true,
         "color": "#8042CF",
-        "onColor": "#ffffff"
+        "onColor": "#ffffff",
+        "group": "go",
+        "fig": "slow"
       },
       {
         "id": "arrive",
         "title": "Before you arrive",
         "color": "#3047B0",
-        "onColor": "#ffffff"
+        "onColor": "#ffffff",
+        "group": "go",
+        "fig": "stack"
       },
       {
         "id": "embassy",
         "title": "Your embassy",
         "expat": true,
         "color": "#4D3293",
-        "onColor": "#ffffff"
-      },
-      {
-        "id": "live",
-        "title": "Where to live",
-        "color": "#00AF9B",
-        "onColor": "#ffffff"
-      },
-      {
-        "id": "commute",
-        "title": "Getting to the office",
-        "color": "#FF5C00",
-        "onColor": "#ffffff"
-      },
-      {
-        "id": "money",
-        "title": "Money and phone",
-        "color": "#0087FF",
-        "onColor": "#ffffff"
-      },
-      {
-        "id": "pay",
-        "title": "Pay, tax and benefits",
-        "color": "#780096",
-        "onColor": "#ffffff"
+        "onColor": "#ffffff",
+        "group": "go",
+        "fig": "dish"
       },
       {
         "id": "official",
         "title": "Official documents",
         "color": "#AB2C37",
-        "onColor": "#FFFFFF"
+        "onColor": "#FFFFFF",
+        "group": "go",
+        "fig": "drawer"
       },
       {
-        "id": "holidays",
-        "title": "Public holidays 2027",
-        "color": "#F5D200",
-        "onColor": "#3E2666"
+        "id": "live",
+        "title": "Where to live",
+        "color": "#00AF9B",
+        "onColor": "#ffffff",
+        "group": "settle",
+        "fig": "terrain"
+      },
+      {
+        "id": "commute",
+        "title": "Getting to the office",
+        "color": "#FF5C00",
+        "onColor": "#ffffff",
+        "group": "settle",
+        "fig": "branches"
+      },
+      {
+        "id": "money",
+        "title": "Money and phone",
+        "color": "#0087FF",
+        "onColor": "#ffffff",
+        "group": "settle",
+        "fig": "phone"
       },
       {
         "id": "daily",
         "title": "Daily life",
         "color": "#E04C5C",
-        "onColor": "#ffffff"
+        "onColor": "#ffffff",
+        "group": "settle",
+        "fig": "basket"
+      },
+      {
+        "id": "pay",
+        "title": "Pay, tax and benefits",
+        "color": "#780096",
+        "onColor": "#ffffff",
+        "group": "work",
+        "fig": "plot"
+      },
+      {
+        "id": "holidays",
+        "title": "Public holidays 2027",
+        "color": "#F5D200",
+        "onColor": "#3E2666",
+        "group": "work",
+        "fig": "riffle"
       },
       {
         "id": "day1",
         "title": "Your Day 1",
         "color": "#6648CC",
-        "onColor": "#ffffff"
+        "onColor": "#ffffff",
+        "group": "work",
+        "fig": "elevator"
       },
       {
         "id": "after",
         "title": "After you start",
         "color": "#706398",
-        "onColor": "#FFFFFF"
+        "onColor": "#FFFFFF",
+        "group": "work",
+        "fig": "hub"
       },
       {
         "id": "faq",
         "title": "Questions",
         "color": "#4B4C6A",
-        "onColor": "#ffffff"
+        "onColor": "#ffffff",
+        "group": "work",
+        "fig": "query"
       }
     ],
     "journey": [
@@ -297,6 +323,20 @@
         "html": "th",
         "locale": "th-TH-u-ca-gregory",
         "font": "noto-sans-thai"
+      }
+    ],
+    "groups": [
+      {
+        "id": "go",
+        "title": "Before you go"
+      },
+      {
+        "id": "settle",
+        "title": "Settling in"
+      },
+      {
+        "id": "work",
+        "title": "Starting work"
       }
     ]
   },

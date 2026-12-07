@@ -19,13 +19,13 @@ The guide page is drawn with JavaScript from content.json, so read llms-full.txt
 - [Moving from abroad, step by step](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#move): for people moving from another country
 - [Before you arrive](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#arrive)
 - [Your embassy](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#embassy): for people moving from another country
+- [Official documents](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#official)
 - [Where to live](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#live)
 - [Getting to the office](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#commute)
 - [Money and phone](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#money)
-- [Pay, tax and benefits](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#pay)
-- [Official documents](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#official)
-- [Public holidays 2027](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#holidays)
 - [Daily life](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#daily)
+- [Pay, tax and benefits](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#pay)
+- [Public holidays 2027](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#holidays)
 - [Your Day 1](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#day1)
 - [After you start](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#after)
 - [Questions](https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#faq)
