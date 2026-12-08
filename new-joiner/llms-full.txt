@@ -446,40 +446,31 @@ Your offer letter and benefits pack list the benefits for your role. Ask your re
 
 ## Public holidays 2027
 Checked 3 December 2026 by HR · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#holidays
-Holidays depend on the state you work in. Your HR team confirms TP's holiday calendar each year.
+These are TP Malaysia's 2027 public holidays. They depend on the state your office is in.
 
 - Fri 1 Jan 2027: New Year's Day (only Kuala Lumpur, Selangor, Penang)
 - Fri 22 Jan 2027: Thaipusam
 - Mon 1 Feb 2027: Federal Territory Day (only Kuala Lumpur)
-- Sat 6 Feb 2027: Chinese New Year
-- Sun 7 Feb 2027: Chinese New Year (second day)
-- Mon 8 Feb 2027: Replacement holiday for Chinese New Year (only Kuala Lumpur, Selangor, Penang; replacement day)
-- Mon 8 Feb 2027: Awal Ramadan (only Johor; may change)
-- Tue 9 Feb 2027: Replacement holiday for Chinese New Year (only Johor; replacement day)
-- Wed 24 Feb 2027: Nuzul Al-Quran (only Kuala Lumpur, Selangor, Penang)
-- Wed 10 Mar 2027: Hari Raya Aidilfitri (may change)
-- Thu 11 Mar 2027: Hari Raya Aidilfitri (second day) (may change)
-- Tue 23 Mar 2027: Birthday of the Sultan of Johor (only Johor)
+- Sat 6 Feb 2027: Chinese New Year (Day 1)
+- Sun 7 Feb 2027: Chinese New Year (Day 2)
+- Wed 10 Mar 2027: Hari Raya Aidilfitri (Day 1)
+- Thu 11 Mar 2027: Hari Raya Aidilfitri (Day 2)
+- Tue 23 Mar 2027: Sultan of Johor's Birthday (only Johor)
 - Sat 1 May 2027: Labour Day
-- Mon 17 May 2027: Hari Raya Haji (may change)
+- Mon 17 May 2027: Hari Raya Qurban
 - Thu 20 May 2027: Wesak Day
 - Sun 6 Jun 2027: Awal Muharram
-- Mon 7 Jun 2027: Birthday of the Yang di-Pertuan Agong
-- Tue 8 Jun 2027: Replacement holiday for Awal Muharram (replacement day)
-- Wed 7 Jul 2027: George Town World Heritage City Day (only Penang)
-- Sat 10 Jul 2027: Birthday of the Governor of Penang (only Penang)
-- Sun 11 Jul 2027: Hol of the late Sultan Iskandar (only Johor)
-- Sun 15 Aug 2027: Maulidur Rasul
-- Mon 16 Aug 2027: Replacement holiday for Maulidur Rasul (replacement day)
-- Tue 31 Aug 2027: National Day
+- Mon 7 Jun 2027: King's Birthday
+- Sat 10 Jul 2027: Penang Governor's Birthday (only Penang)
+- Sun 11 Jul 2027: Hari Hol Almarhum Sultan Iskandar (only Johor)
+- Sun 15 Aug 2027: Prophet Muhammad's Birthday
+- Tue 31 Aug 2027: Merdeka
 - Thu 16 Sep 2027: Malaysia Day
-- Thu 28 Oct 2027: Deepavali (may change)
-- Sat 11 Dec 2027: Birthday of the Sultan of Selangor (only Selangor)
+- Thu 28 Oct 2027: Deepavali
+- Sat 11 Dec 2027: Sultan of Selangor's Birthday (only Selangor)
 - Sat 25 Dec 2027: Christmas Day
 
-Dates marked 'may change' depend on moon sighting or final announcements. Replacement days follow the official rule for holidays that fall on a Sunday. Source: the 2027 federal and state holiday schedule from the Prime Minister's Department.
-
-- [Official public holiday list (Prime Minister's Department)](https://www.kabinet.gov.my/hari-kelepasan-am/)
+Source: TP Malaysia's 2027 public holiday list.
 
 ## Your Day 1
 Checked 3 December 2026 by Training · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=MY#day1
@@ -794,30 +785,24 @@ Your offer letter and benefits pack list the benefits for your role. Ask your re
 
 ## Public holidays 2027
 Checked 3 December 2026 by HR · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#holidays
-This is the Bank of Thailand's 2027 bank holiday list, not TP's own holiday calendar. By law, companies give at least 13 public holidays a year and choose which ones, so TP Thailand's days can differ. HR confirms TP's list when you join.
+These are TP Thailand's 2027 public holidays. They're the same at every site.
 
 - Fri 1 Jan 2027: New Year's Day
-- Mon 22 Feb 2027: Makha Bucha Day (moved from Sunday 21 February)
 - Tue 6 Apr 2027: Chakri Memorial Day
 - Tue 13 Apr 2027: Songkran Festival
 - Wed 14 Apr 2027: Songkran Festival
 - Thu 15 Apr 2027: Songkran Festival
-- Mon 3 May 2027: National Labour Day (moved from Saturday 1 May)
+- Mon 3 May 2027: Substitution for Labour Day
 - Tue 4 May 2027: Coronation Day
-- Thu 20 May 2027: Visakha Bucha Day
-- Thu 3 Jun 2027: Birthday of H.M. Queen Suthida
-- Mon 19 Jul 2027: Asarnha Bucha Day (moved from Sunday 18 July)
-- Wed 28 Jul 2027: Birthday of H.M. King Maha Vajiralongkorn
-- Thu 12 Aug 2027: Birthday of H.M. Queen Sirikit the Queen Mother and Mother's Day
-- Wed 13 Oct 2027: King Bhumibol Adulyadej the Great Memorial Day
-- Mon 25 Oct 2027: King Chulalongkorn the Great Memorial Day (moved from Saturday 23 October)
-- Mon 6 Dec 2027: Father's Day and National Day (moved from Sunday 5 December)
-- Fri 10 Dec 2027: Constitution Day
+- Thu 3 Jun 2027: H.M. Queen Suthida's Birthday
+- Wed 28 Jul 2027: H.M. King Maha Vajiralongkorn's Birthday
+- Thu 12 Aug 2027: H.M. Queen Sirikit the Queen Mother's Birthday and Mother's Day
+- Wed 13 Oct 2027: H.M. King Bhumibol Memorial Day
+- Mon 25 Oct 2027: Substitution for H.M. King Chulalongkorn Memorial Day
+- Mon 6 Dec 2027: Substitution for H.M. King Bhumibol's Birthday and Father's Day
 - Fri 31 Dec 2027: New Year's Eve
 
-Source: Bank of Thailand holiday notification for 2027. The government can add special holidays during the year.
-
-- [Bank of Thailand 2027 holiday notice (PDF)](https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf)
+Source: TP Thailand's 2027 public holiday list.
 
 ## Your Day 1
 Checked 3 December 2026 by Training · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#day1

@@ -993,13 +993,9 @@
         },
         "holidays": {
           "owner": "HR",
-          "intro": "Holidays depend on the state you work in. Your HR team confirms TP's holiday calendar each year.",
-          "note": "Dates marked 'may change' depend on moon sighting or final announcements. Replacement days follow the official rule for holidays that fall on a Sunday. Source: the 2027 federal and state holiday schedule from the Prime Minister's Department.",
-          "link": {
-            "t": "Official public holiday list (Prime Minister's Department)",
-            "u": "https://www.kabinet.gov.my/hari-kelepasan-am/"
-          },
-          "count": "{n} holidays, including replacement days for those that fall on a Sunday."
+          "intro": "These are TP Malaysia's 2027 public holidays. They depend on the state your office is in.",
+          "note": "Source: TP Malaysia's 2027 public holiday list.",
+          "count": "{n} holidays."
         },
         "move": {
           "owner": "Talent Acquisition",
@@ -1576,13 +1572,7 @@
         },
         {
           "d": "2027-01-22",
-          "n": "Thaipusam",
-          "s": [
-            "KL",
-            "SGR",
-            "PNG",
-            "JHR"
-          ]
+          "n": "Thaipusam"
         },
         {
           "d": "2027-02-01",
@@ -1593,60 +1583,23 @@
         },
         {
           "d": "2027-02-06",
-          "n": "Chinese New Year"
+          "n": "Chinese New Year (Day 1)"
         },
         {
           "d": "2027-02-07",
-          "n": "Chinese New Year (second day)"
-        },
-        {
-          "d": "2027-02-08",
-          "n": "Replacement holiday for Chinese New Year",
-          "s": [
-            "KL",
-            "SGR",
-            "PNG"
-          ],
-          "r": true
-        },
-        {
-          "d": "2027-02-08",
-          "n": "Awal Ramadan",
-          "s": [
-            "JHR"
-          ],
-          "t": true
-        },
-        {
-          "d": "2027-02-09",
-          "n": "Replacement holiday for Chinese New Year",
-          "s": [
-            "JHR"
-          ],
-          "r": true
-        },
-        {
-          "d": "2027-02-24",
-          "n": "Nuzul Al-Quran",
-          "s": [
-            "KL",
-            "SGR",
-            "PNG"
-          ]
+          "n": "Chinese New Year (Day 2)"
         },
         {
           "d": "2027-03-10",
-          "n": "Hari Raya Aidilfitri",
-          "t": true
+          "n": "Hari Raya Aidilfitri (Day 1)"
         },
         {
           "d": "2027-03-11",
-          "n": "Hari Raya Aidilfitri (second day)",
-          "t": true
+          "n": "Hari Raya Aidilfitri (Day 2)"
         },
         {
           "d": "2027-03-23",
-          "n": "Birthday of the Sultan of Johor",
+          "n": "Sultan of Johor's Birthday",
           "s": [
             "JHR"
           ]
@@ -1657,8 +1610,7 @@
         },
         {
           "d": "2027-05-17",
-          "n": "Hari Raya Haji",
-          "t": true
+          "n": "Hari Raya Qurban"
         },
         {
           "d": "2027-05-20",
@@ -1670,46 +1622,29 @@
         },
         {
           "d": "2027-06-07",
-          "n": "Birthday of the Yang di-Pertuan Agong"
-        },
-        {
-          "d": "2027-06-08",
-          "n": "Replacement holiday for Awal Muharram",
-          "r": true
-        },
-        {
-          "d": "2027-07-07",
-          "n": "George Town World Heritage City Day",
-          "s": [
-            "PNG"
-          ]
+          "n": "King's Birthday"
         },
         {
           "d": "2027-07-10",
-          "n": "Birthday of the Governor of Penang",
+          "n": "Penang Governor's Birthday",
           "s": [
             "PNG"
           ]
         },
         {
           "d": "2027-07-11",
-          "n": "Hol of the late Sultan Iskandar",
+          "n": "Hari Hol Almarhum Sultan Iskandar",
           "s": [
             "JHR"
           ]
         },
         {
           "d": "2027-08-15",
-          "n": "Maulidur Rasul"
-        },
-        {
-          "d": "2027-08-16",
-          "n": "Replacement holiday for Maulidur Rasul",
-          "r": true
+          "n": "Prophet Muhammad's Birthday"
         },
         {
           "d": "2027-08-31",
-          "n": "National Day"
+          "n": "Merdeka"
         },
         {
           "d": "2027-09-16",
@@ -1717,12 +1652,11 @@
         },
         {
           "d": "2027-10-28",
-          "n": "Deepavali",
-          "t": true
+          "n": "Deepavali"
         },
         {
           "d": "2027-12-11",
-          "n": "Birthday of the Sultan of Selangor",
+          "n": "Sultan of Selangor's Birthday",
           "s": [
             "SGR"
           ]
@@ -2355,14 +2289,9 @@
         },
         "holidays": {
           "owner": "HR",
-          "intro": "This is the Bank of Thailand's 2027 bank holiday list, not TP's own holiday calendar. By law, companies give at least 13 public holidays a year and choose which ones, so TP Thailand's days can differ. HR confirms TP's list when you join.",
-          "head": "2027 bank holidays in {country}",
-          "note": "Source: Bank of Thailand holiday notification for 2027. The government can add special holidays during the year.",
-          "link": {
-            "t": "Bank of Thailand 2027 holiday notice (PDF)",
-            "u": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FPG/2569/EngPDF/25690175.pdf"
-          },
-          "count": "{n} holidays, with weekend holidays moved to a weekday."
+          "intro": "These are TP Thailand's 2027 public holidays. They're the same at every site.",
+          "note": "Source: TP Thailand's 2027 public holiday list.",
+          "count": "{n} holidays."
         },
         "move": {
           "owner": "Talent Acquisition",
@@ -2624,10 +2553,6 @@
           "n": "New Year's Day"
         },
         {
-          "d": "2027-02-22",
-          "n": "Makha Bucha Day (moved from Sunday 21 February)"
-        },
-        {
           "d": "2027-04-06",
           "n": "Chakri Memorial Day"
         },
@@ -2645,47 +2570,35 @@
         },
         {
           "d": "2027-05-03",
-          "n": "National Labour Day (moved from Saturday 1 May)"
+          "n": "Substitution for Labour Day"
         },
         {
           "d": "2027-05-04",
           "n": "Coronation Day"
         },
         {
-          "d": "2027-05-20",
-          "n": "Visakha Bucha Day"
-        },
-        {
           "d": "2027-06-03",
-          "n": "Birthday of H.M. Queen Suthida"
-        },
-        {
-          "d": "2027-07-19",
-          "n": "Asarnha Bucha Day (moved from Sunday 18 July)"
+          "n": "H.M. Queen Suthida's Birthday"
         },
         {
           "d": "2027-07-28",
-          "n": "Birthday of H.M. King Maha Vajiralongkorn"
+          "n": "H.M. King Maha Vajiralongkorn's Birthday"
         },
         {
           "d": "2027-08-12",
-          "n": "Birthday of H.M. Queen Sirikit the Queen Mother and Mother's Day"
+          "n": "H.M. Queen Sirikit the Queen Mother's Birthday and Mother's Day"
         },
         {
           "d": "2027-10-13",
-          "n": "King Bhumibol Adulyadej the Great Memorial Day"
+          "n": "H.M. King Bhumibol Memorial Day"
         },
         {
           "d": "2027-10-25",
-          "n": "King Chulalongkorn the Great Memorial Day (moved from Saturday 23 October)"
+          "n": "Substitution for H.M. King Chulalongkorn Memorial Day"
         },
         {
           "d": "2027-12-06",
-          "n": "Father's Day and National Day (moved from Sunday 5 December)"
-        },
-        {
-          "d": "2027-12-10",
-          "n": "Constitution Day"
+          "n": "Substitution for H.M. King Bhumibol's Birthday and Father's Day"
         },
         {
           "d": "2027-12-31",
