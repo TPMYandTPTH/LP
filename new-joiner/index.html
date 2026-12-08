@@ -1121,7 +1121,7 @@ function holidaysHTML(){
     return `<li${y*10000+m*100+d<tk?' class="past"':''}><time class="cal" datetime="${raw(h.d)}"><span class="mo">${raw(fmon(dt))}</span><span class="dd">${raw(d)}</span></time><span class="hn"><b>${esc(h.n)}</b><small>${raw(fday(dt))}${tags}</small></span></li>`;
   }).join('');
   const where=code?(names[code]||c.name):c.name;
-  const head=code?f('2027 holidays for {site} ({where})',{site:s.short,where}):f('2027 holidays in {country}',{country:c.name});
+  const head=sec.head?f(sec.head,{country:c.name,site:s.short||''}):code?f('2027 holidays for {site} ({where})',{site:s.short,where}):f('2027 holidays in {country}',{country:c.name});
   const sum=code?f(sec.count||'{n} holidays.',{n:list.length}):'Which ones apply depends on the state you work in.';
   return `<h3>${esc(head)}</h3><p class="hsum">${esc(sum)}</p><ul class="hol">${rows}</ul>${sec.note?`<p class="tip">${esc(sec.note)}</p>`:''}${sec.link?links([sec.link]):''}`;
 }

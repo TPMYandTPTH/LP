@@ -2355,7 +2355,8 @@
         },
         "holidays": {
           "owner": "HR",
-          "intro": "By law, companies give at least 13 public holidays a year and announce their list in advance. Most follow the Bank of Thailand calendar below - your HR team confirms TP's list.",
+          "intro": "This is the Bank of Thailand's 2027 bank holiday list, not TP's own holiday calendar. By law, companies give at least 13 public holidays a year and choose which ones, so TP Thailand's days can differ. HR confirms TP's list when you join.",
+          "head": "2027 bank holidays in {country}",
           "note": "Source: Bank of Thailand holiday notification for 2027. The government can add special holidays during the year.",
           "link": {
             "t": "Bank of Thailand 2027 holiday notice (PDF)",

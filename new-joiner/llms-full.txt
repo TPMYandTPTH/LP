@@ -794,7 +794,7 @@ Your offer letter and benefits pack list the benefits for your role. Ask your re
 
 ## Public holidays 2027
 Checked 3 December 2026 by HR · Direct link: https://tpmyandtpth.github.io/LP/new-joiner/?c=TH#holidays
-By law, companies give at least 13 public holidays a year and announce their list in advance. Most follow the Bank of Thailand calendar below - your HR team confirms TP's list.
+This is the Bank of Thailand's 2027 bank holiday list, not TP's own holiday calendar. By law, companies give at least 13 public holidays a year and choose which ones, so TP Thailand's days can differ. HR confirms TP's list when you join.
 
 - Fri 1 Jan 2027: New Year's Day
 - Mon 22 Feb 2027: Makha Bucha Day (moved from Sunday 21 February)
