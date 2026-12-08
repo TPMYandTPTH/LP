@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TP New Joiner Guide",
-    "version": "1.6 (team review)",
+    "version": "1.7 (team review)",
     "lastChecked": "2026-12-03",
     "intranetUrl": "",
     "signoff": "TP Talent Acquisition",
@@ -934,91 +934,13 @@
           "intro": "Estimate what lands in your bank account each month, and know what the law guarantees you.",
           "blocks": [
             {
-              "cls": "wide",
-              "h": "Example monthly budgets",
-              "p": "Examples to help you plan - your costs depend on your area and lifestyle.",
-              "budgets": [
-                {
-                  "h": "Single, own room or studio",
-                  "items": [
-                    [
-                      "Rent",
-                      "RM1,600-2,000"
-                    ],
-                    [
-                      "Food",
-                      "RM1,000"
-                    ],
-                    [
-                      "Going out",
-                      "RM1,500"
-                    ],
-                    [
-                      "Utilities",
-                      "RM130"
-                    ],
-                    [
-                      "Wi-Fi",
-                      "RM100"
-                    ]
-                  ],
-                  "total": "RM4,330-4,730"
-                },
-                {
-                  "h": "Sharing a unit with 2 others",
-                  "items": [
-                    [
-                      "Rent, including utilities",
-                      "RM1,550"
-                    ],
-                    [
-                      "Food",
-                      "RM1,000"
-                    ],
-                    [
-                      "Going out",
-                      "RM1,000"
-                    ],
-                    [
-                      "Phone",
-                      "RM140"
-                    ]
-                  ],
-                  "total": "RM3,690"
-                },
-                {
-                  "h": "Family with one child",
-                  "items": [
-                    [
-                      "Rent",
-                      "RM2,200"
-                    ],
-                    [
-                      "Food",
-                      "RM1,500"
-                    ],
-                    [
-                      "School fees",
-                      "RM1,300"
-                    ],
-                    [
-                      "Utilities",
-                      "RM200-300"
-                    ],
-                    [
-                      "Wi-Fi",
-                      "RM100"
-                    ]
-                  ],
-                  "total": "RM5,300-5,400"
-                }
-              ],
-              "tip": "Your first month costs more - deposits and things for your home add up, so arrive with some extra."
-            },
-            {
               "h": "Tax basics",
               "p": "Tax is deducted from your salary every month (PCB), and you file a return once a year on MyTax.",
               "links": [
+                {
+                  "t": "Income tax rates (LHDN)",
+                  "u": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/income-declaration/tax-rate/"
+                },
                 {
                   "t": "Inland Revenue Board (LHDN)",
                   "u": "https://www.hasil.gov.my"
@@ -1026,6 +948,9 @@
               ],
               "go": [
                 "official"
+              ],
+              "list": [
+                "Allowances such as night shift and language allowances are usually taxed and count towards your contributions, so they change your deductions too"
               ]
             },
             {
@@ -1081,21 +1006,38 @@
           "steps": [
             {
               "h": "Accept your offer and send your documents",
-              "when": "Week 0",
-              "p": "After you accept, you'll get an email titled 'Welcome to the TP Family!'. Log in with its link and finish your Onboarding Tasks as soon as you can. Upload these documents there and email them to your recruiter too:",
+              "when": "Within 24 hours",
+              "p": "After you accept, you'll get an email titled 'Welcome to the TP Family!'. Finish your Onboarding Tasks there and email these documents to your recruiter within 24 hours. Late or unclear documents delay your Employment Pass:",
               "list": [
-                "Your whole passport as one colour PDF - every page, including the covers and blank pages, scanned as open spreads in order. It needs at least 18 months' validity and 6 blank pages",
-                "A passport photo as a .jpg file (not .jpeg) under 20KB: white background, dark clothes, facing forward, taken at a studio or photo booth - not a selfie",
-                "Your degree certificate and transcript in English, together in one PDF with the certificate first. Universities can take up to 2 weeks to issue them",
-                "An English CV: your name exactly as in your passport, newest job first, dates as DD/MM/YYYY, at least 3 duties per job, and an end date instead of 'Present'",
+                "Your whole passport as one colour PDF: every page in order, from the front cover to the back cover, including blank pages. It needs at least 14 months' validity and at least 12 blank pages",
+                "A new studio passport photo as a JPG file: white background, dark clothes covering your shoulders, facing the camera. Ask the studio for a 'Malaysia visa photo, 35 x 50 mm' and the digital file. No selfies, filters or edits",
+                "Your highest certificate and its transcript, in English, as two separate PDFs. Universities can take up to 2 weeks to issue them",
+                "An English CV with your name exactly as in your passport, your full home address, marital status, education and every job, newest first: company, job title, at least 3 duties, and start and end dates in full (for example 28 July 2022 - 28 August 2025, not 'Present'). Explain any career break in one line",
+                "Your last 3 months' payslips in one PDF, if you're working now",
                 "The 'MYS EP Processing (Onboarding)' form in your Onboarding Tasks"
               ],
-              "tip": "Missing or unclear documents are the most common cause of delays, and photos are the most common reason for resubmitting."
+              "tip": "Email only, not WhatsApp. Scan with a scanner app such as Adobe Scan or CamScanner, make one PDF per document under 10 MB, and name each file like YourName_Passport.pdf. Passport about to expire? Tell your recruiter before you renew it.",
+              "links": [
+                {
+                  "t": "Check your photo (official)",
+                  "u": "https://malaysiavisa.imi.gov.my/evisa/check-photo"
+                }
+              ]
+            },
+            {
+              "h": "Sign your employment contract online",
+              "when": "Week 1",
+              "p": "Once your documents are checked, you'll get an email with a link to sign your contract digitally. Read it and sign - it goes back to TP automatically. There's no need to print, scan or email it.",
+              "list": [
+                "First time logging in? Choose 'Reset your password' on the login page to set one",
+                "Check that your name matches your passport before you sign",
+                "You can skip the medical check-up section unless you're 40 or older"
+              ]
             },
             {
               "h": "TP applies for your Employment Pass",
               "when": "After you accept",
-              "p": "TP applies for your Employment Pass through MDEC (Malaysia Digital Economy Corporation). When it's approved, you get an MDEC Approval Letter - keep it safe, because you need its IMM reference number for your eVisa.",
+              "p": "TP applies for your Employment Pass through MDEC (Malaysia Digital Economy Corporation). Immigration decides the timing: approval usually takes 8-12 weeks. When it's approved, you get an MDEC Approval Letter - keep it safe, because you need its IMM reference number for your eVisa.",
               "tip": "Wait for your recruiter's go-ahead before you give notice at your current job.",
               "links": [
                 {
@@ -1104,6 +1046,8 @@
                 }
               ],
               "list": [
+                "TP pays your visa costs. Translating or certifying your own documents is at your cost",
+                "Reply quickly if TP asks for anything - every resubmission adds time",
                 "Don't travel abroad while your visa is in progress - TP books your flight once it's done",
                 "If you leave the country on your own, you may have to apply again, and the new visa fees and flights could be at your own cost",
                 "Planning a trip anyway? Talk to your recruiter first",
@@ -1124,7 +1068,7 @@
                 "Upload your passport photo page and, under documents, the MDEC Approval Letter PDF. For 'Address in Malaysia', use your home address or, if you don't have one yet, the office address on your offer letter",
                 "Check everything, pay, and download the receipt"
               ],
-              "tip": "Send the receipt to your recruiter - TP refunds the fee after you join. When your eVisa is approved, download the PDF and email it to TPMY.GlobalMobility@tp.com and your recruiter. Family members on a Dependent Pass need their own eVisas, sent the same way.",
+              "tip": "Send the receipt to your recruiter - TP refunds the fee after you join. When your eVisa is approved, download the PDF and email it to TPMY.GlobalMobility@tp.com and your recruiter, then be ready to fly within 7 working days. Family members on a Dependent Pass need their own eVisas, sent the same way.",
               "links": [
                 {
                   "t": "Malaysia eVisa (official)",
@@ -1176,10 +1120,12 @@
             {
               "h": "Get your flight and hotel, and fill in the MDAC",
               "when": "The week you fly",
-              "p": "TP books your flight and your first hotel and emails you the confirmations. Register the Malaysia Digital Arrival Card online in the 3 days before you land.",
+              "p": "TP books your flight and your first hotel, arranges a car to meet you at the airport, and emails you the details. Don't book a flight yourself. Register the Malaysia Digital Arrival Card online in the 3 days before you land.",
               "list": [
                 "Print and carry: your Immigration Contract and MDEC Approval Letter (both attached to the GMT team's email), your eVisa, the flight confirmation and the hotel booking",
-                "Your offer letter and other visa documents are worth bringing too"
+                "Your offer letter and other visa documents are worth bringing too",
+                "Your baggage allowance is the standard one on your ticket",
+                "TP doesn't cover moving pets - if you bring one, the arrangements and costs are yours"
               ],
               "links": [
                 {
@@ -1236,6 +1182,54 @@
                 "money"
               ]
             }
+          ],
+          "blocks": [
+            {
+              "h": "A typical timeline",
+              "list": [
+                "Today: send your documents",
+                "Week 1: sign your contract online",
+                "Weeks 1-3: TP applies for your Employment Pass",
+                "Weeks 3-8: Immigration reviews it",
+                "Weeks 8-11: apply for your eVisa, then fly within 7 working days of approval",
+                "Weeks 10-12: Day 1 and your pass endorsement"
+              ],
+              "tip": "Immigration decides the timing, so these weeks can move. Don't resign or book anything until your recruiter confirms."
+            },
+            {
+              "h": "Certificates not in English",
+              "p": "Have them translated into English by an official translator, then get the translation certified (stamped) by one of these:",
+              "list": [
+                "ITNM (Institut Terjemahan Negara Malaysia)",
+                "The Malaysian embassy in your country",
+                "Your country's embassy in Malaysia"
+              ],
+              "tip": "Scan the original first and the certified translation after it, in the same PDF. Translation takes time, so tell your recruiter today if you need one. The cost is yours."
+            },
+            {
+              "h": "Bringing your spouse or children",
+              "p": "They can come on a Dependant Pass. For each person, send:",
+              "list": [
+                "Their passport: every page, one PDF per person",
+                "A studio passport photo, with the same rules as yours",
+                "For your spouse: your marriage certificate, certified (stamped) by your country's embassy in Malaysia",
+                "For each child under 18: their birth certificate, certified the same way"
+              ],
+              "tip": "Not in English? Have it translated first, then certified."
+            },
+            {
+              "cls": "wide",
+              "h": "Already in Malaysia on another pass?",
+              "p": "Your recruiter confirms exactly what to send. On top of the documents above, people are usually asked for:",
+              "list": [
+                "On another company's Employment Pass: a release letter from that company and your latest tax e-Filing, then the cancellation of your current pass, the cancellation page in your passport and an LHDN tax clearance letter",
+                "On a Student Pass: a release letter from your university (or a completion letter if you don't have your certificate yet), then the cancellation page in your passport and your exit stamp",
+                "On a Dependant Pass: the cancellation of your current pass, the cancellation page in your passport and your exit stamp",
+                "On a tourist or visit visa: your exit stamp, after you leave Malaysia",
+                "Married to a Malaysian: the spouse visa form from your recruiter, your marriage certificate and your spouse's MyKad, front and back"
+              ],
+              "tip": "Send each of these as soon as you have it. Your pass then moves to TP and is endorsed in your passport."
+            }
           ]
         },
         "after": {
@@ -1245,10 +1239,10 @@
             {
               "h": "Opening your bank account",
               "expat": true,
-              "p": "Once you've started, HR gives you a bank letter. Take these three to a branch - without all of them, the bank may not open your account:",
+              "p": "Once your Employment Pass is endorsed, HR gives you an employment verification letter. Take these three to a branch - without all of them, the bank may not open your account:",
               "list": [
-                "Your passport, with plenty of validity left",
-                "The bank letter from TP, in your name",
+                "Your original passport, with your Employment Pass endorsed in it",
+                "The employment verification letter from TP, in your name",
                 "Your Employment Pass (PDF)"
               ],
               "tip": "Some branches also ask for proof of address, such as your tenancy agreement, or a first deposit. Some open the account the same day, others take a few working days. Afterwards, register for the bank's app for DuitNow transfers and QR payments."
@@ -1498,11 +1492,25 @@
           "ceiling": 6000
         },
         "notes": [
-          "Based on basic monthly salary only, for 12 months. Allowances, overtime, bonuses and any extra tax reliefs you claim change the result.",
+          "Based on basic monthly salary only, for 12 months. Night shift and language allowances, overtime, incentives, bonuses and any extra tax reliefs you claim change the result.",
           "Employee contributions at 2026 rates: EPF 11% for Malaysians or 2% for foreign employees, SOCSO 0.5%, LINDUNG 24 JAM 0.75% and EIS 0.2% (EIS doesn't apply to foreign employees). SOCSO, LINDUNG and EIS stop at RM6,000 of monthly wages.",
           "Malaysians and PRs are treated as tax residents. Tax residents get the personal relief, EPF relief (up to RM4,000) and SOCSO relief (up to RM350), plus the RM400 rebate if chargeable income is RM35,000 or less. Foreign employees who aren't tax residents yet pay a flat 30% with no reliefs.",
           "The 2027 option uses the Budget 2027 proposals: a RM12,000 personal relief and lower 18% and 24% bands. They only apply once Parliament passes them.",
           "Payroll uses official contribution tables and LHDN's monthly tax (PCB) formula, so your payslip can differ by a few ringgit."
+        ],
+        "refs": [
+          {
+            "t": "Income tax rates (LHDN)",
+            "u": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/income-declaration/tax-rate/"
+          },
+          {
+            "t": "EPF contributions (KWSP)",
+            "u": "https://www.kwsp.gov.my"
+          },
+          {
+            "t": "SOCSO and EIS contribution rates (PERKESO)",
+            "u": "https://www.perkeso.gov.my/en/contribution-rate/"
+          }
         ]
       },
       "holidayStates": {
@@ -1838,6 +1846,21 @@
           ]
         },
         {
+          "h": "What to bring to open a bank account",
+          "wide": true,
+          "expat": true,
+          "p": "You can open an account once your Employment Pass is endorsed in your passport. Take all of these to the branch:",
+          "list": [
+            "Your original passport, with your Employment Pass endorsed in it",
+            "An employment verification letter from TP, in your name - HR gives it to you after you start",
+            "Your Employment Pass (PDF)"
+          ],
+          "tip": "Some branches also ask for proof of address, such as your tenancy agreement, or a first deposit.",
+          "go": [
+            "after"
+          ]
+        },
+        {
           "h": "Sending money home",
           "p": "Compare fees and exchange rates before you send.",
           "items": [
@@ -1848,10 +1871,27 @@
             {
               "n": "Merchantrade",
               "u": "https://www.merchantrade.com"
+            },
+            {
+              "n": "Western Union",
+              "u": "https://www.westernunion.com/my/en/home.html",
+              "note": "Online or at an agent, for cash pickup or bank deposit"
+            },
+            {
+              "n": "MoneyGram",
+              "u": "https://www.moneygram.com",
+              "note": "Through agents, for cash pickup or bank deposit"
             }
           ]
         }
-      ]
+      ],
+      "fx": {
+        "code": "MYR",
+        "official": {
+          "t": "Bank Negara Malaysia exchange rates",
+          "u": "https://www.bnm.gov.my/exchange-rates"
+        }
+      }
     },
     "TH": {
       "name": "Thailand",
@@ -2216,12 +2256,19 @@
               "p": "Tax is withheld from your salary every month, and you file a return (PND 91) once a year by 31 March.",
               "links": [
                 {
+                  "t": "Personal income tax rates (Revenue Department)",
+                  "u": "https://www.rd.go.th/english/6045.0.html"
+                },
+                {
                   "t": "Revenue Department",
                   "u": "https://www.rd.go.th"
                 }
               ],
               "go": [
                 "official"
+              ],
+              "list": [
+                "Allowances such as night shift and language allowances are usually taxed and count towards your contributions, so they change your deductions too"
               ]
             },
             {
@@ -2489,10 +2536,20 @@
           ]
         ],
         "notes": [
-          "Based on basic monthly salary only, for 12 months. Allowances, overtime, bonuses and any extra allowances you claim change the result.",
+          "Based on basic monthly salary only, for 12 months. Night shift and language allowances, overtime, incentives, bonuses and any extra allowances you claim change the result.",
           "Social security is 5% of salary, counted on up to 17,500 THB a month, so at most 875 THB.",
           "Tax deducts the employment expense allowance (50% of salary, up to 100,000 THB a year), the 60,000 THB personal allowance and your social security contributions, then applies the 0-35% bands.",
           "Monthly withholding is estimated as the year's tax divided by 12. Your payslip can differ slightly."
+        ],
+        "refs": [
+          {
+            "t": "Personal income tax rates (Revenue Department)",
+            "u": "https://www.rd.go.th/english/6045.0.html"
+          },
+          {
+            "t": "Social security contributions (SSO)",
+            "u": "https://www.sso.go.th"
+          }
         ]
       },
       "holidayStates": {
@@ -2705,10 +2762,27 @@
             {
               "n": "Wise",
               "u": "https://wise.com"
+            },
+            {
+              "n": "Western Union",
+              "u": "https://www.westernunion.com/th/en/home.html",
+              "note": "Online or at an agent, for cash pickup or bank deposit"
+            },
+            {
+              "n": "MoneyGram",
+              "u": "https://www.moneygram.com",
+              "note": "Through agents, for cash pickup or bank deposit"
             }
           ]
         }
-      ]
+      ],
+      "fx": {
+        "code": "THB",
+        "official": {
+          "t": "Bank of Thailand exchange rates",
+          "u": "https://www.bot.or.th/en/statistics/exchange-rate.html"
+        }
+      }
     }
   }
 }

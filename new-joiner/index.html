@@ -382,6 +382,28 @@ mark{background:color-mix(in srgb,#00AF9B 30%,transparent);color:inherit;border-
 .ef .row{display:flex;flex-wrap:wrap;gap:8px}
 .ef input{font:inherit;font-size:16px;min-height:46px;padding:8px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 220px}
 .eo{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.eo .emap{flex-basis:100%;height:clamp(260px,38vw,380px);border-radius:16px;border:1px solid var(--line)}
+.pwarn{margin:0 0 20px;padding:14px 18px 6px;border-radius:16px;border:1.5px solid color-mix(in srgb,#FF5C00 45%,var(--line));background:color-mix(in srgb,#FF5C00 7%,var(--paper))}
+.pwarn p{margin:0 0 6px}
+.pwarn ul{margin:2px 0 10px;padding-left:20px}
+.pwarn .lk{margin-bottom:8px}
+.pwh{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700}
+.pwh::before{content:'!';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#FF5C00;color:#fff;font-size:15px;font-weight:700}
+.fxr{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px}
+.fx .fld{display:flex;flex-direction:column;gap:6px;flex:1 1 200px;min-width:0}
+.fx .fxa{flex:0 1 150px}
+.fx .fld span{font-size:14px;font-weight:700;color:var(--mut)}
+.fx .fld input,.fx .fld select{box-sizing:border-box;width:100%;height:46px;min-height:46px;margin:0;padding:0 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:16px}
+.fx input:focus,.fx select:focus{outline:none;border-color:#00AF9B;box-shadow:0 0 0 3px color-mix(in srgb,#00AF9B 22%,transparent)}
+.fxs{flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.fxs:hover{border-color:#00AF9B}
+.fxs svg{width:20px;height:20px}
+.fxo{margin-top:16px}
+.fxbig{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.fxbig span{font-size:17px;color:var(--mut)}
+.fxbig b{font-size:clamp(26px,3.4vw,34px);line-height:1.1}
+.fxrate{margin:0 0 10px;font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.fx .fld,.fx .fxa{flex-basis:100%}.fxs{margin:0 auto}}
 .eo:empty{display:none}
 .faq{padding-top:6px;padding-bottom:6px}
 .faq details{border-bottom:1px solid var(--line)}.faq details:last-child{border-bottom:0}
@@ -683,7 +705,7 @@ const tile=it=>{
 };
 const tiles=items=>items&&items.length?`<div class="prov">${items.map(tile).join('')}</div>`:'';
 function provCards(){
-  return (C().providers||[]).map(g=>({cls:g.wide?'wide':'',h:g.h,p:g.p,tiles:g.items,go:g.go}));
+  return (C().providers||[]).filter(ok).map(g=>({cls:g.wide?'wide':'',h:g.h,p:g.p,list:g.list,tip:g.tip,tiles:g.items,go:g.go}));
 }
 // Screenshot strip: numbered, scrolls sideways, opens full size
 function shots(list){
@@ -898,7 +920,7 @@ document.addEventListener('keydown',e=>{
 
 function extra(id){
   const c=C(),s=S(),out=[];
-  if(id==='arrive')out.push({h:f('Good to know about {country}',{country:c.name}),facts:c.facts});
+  if(id==='arrive'){out.push({h:f('Good to know about {country}',{country:c.name}),facts:c.facts});if(c.fx)out.push({cls:'wide',h:'Currency converter',p:f('Check what your money is worth in {country}.',{country:c.name}),html:fxHTML()})}
   if(id==='move'){
     const all=(c.sections.move||{}).steps||[];
     const steps=all.map(sp=>`<li${isDone(sp.h)?' class="isdone"':''}${ci(sp)}><h3>${esc(sp.h)}</h3>${sp.when?`<span class="when">${esc(sp.when)}</span>`:''}${sp.p?`<p${sp.warn?' class="alert"':''}>${esc(sp.p)}</p>`:''}`+
@@ -908,7 +930,7 @@ function extra(id){
   }
   if(id==='embassy'){
     out.push({cls:'wide',h:'Find your embassy',p:f('Type your nationality to open its embassy in {city} on Google Maps.',{city:c.embassy.city}),
-      html:`<form id="ef" class="ef" autocomplete="off"><label for="nat">${esc('Your nationality')}</label><div class="row"><input id="nat" list="natl" placeholder="${esc('For example, Japan')}"><button class="chip" type="submit">${esc('Find')}</button></div><datalist id="natl">${D.meta.nationalities.map(n=>`<option value="${esc(n)}">`).join('')}</datalist></form><p id="eo" class="eo" aria-live="polite"></p>`});
+      html:`<form id="ef" class="ef" autocomplete="off"><label for="nat">${esc('Your nationality')}</label><div class="row"><input id="nat" list="natl" placeholder="${esc('For example, Japan')}"><button class="chip" type="submit">${esc('Find')}</button></div><datalist id="natl">${D.meta.nationalities.map(n=>`<option value="${esc(n)}">`).join('')}</datalist></form><div id="eo" class="eo" aria-live="polite"></div>`});
     out.push({h:'Every embassy, officially listed',p:c.embassy.note,links:[c.embassy.directory]});
     out.push({h:'Worth doing early',list:['Save your embassy address, phone number and emergency line on your phone','Register with your embassy if your country offers it','Keep scans of your passport, pass and approval letters in a secure cloud folder']});
   }
@@ -969,6 +991,45 @@ function calcTH(P,g){
   const annualTax=bandsTax(ni,P.bands),tax=annualTax/12;
   return {rows:[['Social security',ssf],['Income tax (monthly estimate)',tax]],contrib:ssf,tax,annualTax,net:g-ssf-tax};
 }
+// Currency converter: today's rates from Exchange Rate API (open access, no key), kept for 12 hours
+const FXC=['USD','EUR','GBP','AUD','NZD','CAD','CHF','CNY','HKD','TWD','JPY','KRW','SGD','MYR','THB','IDR','PHP','VND','MMK','KHR','LAK','BND','INR','PKR','BDT','LKR','NPR','AED','SAR','EGP','TRY','ZAR','NGN','KES','BRL','MXN','SEK','NOK','DKK','PLN'];
+const HOMECUR={en:'USD',ja:'JPY',ko:'KRW',zh:'CNY','zh-hant':'TWD',th:'THB'};
+const FXAMT={JPY:10000,KRW:100000,TWD:1000,CNY:500,HKD:1000,THB:1000,INR:10000,IDR:1000000,PHP:5000,VND:2000000};
+let FXR=null,fxP=null,fxUsed=false;
+function fxLoad(){
+  if(FXR)return Promise.resolve(FXR);
+  try{const k=JSON.parse(localStorage.getItem('tpfx')||'null');if(k&&k.rates&&Date.now()-k.at<12*36e5){FXR=k;return Promise.resolve(k)}}catch(e){}
+  if(!fxP)fxP=fetch('https://open.er-api.com/v6/latest/USD').then(r=>{if(!r.ok)throw new Error('fx');return r.json()}).then(j=>{
+    if(j.result!=='success'||!j.rates)throw new Error('fx');
+    FXR={rates:j.rates,t:(j.time_last_update_unix||0)*1000||Date.now(),at:Date.now()};
+    try{localStorage.setItem('tpfx',JSON.stringify(FXR))}catch(e){}
+    return FXR;
+  }).catch(e=>{fxP=null;throw e});
+  return fxP;
+}
+function fxHTML(){
+  const to=C().fx.code,sv=st.fx||{};
+  let from=sv.from||HOMECUR[LANG]||'USD';if(from===to)from=to==='USD'?'EUR':'USD';
+  let dn=null;try{dn=new Intl.DisplayNames([LG().locale||'en'],{type:'currency'})}catch(e){}
+  const opt=sel=>FXC.map(k=>{let nm='';try{nm=dn?dn.of(k):''}catch(e){}return `<option value="${k}"${k===sel?' selected':''}>${k}${nm&&nm!==k?' - '+raw(nm):''}</option>`}).join('');
+  const SW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4L3.5 7.5 7 11M3.5 7.5H18M17 13l3.5 3.5L17 20M20.5 16.5H6"/></svg>';
+  return `<form class="fx" id="fxf" autocomplete="off"><div class="fxr"><label class="fld fxa"><span>${esc('Amount')}</span><input id="fxa" type="number" inputmode="decimal" min="0" step="any" value="${raw(sv.a??(FXAMT[from]||100))}"></label><label class="fld"><span>${esc('From')}</span><select id="fx1">${opt(from)}</select></label><button type="button" class="fxs" id="fxsw" title="${esc('Swap currencies')}" aria-label="${esc('Swap currencies')}">${SW}</button><label class="fld"><span>${esc('To')}</span><select id="fx2">${opt(to)}</select></label></div><div class="fxo" id="fxo" aria-live="polite"><p class="note">${esc("Loading today's rates...")}</p></div></form>`;
+}
+function fxRun(){
+  const o=$('#fxo');if(!o)return;
+  const a=Math.max(0,parseFloat($('#fxa').value)||0),f1=$('#fx1').value,t1=$('#fx2').value,off=C().fx.official;
+  st.fx={a,from:f1};save();
+  const loc=LG().locale||'en';
+  const fm=(n,cur)=>{try{return cur==='MYR'||cur==='THB'?new Intl.NumberFormat(loc,{style:'currency',currency:cur,currencyDisplay:'narrowSymbol',maximumFractionDigits:2}).format(n):new Intl.NumberFormat(loc,{maximumFractionDigits:2}).format(n)+' '+cur}catch(e){return n.toFixed(2)+' '+cur}};
+  const rt=n=>new Intl.NumberFormat(loc,{maximumSignificantDigits:5}).format(n);
+  fxLoad().then(R=>{
+    if(!o.isConnected)return;
+    const r=R.rates[t1]/R.rates[f1];if(!isFinite(r))throw new Error('fx');
+    const dt=new Date(R.t).toLocaleDateString(loc,{day:'numeric',month:'long',year:'numeric'});
+    o.innerHTML=`<p class="fxbig"><span>${raw(fm(a,f1))} =</span><b>${raw(fm(a*r,t1))}</b></p><p class="fxrate">1 ${f1} = ${raw(rt(r))} ${t1}<br>1 ${t1} = ${raw(rt(1/r))} ${f1}</p><p class="note">${esc(f('Rates from {date}. Banks and money transfer services use their own rates and fees, so treat this as a guide.',{date:dt}))}</p><p class="lk">${ext(off.u,off.t)}<a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">${esc('Rates by Exchange Rate API')}</a></p>`;
+  }).catch(()=>{if(o.isConnected)o.innerHTML=`<p class="note">${esc("Couldn't load today's rates. Check the official rates instead:")}</p><p class="lk">${ext(off.u,off.t)}</p>`});
+}
+
 function payForm(){
   const P=C().pay,ps=(st.pay&&st.pay[st.c])||{};
   const sal=ps.sal??P.example,foreign=ps.foreign??st.expat,res=ps.res??true,yr=ps.yr||(P.years?P.years[0].id:'');
@@ -978,6 +1039,8 @@ function payForm(){
       `<label class="ck" id="presw"${foreign?'':' hidden'}><input type="checkbox" id="pres"${res?' checked':''}><span>${esc(P.residentLabel)}</span></label>`+
       `<div class="fld"><label for="pyr">${esc('Tax year')}</label><select id="pyr">${P.years.map(y=>`<option value="${raw(y.id)}"${y.id===yr?' selected':''}>${esc(y.label)}</option>`).join('')}</select></div>`;
   }
+  const warn=`<div class="pwarn" role="note"><p class="pwh">${esc('An estimate, not your payslip')}</p><p>${esc('Your real take-home can be higher or lower. This estimate leaves out:')}</p><ul><li>${esc('Night shift allowance')}</li><li>${esc('Language allowance')}</li><li>${esc('Overtime, incentives and bonuses')}</li><li>${esc('Tax reliefs or allowances you claim yourself')}</li></ul><p>${esc('Your offer letter and payslip are what count. Official rates:')}</p>${links(P.refs)}</div>`;
+  h=warn+h;
   return h+`<p class="note">${esc('Enter your own salary - the starting figure is only an example.')}</p></form><div class="po" id="po" aria-live="polite"></div></div><details class="as"><summary>${esc('How this estimate works')}</summary><ul>${P.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details>`;
 }
 function payRun(){
@@ -999,7 +1062,8 @@ function payRun(){
     `<div class="bar" role="img" aria-label="${esc(f('Take-home {a}%, contributions {b}%, income tax {c}% of salary',{a:pct(R.net),b:pct(R.contrib),c:pct(R.tax)}))}"><span class="b1" style="width:${pct(R.net)}%"></span><span class="b2" style="width:${pct(R.contrib)}%"></span><span class="b3" style="width:${pct(R.tax)}%"></span></div>`+
     `<div class="key"><span><i class="b1"></i>${esc('Take-home')}</span><span><i class="b2"></i>${esc('Contributions')}</span><span><i class="b3"></i>${esc('Income tax')}</span></div>`+
     `<table class="br"><tbody><tr><td>${esc('Basic salary')}</td><td class="n">${raw(fx(g))}</td></tr>${R.rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">- ${raw(fx(v))}</td></tr>`).join('')}<tr class="tot"><td>${esc('Take-home')}</td><td class="n">${raw(fx(R.net))}</td></tr></tbody></table>`+
-    `<p class="tip">${esc(f('Income tax for the year: about {cur} {amt} ({pct}% of salary). This is an estimate, not tax advice.',{cur:P.currency,amt:f0(R.annualTax),pct:(R.annualTax/(g*12)*100).toFixed(1)}))}</p>`;
+    `<p class="tip">${esc(f('Income tax for the year: about {cur} {amt} ({pct}% of salary). This is an estimate, not tax advice.',{cur:P.currency,amt:f0(R.annualTax),pct:(R.annualTax/(g*12)*100).toFixed(1)}))}</p>`+
+    `<p class="note">${esc('Not included: night shift and language allowances, overtime and bonuses.')}</p>`;
 }
 function holidaysHTML(){
   const c=C(),s=S(),sec=c.sections.holidays||{},names=c.holidayStates||{},code=s.state;
@@ -1038,6 +1102,7 @@ function sections(){
   }).join('');
   IDX=null;
   payRun();
+  fxRun();
   logoFallback();
   stepProg();
   watchNav();
@@ -1215,6 +1280,7 @@ document.addEventListener('click',e=>{
     try{navigator.clipboard.writeText(u).then(()=>toast(T('Link copied')),()=>toast(T('Copy failed')))}catch(err){toast(T('Copy failed'))}
     track('copy_section_link',{section:dl.dataset.link});return;
   }
+  if(e.target.closest('#fxsw')){const a=$('#fx1'),b=$('#fx2'),v=a.value;a.value=b.value;b.value=v;fxRun();return}
   if(e.target.closest('[data-setup]')){openSetup(1);return}
   const sl=e.target.closest('[data-slang]');
   if(sl){const code=sl.dataset.slang;(code===LANG?Promise.resolve():setLang(code,true)).then(()=>stepTo(2));return}
@@ -1248,6 +1314,7 @@ document.addEventListener('click',e=>{
 // The G Tower "find us" video
 document.addEventListener('play',e=>{if(e.target&&e.target.tagName==='VIDEO')track('video_play',{office:st.site})},true);
 $('#lang').addEventListener('change',e=>{if(D)setLang(e.target.value,true)});
+['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#fxf')){fxRun();if(!fxUsed){fxUsed=true;track('fx_convert',{from:$('#fx1').value,to:$('#fx2').value})}}}));
 ['input','change'].forEach(t=>document.addEventListener(t,e=>{if(D&&e.target.closest&&e.target.closest('#pf')){payRun();if(!payUsed){payUsed=true;track('pay_estimator_use',{country:st.c})}}}));
 // Scroll: solid app bar, reading progress, back-to-top, and the dock label at the top of the page
 {
@@ -1275,7 +1342,8 @@ document.addEventListener('submit',e=>{
   const n=D.meta.nationalities.find(x=>x.toLowerCase()===lc||T(x).toLowerCase()===lc)||typed;
   if(n.toLowerCase()===c.name.toLowerCase()||n.toLowerCase()===String(c.people).toLowerCase()){o.textContent=T("You're a citizen here, so you won't need an embassy.");return}
   const nm=(c.embassy.special&&c.embassy.special[n])||('Embassy of '+n);
-  o.innerHTML=ext(maps(nm+', '+c.embassy.city),f('{place} on Google Maps',{place:nm+', '+c.embassy.city}),'chip')+(n==='Hong Kong'?`<span class="note">${esc('Hong Kong passport holders get consular help from the Chinese embassy.')}</span>`:'');
+  const q=nm+', '+c.embassy.city;
+  o.innerHTML=`<iframe class="mapf emap" title="${esc(f('Map of {site}',{site:q}))}" src="https://www.google.com/maps?q=${encodeURIComponent(q)}&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`+ext(maps(q),f('{place} on Google Maps',{place:q}),'chip')+(n==='Hong Kong'?`<span class="note">${esc('Hong Kong passport holders get consular help from the Chinese embassy.')}</span>`:'');
   track('embassy_search',{country:st.c});
 });
 
