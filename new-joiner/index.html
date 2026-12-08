@@ -445,7 +445,19 @@ fieldset.fld{border:0;padding:0;margin:0;min-width:0}
 .po .note{color:#D4D0E4}
 .bar{display:flex;height:14px;border-radius:999px;overflow:hidden;background:rgba(255,255,255,.14);margin:18px 0 8px}
 .bar span{display:block;height:100%}
-.b1{background:var(--teal)}.b2{background:#9aa2c0}.b3{background:#F5D200}
+.bar span+span{box-shadow:-1px 0 0 rgba(22,18,44,.55)}
+.bar span{min-width:3px}
+.br .dl,.br .dx{display:inline-flex;align-items:center;gap:10px}
+.br i{flex:none;width:11px;height:11px;border-radius:50%}
+.dx{all:unset;box-sizing:border-box;cursor:pointer;min-height:32px;border-radius:8px;padding:2px 6px 2px 0;color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:4px}
+.dx:hover{text-decoration-color:#fff}
+.dx:focus-visible{outline:2px solid #7fe8da;outline-offset:2px}
+.dx span{flex:0 1 auto;min-width:0}
+.dx .cv{display:inline-block;vertical-align:-3px;width:16px;height:16px;opacity:.75;transition:transform .2s}
+.dx[aria-expanded=true] .cv{transform:rotate(180deg)}
+.dxr td{padding:2px 0 12px 21px!important;color:#D4D0E4;font-size:14px;line-height:1.55}
+.dxr p{margin:0 0 6px}
+.dxr .lk a{color:#7fe8da}
 .key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:#D4D0E4}
 .key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
 .br{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
@@ -1043,6 +1055,11 @@ function payForm(){
   h=warn+h;
   return h+`<p class="note">${esc('Enter your own salary - the starting figure is only an example.')}</p></form><div class="po" id="po" aria-live="polite"></div></div><details class="as"><summary>${esc('How this estimate works')}</summary><ul>${P.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></details>`;
 }
+// One colour per part of your pay; tap a deduction to see what it is
+const TAKE='#00AF9B';
+const PCOL={'EPF (retirement savings)':'#0087FF','SOCSO':'#8F51FF','LINDUNG 24 JAM (SOCSO)':'#FF5C00','EIS (employment insurance)':'#F5D200','Social security':'#8F51FF','Income tax (monthly estimate)':'#E04C5C','Income tax at the 30% non-resident rate':'#E04C5C'};
+const CHEV='<svg class="cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+const dxOpen=new Set();
 function payRun(){
   const P=C().pay,po=$('#po');if(!P||!po)return;
   const g=Math.max(0,parseFloat($('#sal').value)||0),cur=raw(P.currency);
@@ -1058,10 +1075,12 @@ function payRun(){
   st.pay=st.pay||{};st.pay[st.c]=saved;save();
   if(!g){po.innerHTML=`<p class="note">${esc('Enter a monthly salary to see your estimate.')}</p>`;return}
   const pct=v=>Math.min(100,Math.max(0,v/g*100)).toFixed(2);
+  const segs=[['Take-home',R.net,TAKE]].concat(R.rows.map(([k,v])=>[k,v,PCOL[k]||'#C2C7CD']));
   po.innerHTML=`<span class="lbl">${esc('Estimated take-home')}</span><b class="big">${cur} ${raw(f0(R.net))}</b><span class="lbl">${esc('a month')}</span>`+
-    `<div class="bar" role="img" aria-label="${esc(f('Take-home {a}%, contributions {b}%, income tax {c}% of salary',{a:pct(R.net),b:pct(R.contrib),c:pct(R.tax)}))}"><span class="b1" style="width:${pct(R.net)}%"></span><span class="b2" style="width:${pct(R.contrib)}%"></span><span class="b3" style="width:${pct(R.tax)}%"></span></div>`+
-    `<div class="key"><span><i class="b1"></i>${esc('Take-home')}</span><span><i class="b2"></i>${esc('Contributions')}</span><span><i class="b3"></i>${esc('Income tax')}</span></div>`+
-    `<table class="br"><tbody><tr><td>${esc('Basic salary')}</td><td class="n">${raw(fx(g))}</td></tr>${R.rows.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="n">- ${raw(fx(v))}</td></tr>`).join('')}<tr class="tot"><td>${esc('Take-home')}</td><td class="n">${raw(fx(R.net))}</td></tr></tbody></table>`+
+    `<div class="bar" role="img" aria-label="${esc(segs.map(([k,v])=>T(k)+' '+pct(v)+'%').join(', '))}">${segs.filter(x=>x[1]>0).map(([k,v,c])=>`<span style="width:${pct(v)}%;background:${c}" title="${esc(k)}"></span>`).join('')}</div>`+
+    `<table class="br"><tbody><tr><td>${esc('Basic salary')}</td><td class="n">${raw(fx(g))}</td></tr>${R.rows.map(([k,v],i)=>{const ex=(P.explain||{})[k],c=PCOL[k]||'#C2C7CD',op=dxOpen.has(k);
+      return `<tr><td>${ex?`<button type="button" class="dx" data-dx="${raw(k)}" aria-expanded="${op}" aria-controls="dx${i}"><i style="background:${c}"></i><span>${esc(k)}&nbsp;${CHEV}</span></button>`:`<span class="dl"><i style="background:${c}"></i>${esc(k)}</span>`}</td><td class="n">- ${raw(fx(v))}</td></tr>`+
+        (ex?`<tr class="dxr" id="dx${i}"${op?'':' hidden'}><td colspan="2"><p>${esc(ex.t)}</p>${ex.l?`<p class="lk">${ext(ex.l.u,ex.l.t)}</p>`:''}</td></tr>`:'')}).join('')}<tr class="tot"><td><span class="dl"><i style="background:${TAKE}"></i>${esc('Take-home')}</span></td><td class="n">${raw(fx(R.net))}</td></tr></tbody></table>`+
     `<p class="tip">${esc(f('Income tax for the year: about {cur} {amt} ({pct}% of salary). This is an estimate, not tax advice.',{cur:P.currency,amt:f0(R.annualTax),pct:(R.annualTax/(g*12)*100).toFixed(1)}))}</p>`+
     `<p class="note">${esc('Not included: night shift and language allowances, overtime and bonuses.')}</p>`;
 }
@@ -1280,6 +1299,10 @@ document.addEventListener('click',e=>{
     try{navigator.clipboard.writeText(u).then(()=>toast(T('Link copied')),()=>toast(T('Copy failed')))}catch(err){toast(T('Copy failed'))}
     track('copy_section_link',{section:dl.dataset.link});return;
   }
+  const dx=e.target.closest('[data-dx]');
+  if(dx){const k=dx.dataset.dx,on=!dxOpen.has(k),row=document.getElementById(dx.getAttribute('aria-controls'));
+    if(on)dxOpen.add(k);else dxOpen.delete(k);
+    dx.setAttribute('aria-expanded',String(on));if(row)row.hidden=!on;if(on)track('pay_explain',{item:k});return}
   if(e.target.closest('#fxsw')){const a=$('#fx1'),b=$('#fx2'),v=a.value;a.value=b.value;b.value=v;fxRun();return}
   if(e.target.closest('[data-setup]')){openSetup(1);return}
   const sl=e.target.closest('[data-slang]');

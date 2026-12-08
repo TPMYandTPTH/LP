@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TP New Joiner Guide",
-    "version": "1.7 (team review)",
+    "version": "1.8 (team review)",
     "lastChecked": "2026-12-03",
     "intranetUrl": "",
     "signoff": "TP Talent Acquisition",
@@ -1511,7 +1511,51 @@
             "t": "SOCSO and EIS contribution rates (PERKESO)",
             "u": "https://www.perkeso.gov.my/en/contribution-rate/"
           }
-        ]
+        ],
+        "explain": {
+          "EPF (retirement savings)": {
+            "t": "The Employees Provident Fund (KWSP) is Malaysia's retirement savings scheme. This amount goes into your own EPF account, and TP adds its share on top. Foreign employees pay 2% and TP adds 2%. Malaysians usually pay 11%, and the law requires TP to add 12-13%.",
+            "l": {
+              "t": "EPF contributions (KWSP)",
+              "u": "https://www.kwsp.gov.my"
+            }
+          },
+          "SOCSO": {
+            "t": "SOCSO (PERKESO) is social security for employees. If you're injured at work or on the way to or from work, or can no longer work because of a disability, it pays for medical care and gives you cash benefits. You pay about 0.5% of your wages and TP pays about 1.75%, counted on up to RM6,000 a month.",
+            "l": {
+              "t": "SOCSO and EIS contribution rates (PERKESO)",
+              "u": "https://www.perkeso.gov.my/en/contribution-rate/"
+            }
+          },
+          "LINDUNG 24 JAM (SOCSO)": {
+            "t": "LINDUNG 24 JAM is SOCSO's cover for accidents outside working hours - at home, on holiday or anywhere else. It started on 1 June 2026 and is paid together with your SOCSO contribution.",
+            "l": {
+              "t": "SOCSO and EIS contribution rates (PERKESO)",
+              "u": "https://www.perkeso.gov.my/en/contribution-rate/"
+            }
+          },
+          "EIS (employment insurance)": {
+            "t": "The Employment Insurance System, also run by PERKESO, supports you if you lose your job: cash for a few months, plus help with training and finding new work. You and TP each pay 0.2%. Foreign employees don't pay it.",
+            "l": {
+              "t": "SOCSO and EIS contribution rates (PERKESO)",
+              "u": "https://www.perkeso.gov.my/en/contribution-rate/"
+            }
+          },
+          "Income tax (monthly estimate)": {
+            "t": "This is your monthly tax deduction (PCB). TP takes it from your salary and pays it to LHDN for you. Each year you file a return on MyTax, and any difference is settled then.",
+            "l": {
+              "t": "Income tax rates (LHDN)",
+              "u": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/income-declaration/tax-rate/"
+            }
+          },
+          "Income tax at the 30% non-resident rate": {
+            "t": "Until you're known to be a tax resident (182 days or more in Malaysia in a calendar year), tax is deducted at a flat 30% with no reliefs. After that, the normal rates and reliefs apply - see 'Why your first payslips may look smaller'.",
+            "l": {
+              "t": "Income tax rates (LHDN)",
+              "u": "https://www.hasil.gov.my/en/individual/introduction-individual-income-tax/income-declaration/tax-rate/"
+            }
+          }
+        }
       },
       "holidayStates": {
         "KL": "Kuala Lumpur",
@@ -2550,7 +2594,23 @@
             "t": "Social security contributions (SSO)",
             "u": "https://www.sso.go.th"
           }
-        ]
+        ],
+        "explain": {
+          "Social security": {
+            "t": "Thailand's Social Security Fund (Section 33) gives you free treatment at your registered hospital, plus sick pay, maternity, disability, unemployment and old-age benefits. You pay 5% of your salary, counted on up to 17,500 THB a month (at most 875 THB), and TP pays the same.",
+            "l": {
+              "t": "Social security contributions (SSO)",
+              "u": "https://www.sso.go.th"
+            }
+          },
+          "Income tax (monthly estimate)": {
+            "t": "TP withholds income tax from your salary every month and pays it to the Revenue Department for you. You file your yearly return (PND 91) by 31 March, and any difference is settled then.",
+            "l": {
+              "t": "Personal income tax rates (Revenue Department)",
+              "u": "https://www.rd.go.th/english/6045.0.html"
+            }
+          }
+        }
       },
       "holidayStates": {
         "TH": "Thailand"
