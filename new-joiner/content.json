@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "TP New Joiner Guide",
-    "version": "1.8 (team review)",
+    "version": "1.9 (team review)",
     "lastChecked": "2026-12-03",
     "intranetUrl": "",
     "signoff": "TP Talent Acquisition",
@@ -376,6 +376,7 @@
           "v": "Malay is official; English is widely used at work and in cities"
         }
       ],
+      "tz": "Asia/Kuala_Lumpur",
       "embassy": {
         "city": "Kuala Lumpur",
         "note": "Most embassies and high commissions are in Kuala Lumpur, several close to Jalan Ampang and Jalan Tun Razak. Some countries also have consulates in Penang or Johor Bahru.",
@@ -1980,6 +1981,7 @@
           "v": "Thai; English is common in offices and central Bangkok"
         }
       ],
+      "tz": "Asia/Bangkok",
       "embassy": {
         "city": "Bangkok",
         "note": "Embassies are in Bangkok. Some countries also have consulates in Chiang Mai, Phuket or other cities.",

@@ -369,6 +369,14 @@ mark{background:color-mix(in srgb,#00AF9B 30%,transparent);color:inherit;border-
 .tip{font-size:15px;color:var(--mut);border-top:1px solid var(--line);padding-top:10px}
 .facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 18px;margin:0}
 .facts dt{color:var(--mut)}.facts dd{margin:0}
+.facts .now{grid-column:1/-1;margin:-2px 0 4px;padding:9px 12px;border-radius:12px;background:color-mix(in srgb,#00AF9B 10%,transparent);line-height:1.35}
+.facts .now:empty{display:none}
+.now b{display:flex;align-items:center;gap:8px;font-weight:700}
+.now b::before{content:'';width:8px;height:8px;border-radius:50%;background:#00AF9B;flex:none}
+.now small{display:block;font-size:14px;color:var(--mut);padding-left:16px}
+@media(min-width:1000px){.grid.trio{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.trio>.card{container-type:inline-size}
+@container (max-width:330px){.facts{grid-template-columns:minmax(0,1fr);gap:0}.facts dt{margin-top:12px}.facts dt:first-child{margin-top:0}.facts dd{padding-left:28px}.facts dd.now{padding-left:12px;margin:10px 0 0}}
 .addr{background:linear-gradient(150deg,#4B4C6A,#3E2666);color:#fff;border:0}
 .addr h3{color:#fff}.addr .ad{font-size:20px;line-height:1.35}
 .addr .acts{display:flex;flex-wrap:wrap;gap:10px}
@@ -757,7 +765,7 @@ const enOf=b=>[b.h,b.p,b.when,...(b.list||[]),...(b.facts||[]).map(x=>x.k+' '+x.
 const ci=b=>LANG==='en'?'':` data-ci="${CEN.push(enOf(b))-1}"`;
 function card(b){
   return `<article class="card${b.cls?' '+b.cls:''}${b.img?' hasfig':''}"${ci(b)}>${figure(b.img)}${b.h?`<h3>${esc(b.h)}</h3>`:''}${b.p?`<p>${esc(b.p)}</p>`:''}`+
-    (b.facts?`<dl class="facts">${b.facts.map(x=>`<dt>${ficon(x.k)}${esc(x.k)}</dt><dd>${esc(x.v)}</dd>`).join('')}</dl>`:'')+
+    (b.facts?`<dl class="facts">${b.facts.map(x=>`<dt>${ficon(x.k)}${esc(x.k)}</dt><dd>${esc(x.v)}</dd>${x.tz?`<dd class="now" data-tz="${raw(x.tz)}" aria-live="off"></dd>`:''}`).join('')}</dl>`:'')+
     (b.list&&b.list.length?`<ul>${b.list.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:'')+
     (b.budgets?budgets(b.budgets):'')+tiles(b.tiles)+(b.shots?shots(b.shots):'')+
     links(b.links)+(b.tip?`<p class="tip">${esc(b.tip)}</p>`:'')+(b.html||'')+
@@ -932,7 +940,7 @@ document.addEventListener('keydown',e=>{
 
 function extra(id){
   const c=C(),s=S(),out=[];
-  if(id==='arrive'){out.push({h:f('Good to know about {country}',{country:c.name}),facts:c.facts});if(c.fx)out.push({cls:'wide',h:'Currency converter',p:f('Check what your money is worth in {country}.',{country:c.name}),html:fxHTML()})}
+  if(id==='arrive')out.push({h:f('Good to know about {country}',{country:c.name}),facts:(c.facts||[]).map(x=>x.k==='Time zone'&&c.tz?{...x,tz:c.tz}:x)});
   if(id==='move'){
     const all=(c.sections.move||{}).steps||[];
     const steps=all.map(sp=>`<li${isDone(sp.h)?' class="isdone"':''}${ci(sp)}><h3>${esc(sp.h)}</h3>${sp.when?`<span class="when">${esc(sp.when)}</span>`:''}${sp.p?`<p${sp.warn?' class="alert"':''}>${esc(sp.p)}</p>`:''}`+
@@ -1008,6 +1016,25 @@ const FXC=['USD','EUR','GBP','AUD','NZD','CAD','CHF','CNY','HKD','TWD','JPY','KR
 const HOMECUR={en:'USD',ja:'JPY',ko:'KRW',zh:'CNY','zh-hant':'TWD',th:'THB'};
 const FXAMT={JPY:10000,KRW:100000,TWD:1000,CNY:500,HKD:1000,THB:1000,INR:10000,IDR:1000000,PHP:5000,VND:2000000};
 let FXR=null,fxP=null,fxUsed=false;
+// Live local time in the Time zone row, with the difference from the reader's own clock
+const tzOff=(tz,d)=>{try{const p={};new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(d).forEach(x=>p[x.type]=+x.value);return Math.round((Date.UTC(p.year,p.month-1,p.day,p.hour%24,p.minute)-Math.floor(d.getTime()/6e4)*6e4)/6e4)}catch(e){return null}};
+let clkT=0;
+function clockTick(){
+  clearTimeout(clkT);
+  const els=document.querySelectorAll('[data-tz]');if(!els.length)return;
+  const d=new Date(),loc=LG().locale||'en-GB';
+  els.forEach(el=>{
+    const tz=el.dataset.tz;let t;
+    try{t=new Intl.DateTimeFormat(loc,{timeZone:tz,weekday:'short',hour:'numeric',minute:'2-digit'}).format(d)}catch(e){return}
+    const off=tzOff(tz,d),diff=off==null?null:off+d.getTimezoneOffset();
+    let rel='';
+    if(diff===0)rel=T('Same time as where you are now');
+    else if(diff!=null){const n=Math.abs(diff)/60,ns=new Intl.NumberFormat(loc,{maximumFractionDigits:2}).format(n);
+      rel=f(diff>0?(n===1?'1 hour ahead of you':'{n} hours ahead of you'):(n===1?'1 hour behind you':'{n} hours behind you'),{n:ns})}
+    el.innerHTML=`<b>${raw(f('Now in {country}: {time}',{country:C().name,time:t}))}</b>${rel?`<small>${raw(rel)}</small>`:''}`;
+  });
+  clkT=setTimeout(clockTick,60000-d.getSeconds()*1000-d.getMilliseconds()+50);
+}
 function fxLoad(){
   if(FXR)return Promise.resolve(FXR);
   try{const k=JSON.parse(localStorage.getItem('tpfx')||'null');if(k&&k.rates&&Date.now()-k.at<12*36e5){FXR=k;return Promise.resolve(k)}}catch(e){}
@@ -1101,7 +1128,8 @@ function holidaysHTML(){
 
 function cardsFor(id){
   const c=C(),sec=c.sections[id]||{};
-  return extra(id).concat(id==='commute'&&S().cloud?[]:(sec.blocks||[]).filter(ok)).concat(id==='money'?provCards():[]);
+  return extra(id).concat(id==='commute'&&S().cloud?[]:(sec.blocks||[]).filter(ok)).concat(id==='money'?provCards():[])
+    .concat(id==='arrive'&&c.fx?[{cls:'wide',h:'Currency converter',p:f('Check what your money is worth in {country}.',{country:c.name}),html:fxHTML()}]:[]);
 }
 function sections(){
   const c=C(),list=D.meta.sections.filter(x=>(!x.expat||st.expat)&&(x.id==='faq'||cardsFor(x.id).length));
@@ -1112,7 +1140,7 @@ function sections(){
     const sec=c.sections[x.id]||{},nx=list[i+1];
     const body=x.id==='faq'
       ?`<div class="card faq">${D.meta.faq.filter(ok).map(q=>`<details${ci({h:q.q,p:q.a})}><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join('')}</div>`
-      :`<div class="grid">${cardsFor(x.id).map(card).join('')}</div>`;
+      :`<div class="grid${x.id==='arrive'?' trio':''}">${cardsFor(x.id).map(card).join('')}</div>`;
     const d=fdate(sec.checked||D.meta.lastChecked);
     const chk=sec.owner?f('Checked {d} by {o}',{d,o:sec.owner}):f('Checked {d}',{d});
     const next=nx?`<p class="nx"><a href="#${raw(nx.id)}" style="--nc:${hex(nx.color)||'#4B4C6A'};--nci:${hex(nx.onColor)||'#fff'}"><span><small>${esc('Next')}</small><b>${esc(titleOf(nx))}</b></span><span class="nd" aria-hidden="true">${svgi(nx.id)}</span></a></p>`:'';
@@ -1122,6 +1150,7 @@ function sections(){
   IDX=null;
   payRun();
   fxRun();
+  clockTick();
   logoFallback();
   stepProg();
   watchNav();
